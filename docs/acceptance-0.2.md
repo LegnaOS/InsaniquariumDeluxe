@@ -25,7 +25,7 @@
 
 ## 自动验证
 
-`npm test`：82 项通过（引擎、进度/经济、DOM 路由）。结果见 `tests/results.tap`。
+`npm test`：83 项通过（引擎、进度/经济、DOM 路由）。结果见 `tests/results.tap`。
 233 张图片图集的尺寸/行列验证由资源脚本完成。Universal arm64/x86_64 构建并通过 ad-hoc 签名校验。
 
 DOM 测试使用模拟 Canvas/Image，不是 GPU 渲染证明；真实画面由上述 mac 窗口观察补充。未声称所有模式已人工打完整局，也未声称 Intel 实机验证。

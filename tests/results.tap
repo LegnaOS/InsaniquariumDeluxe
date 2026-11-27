@@ -3,436 +3,442 @@
 > node --test tests/*.cjs
 
 TAP version 13
-# Subtest: campaign has 20 stages and a real boss
-ok 1 - campaign has 20 stages and a real boss
+# Subtest: all 233 image assets exist, are PNG, and match their sprite grids
+ok 1 - all 233 image assets exist, are PNG, and match their sprite grids
   ---
-  duration_ms: 1.058167
+  duration_ms: 20.539375
+  type: 'test'
+  ...
+# Subtest: campaign has 20 stages and a real boss
+ok 2 - campaign has 20 stages and a real boss
+  ---
+  duration_ms: 1.05675
   type: 'test'
   ...
 # Subtest: time trial tank durations are 300 then 600 seconds
-ok 2 - time trial tank durations are 300 then 600 seconds
+ok 3 - time trial tank durations are 300 then 600 seconds
   ---
-  duration_ms: 0.333416
+  duration_ms: 0.966666
   type: 'test'
   ...
 # Subtest: time trial has no eggs, awards five percent and ends once
-ok 3 - time trial has no eggs, awards five percent and ends once
+ok 4 - time trial has no eggs, awards five percent and ends once
   ---
-  duration_ms: 2.247792
+  duration_ms: 2.348959
   type: 'test'
   ...
 # Subtest: time trial buys only previously unlocked helper pets
-ok 4 - time trial buys only previously unlocked helper pets
+ok 5 - time trial buys only previously unlocked helper pets
   ---
-  duration_ms: 0.359083
+  duration_ms: 0.337541
   type: 'test'
   ...
 # Subtest: challenge prices inflate and egg resets non-egg price clock
-ok 5 - challenge prices inflate and egg resets non-egg price clock
+ok 6 - challenge prices inflate and egg resets non-egg price clock
   ---
-  duration_ms: 0.257042
+  duration_ms: 0.3525
   type: 'test'
   ...
 # Subtest: challenge completion awards correct shell tiers
-ok 6 - challenge completion awards correct shell tiers
+ok 7 - challenge completion awards correct shell tiers
   ---
-  duration_ms: 0.36925
+  duration_ms: 0.453709
   type: 'test'
   ...
 # Subtest: bonus has falling shells and same-type combo
-ok 7 - bonus has falling shells and same-type combo
+ok 8 - bonus has falling shells and same-type combo
   ---
-  duration_ms: 0.342917
+  duration_ms: 0.506875
   type: 'test'
   ...
 # Subtest: virtual does not grant fish, food is free, fish never starve to death
-ok 8 - virtual does not grant fish, food is free, fish never starve to death
+ok 9 - virtual does not grant fish, food is free, fish never starve to death
   ---
-  duration_ms: 0.404
+  duration_ms: 0.41625
   type: 'test'
   ...
 # Subtest: virtual hungry fish stop shells and fed fish drop persistent shells
-ok 9 - virtual hungry fish stop shells and fed fish drop persistent shells
+ok 10 - virtual hungry fish stop shells and fed fish drop persistent shells
   ---
-  duration_ms: 0.62275
+  duration_ms: 0.4365
   type: 'test'
   ...
 # Subtest: virtual shell toggle is honored
-ok 10 - virtual shell toggle is honored
+ok 11 - virtual shell toggle is honored
   ---
-  duration_ms: 0.7525
+  duration_ms: 0.845
   type: 'test'
   ...
 # Subtest: food monster resists laser and loses HP by consuming pellets
-ok 11 - food monster resists laser and loses HP by consuming pellets
+ok 12 - food monster resists laser and loses HP by consuming pellets
   ---
-  duration_ms: 0.460917
+  duration_ms: 0.291083
   type: 'test'
   ...
 # Subtest: armored monster takes reduced frontal damage
-ok 12 - armored monster takes reduced frontal damage
+ok 13 - armored monster takes reduced frontal damage
   ---
-  duration_ms: 0.148125
+  duration_ms: 0.119042
   type: 'test'
   ...
 # Subtest: split monster creates two weaker children
-ok 13 - split monster creates two weaker children
+ok 14 - split monster creates two weaker children
   ---
-  duration_ms: 0.120958
+  duration_ms: 0.125625
   type: 'test'
   ...
 # Subtest: missile monster emits destructible projectile
-ok 14 - missile monster emits destructible projectile
+ok 15 - missile monster emits destructible projectile
   ---
-  duration_ms: 0.361709
+  duration_ms: 0.160167
   type: 'test'
   ...
 # Subtest: fish food chains consume prey and produce higher-value currency
-ok 15 - fish food chains consume prey and produce higher-value currency
+ok 16 - fish food chains consume prey and produce higher-value currency
   ---
-  duration_ms: 0.190167
+  duration_ms: 0.136166
   type: 'test'
   ...
 # Subtest: breeder gives birth and advanced guppies generate stars
-ok 16 - breeder gives birth and advanced guppies generate stars
+ok 17 - breeder gives birth and advanced guppies generate stars
   ---
-  duration_ms: 2.216916
+  duration_ms: 0.270875
   type: 'test'
   ...
 # Subtest: zorf feeds and prego breeds on real timers
-ok 17 - zorf feeds and prego breeds on real timers
+ok 18 - zorf feeds and prego breeds on real timers
   ---
-  duration_ms: 0.528458
+  duration_ms: 2.105708
   type: 'test'
   ...
 # Subtest: collecting pets actually collect currency
-ok 18 - collecting pets actually collect currency
+ok 19 - collecting pets actually collect currency
   ---
-  duration_ms: 0.107167
+  duration_ms: 0.132416
   type: 'test'
   ...
 # Subtest: attack pets damage aliens
-ok 19 - attack pets damage aliens
+ok 20 - attack pets damage aliens
   ---
-  duration_ms: 0.10675
+  duration_ms: 0.120292
   type: 'test'
   ...
 # Subtest: angie revives dead fish
-ok 20 - angie revives dead fish
+ok 21 - angie revives dead fish
   ---
-  duration_ms: 0.086875
+  duration_ms: 0.099916
   type: 'test'
   ...
 # Subtest: wadsworth protects young guppies from bites
-ok 21 - wadsworth protects young guppies from bites
+ok 22 - wadsworth protects young guppies from bites
   ---
-  duration_ms: 0.08425
+  duration_ms: 0.090291
   type: 'test'
   ...
 # Subtest: amp discharge creates diamonds and preserves last fish
-ok 22 - amp discharge creates diamonds and preserves last fish
+ok 23 - amp discharge creates diamonds and preserves last fish
   ---
-  duration_ms: 0.108125
+  duration_ms: 0.119958
   type: 'test'
   ...
 # Subtest: walter triggers nearby pet timers
-ok 23 - walter triggers nearby pet timers
+ok 24 - walter triggers nearby pet timers
   ---
-  duration_ms: 0.149166
+  duration_ms: 0.167708
   type: 'test'
   ...
 # Subtest: all 24 pet entries expose actual documented abilities
-ok 24 - all 24 pet entries expose actual documented abilities
+ok 25 - all 24 pet entries expose actual documented abilities
   ---
-  duration_ms: 0.0535
+  duration_ms: 0.0605
   type: 'test'
   ...
 # Subtest: all modes restore exact clock and shell balances
-ok 25 - all modes restore exact clock and shell balances
+ok 26 - all modes restore exact clock and shell balances
   ---
-  duration_ms: 1.264125
+  duration_ms: 1.334959
   type: 'test'
   ...
 # Subtest: psychosquid heals from shots during blue phase
-ok 26 - psychosquid heals from shots during blue phase
+ok 27 - psychosquid heals from shots during blue phase
   ---
-  duration_ms: 0.093166
+  duration_ms: 0.112
   type: 'test'
   ...
 # Subtest: presto accepts only unlocked transformations and uses selected ability
-ok 27 - presto accepts only unlocked transformations and uses selected ability
+ok 28 - presto accepts only unlocked transformations and uses selected ability
   ---
-  duration_ms: 0.123416
+  duration_ms: 0.149833
   type: 'test'
   ...
 # Subtest: virtual three daily feeds remove hunger for that day
-ok 28 - virtual three daily feeds remove hunger for that day
+ok 29 - virtual three daily feeds remove hunger for that day
   ---
-  duration_ms: 0.103416
+  duration_ms: 0.115834
   type: 'test'
   ...
 # Subtest: star potion changes adults, is lethal for juveniles
-ok 29 - star potion changes adults, is lethal for juveniles
+ok 30 - star potion changes adults, is lethal for juveniles
   ---
-  duration_ms: 0.134541
+  duration_ms: 0.136042
   type: 'test'
   ...
 # Subtest: blip reveals imminent invasion
-ok 30 - blip reveals imminent invasion
+ok 31 - blip reveals imminent invasion
   ---
-  duration_ms: 0.082042
+  duration_ms: 0.083125
   type: 'test'
   ...
 # Subtest: shrapnel bombs are collected safely but detonate on fish contact
-ok 31 - shrapnel bombs are collected safely but detonate on fish contact
+ok 32 - shrapnel bombs are collected safely but detonate on fish contact
   ---
-  duration_ms: 0.134584
+  duration_ms: 0.534875
   type: 'test'
   ...
 # Subtest: nimbus bounces both food and currency
-ok 32 - nimbus bounces both food and currency
+ok 33 - nimbus bounces both food and currency
   ---
-  duration_ms: 0.099792
+  duration_ms: 0.124166
   type: 'test'
   ...
 # Subtest: virtual special diets require their feed and never eat purchased tankmates
-ok 33 - virtual special diets require their feed and never eat purchased tankmates
+ok 34 - virtual special diets require their feed and never eat purchased tankmates
   ---
-  duration_ms: 0.396583
+  duration_ms: 0.661625
   type: 'test'
   ...
 # Subtest: virtual wrong food remains uneaten by special fish
-ok 34 - virtual wrong food remains uneaten by special fish
+ok 35 - virtual wrong food remains uneaten by special fish
   ---
-  duration_ms: 0.08225
+  duration_ms: 0.141875
   type: 'test'
   ...
 # Subtest: virtual food selection and daily feed metadata survive save/restore
-ok 35 - virtual food selection and daily feed metadata survive save/restore
+ok 36 - virtual food selection and daily feed metadata survive save/restore
   ---
-  duration_ms: 0.225125
+  duration_ms: 0.291
   type: 'test'
   ...
 # Subtest: presto forms inherit interactive electric abilities
-ok 36 - presto forms inherit interactive electric abilities
+ok 37 - presto forms inherit interactive electric abilities
   ---
-  duration_ms: 0.084833
+  duration_ms: 0.108708
   type: 'test'
   ...
 # Subtest: timed mode final partial frame consumes no more time than remains and settles once
-ok 37 - timed mode final partial frame consumes no more time than remains and settles once
+ok 38 - timed mode final partial frame consumes no more time than remains and settles once
   ---
-  duration_ms: 0.138625
+  duration_ms: 0.162541
   type: 'test'
   ...
 # Subtest: boss fires hostile projectiles with real fish impact
-ok 38 - boss fires hostile projectiles with real fish impact
+ok 39 - boss fires hostile projectiles with real fish impact
   ---
-  duration_ms: 0.140125
+  duration_ms: 0.227417
   type: 'test'
   ...
 # Subtest: authored default campaign actually includes every configured alien
-ok 39 - authored default campaign actually includes every configured alien
+ok 40 - authored default campaign actually includes every configured alien
   ---
-  duration_ms: 0.050958
+  duration_ms: 0.115667
   type: 'test'
   ...
 # Subtest: restore rejects broken monster health and numeric state
-ok 40 - restore rejects broken monster health and numeric state
+ok 41 - restore rejects broken monster health and numeric state
   ---
-  duration_ms: 0.429833
+  duration_ms: 0.625917
   type: 'test'
   ...
 # Subtest: restore ignores unknown keys, protects methods and normalizes legacy fish
-ok 41 - restore ignores unknown keys, protects methods and normalizes legacy fish
+ok 42 - restore ignores unknown keys, protects methods and normalizes legacy fish
   ---
-  duration_ms: 0.261167
+  duration_ms: 0.468167
   type: 'test'
   ...
 # Subtest: restored monster uses configured reward instead of forged entity amount
-ok 42 - restored monster uses configured reward instead of forged entity amount
+ok 43 - restored monster uses configured reward instead of forged entity amount
   ---
-  duration_ms: 0.709875
+  duration_ms: 1.188
   type: 'test'
   ...
 # Subtest: default configuration is valid
-ok 43 - default configuration is valid
+ok 44 - default configuration is valid
   ---
-  duration_ms: 1.249042
+  duration_ms: 1.085625
   type: 'test'
   ...
 # Subtest: invalid reference rejected
-ok 44 - invalid reference rejected
+ok 45 - invalid reference rejected
   ---
-  duration_ms: 0.270459
+  duration_ms: 0.264125
   type: 'test'
   ...
 # Subtest: invalid numeric values rejected
-ok 45 - invalid numeric values rejected
+ok 46 - invalid numeric values rejected
   ---
-  duration_ms: 0.167333
+  duration_ms: 0.17125
   type: 'test'
   ...
 # Subtest: duplicate IDs rejected
-ok 46 - duplicate IDs rejected
+ok 47 - duplicate IDs rejected
   ---
-  duration_ms: 0.11775
+  duration_ms: 0.120208
   type: 'test'
   ...
 # Subtest: shop purchase costs coins and adds fish
-ok 47 - shop purchase costs coins and adds fish
+ok 48 - shop purchase costs coins and adds fish
   ---
-  duration_ms: 0.369208
+  duration_ms: 0.362
   type: 'test'
   ...
 # Subtest: poor player cannot buy
-ok 48 - poor player cannot buy
+ok 49 - poor player cannot buy
   ---
-  duration_ms: 0.632125
+  duration_ms: 0.113083
   type: 'test'
   ...
 # Subtest: feeding costs money and is eaten
-ok 49 - feeding costs money and is eaten
+ok 50 - feeding costs money and is eaten
   ---
-  duration_ms: 2.175458
+  duration_ms: 2.386333
   type: 'test'
   ...
 # Subtest: coins generated and collected
-ok 50 - coins generated and collected
+ok 51 - coins generated and collected
   ---
-  duration_ms: 0.267167
+  duration_ms: 0.250792
   type: 'test'
   ...
 # Subtest: waves spawn configured monsters and weapons kill them
-ok 51 - waves spawn configured monsters and weapons kill them
+ok 52 - waves spawn configured monsters and weapons kill them
   ---
-  duration_ms: 1.488334
+  duration_ms: 0.664042
   type: 'test'
   ...
 # Subtest: starvation causes loss
-ok 52 - starvation causes loss
+ok 53 - starvation causes loss
   ---
-  duration_ms: 2.150708
+  duration_ms: 0.776958
   type: 'test'
   ...
 # Subtest: egg pieces win the level
-ok 53 - egg pieces win the level
+ok 54 - egg pieces win the level
   ---
-  duration_ms: 0.42475
+  duration_ms: 0.257917
   type: 'test'
   ...
 # Subtest: restock is paid, replenishes, and resets timer
-ok 54 - restock is paid, replenishes, and resets timer
+ok 55 - restock is paid, replenishes, and resets timer
   ---
-  duration_ms: 0.119542
+  duration_ms: 0.242667
   type: 'test'
   ...
 # Subtest: save restore preserves gameplay
-ok 55 - save restore preserves gameplay
+ok 56 - save restore preserves gameplay
   ---
-  duration_ms: 0.497459
+  duration_ms: 0.714708
   type: 'test'
   ...
 # Subtest: custom level and monster feed real runtime
-ok 56 - custom level and monster feed real runtime
+ok 57 - custom level and monster feed real runtime
   ---
-  duration_ms: 0.245333
+  duration_ms: 0.284416
   type: 'test'
   ...
 # Subtest: auto restock runs on simulation time
-ok 57 - auto restock runs on simulation time
+ok 58 - auto restock runs on simulation time
   ---
-  duration_ms: 0.082166
+  duration_ms: 0.093708
   type: 'test'
   ...
 # Subtest: new player starts with 200 shells, no unlocks
-ok 58 - new player starts with 200 shells, no unlocks
+ok 59 - new player starts with 200 shells, no unlocks
   ---
-  duration_ms: 0.984291
+  duration_ms: 0.817542
   type: 'test'
   ...
 # Subtest: adventure win unlocks pet, next level; settlement is idempotent
-ok 59 - adventure win unlocks pet, next level; settlement is idempotent
+ok 60 - adventure win unlocks pet, next level; settlement is idempotent
   ---
-  duration_ms: 0.544083
+  duration_ms: 0.762458
   type: 'test'
   ...
 # Subtest: time trial unlocked by completing five tank levels
-ok 60 - time trial unlocked by completing five tank levels
+ok 61 - time trial unlocked by completing five tank levels
   ---
-  duration_ms: 0.079959
+  duration_ms: 0.103791
   type: 'test'
   ...
 # Subtest: time trial transfers exactly 5% and records score
-ok 61 - time trial transfers exactly 5% and records score
+ok 62 - time trial transfers exactly 5% and records score
   ---
-  duration_ms: 0.211917
+  duration_ms: 0.26025
   type: 'test'
   ...
 # Subtest: challenge reward uses tank and saves fastest time
-ok 62 - challenge reward uses tank and saves fastest time
+ok 63 - challenge reward uses tank and saves fastest time
   ---
-  duration_ms: 0.127
+  duration_ms: 0.141791
   type: 'test'
   ...
 # Subtest: final boss grants 5000 shells without free bonus pet
-ok 63 - final boss grants 5000 shells without free bonus pet
+ok 64 - final boss grants 5000 shells without free bonus pet
   ---
-  duration_ms: 0.163209
+  duration_ms: 0.17725
   type: 'test'
   ...
 # Subtest: fish purchase uses shells, persistent inventory and sold stock
-ok 64 - fish purchase uses shells, persistent inventory and sold stock
+ok 65 - fish purchase uses shells, persistent inventory and sold stock
   ---
-  duration_ms: 1.101791
+  duration_ms: 1.460708
   type: 'test'
   ...
 # Subtest: same-day fish sale refunds entire price
-ok 65 - same-day fish sale refunds entire price
+ok 66 - same-day fish sale refunds entire price
   ---
-  duration_ms: 0.977375
+  duration_ms: 0.722083
   type: 'test'
   ...
 # Subtest: paid reroll deducted once; deterministic daily stock
-ok 66 - paid reroll deducted once; deterministic daily stock
+ok 67 - paid reroll deducted once; deterministic daily stock
   ---
-  duration_ms: 0.993
+  duration_ms: 0.961625
   type: 'test'
   ...
 # Subtest: background and slot upgrades are usable ownership
-ok 67 - background and slot upgrades are usable ownership
+ok 68 - background and slot upgrades are usable ownership
   ---
-  duration_ms: 0.481834
+  duration_ms: 0.451708
   type: 'test'
   ...
 # Subtest: complete unlock enables four challenge tanks
-ok 68 - complete unlock enables four challenge tanks
+ok 69 - complete unlock enables four challenge tanks
   ---
-  duration_ms: 0.171792
+  duration_ms: 0.429792
   type: 'test'
   ...
 # Subtest: old run remains settled beyond 500 subsequent runs
-ok 69 - old run remains settled beyond 500 subsequent runs
+ok 70 - old run remains settled beyond 500 subsequent runs
   ---
-  duration_ms: 0.689833
+  duration_ms: 1.619833
   type: 'test'
   ...
 # Subtest: store rejects negative, nonfinite prices and stale ownership
-ok 70 - store rejects negative, nonfinite prices and stale ownership
+ok 71 - store rejects negative, nonfinite prices and stale ownership
   ---
-  duration_ms: 0.096291
+  duration_ms: 0.135916
   type: 'test'
   ...
 # Subtest: settlement rejects malformed winning balances
-ok 71 - settlement rejects malformed winning balances
+ok 72 - settlement rejects malformed winning balances
   ---
-  duration_ms: 0.115125
+  duration_ms: 0.132167
   type: 'test'
   ...
 # Subtest: new purchased fish uses engine-compatible daily feeding fields
-ok 72 - new purchased fish uses engine-compatible daily feeding fields
+ok 73 - new purchased fish uses engine-compatible daily feeding fields
   ---
-  duration_ms: 1.0675
+  duration_ms: 0.236959
   type: 'test'
   ...
 # Warning! Happy DOM has JavaScript evaluation enabled and is running in an insecure environment.
@@ -444,9 +450,9 @@ ok 72 - new purchased fish uses engine-compatible daily feeding fields
 # It is recommended to disable code generation and freeze all builtins at process level by running node with the flags "--disallow-code-generation-from-strings" and "--frozen-intrinsics". You can suppress this warning by setting "suppressInsecureJavaScriptEnvironmentWarning" to "true" at your own risk.
 # For more information, see https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning
 # Subtest: menu exposes four modes; adventure chooser and pet selection launch actual game
-ok 73 - menu exposes four modes; adventure chooser and pet selection launch actual game
+ok 74 - menu exposes four modes; adventure chooser and pet selection launch actual game
   ---
-  duration_ms: 349.96175
+  duration_ms: 291.874709
   type: 'test'
   ...
 # Warning! Happy DOM has JavaScript evaluation enabled and is running in an insecure environment.
@@ -454,9 +460,9 @@ ok 73 - menu exposes four modes; adventure chooser and pet selection launch actu
 # It is recommended to disable code generation and freeze all builtins at process level by running node with the flags "--disallow-code-generation-from-strings" and "--frozen-intrinsics". You can suppress this warning by setting "suppressInsecureJavaScriptEnvironmentWarning" to "true" at your own risk.
 # For more information, see https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning
 # Subtest: language updates home, mode and editor
-ok 74 - language updates home, mode and editor
+ok 75 - language updates home, mode and editor
   ---
-  duration_ms: 42.229125
+  duration_ms: 44.605958
   type: 'test'
   ...
 # Warning! Happy DOM has JavaScript evaluation enabled and is running in an insecure environment.
@@ -464,9 +470,9 @@ ok 74 - language updates home, mode and editor
 # It is recommended to disable code generation and freeze all builtins at process level by running node with the flags "--disallow-code-generation-from-strings" and "--frozen-intrinsics". You can suppress this warning by setting "suppressInsecureJavaScriptEnvironmentWarning" to "true" at your own risk.
 # For more information, see https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning
 # Subtest: all four modes and bonus render distinct runtime and settle rewards
-ok 75 - all four modes and bonus render distinct runtime and settle rewards
+ok 76 - all four modes and bonus render distinct runtime and settle rewards
   ---
-  duration_ms: 45.220667
+  duration_ms: 44.34875
   type: 'test'
   ...
 # Warning! Happy DOM has JavaScript evaluation enabled and is running in an insecure environment.
@@ -474,9 +480,9 @@ ok 75 - all four modes and bonus render distinct runtime and settle rewards
 # It is recommended to disable code generation and freeze all builtins at process level by running node with the flags "--disallow-code-generation-from-strings" and "--frozen-intrinsics". You can suppress this warning by setting "suppressInsecureJavaScriptEnvironmentWarning" to "true" at your own risk.
 # For more information, see https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning
 # Subtest: shop purchase and fish ownership feed virtual tank
-ok 76 - shop purchase and fish ownership feed virtual tank
+ok 77 - shop purchase and fish ownership feed virtual tank
   ---
-  duration_ms: 40.931667
+  duration_ms: 41.5165
   type: 'test'
   ...
 # Warning! Happy DOM has JavaScript evaluation enabled and is running in an insecure environment.
@@ -484,9 +490,9 @@ ok 76 - shop purchase and fish ownership feed virtual tank
 # It is recommended to disable code generation and freeze all builtins at process level by running node with the flags "--disallow-code-generation-from-strings" and "--frozen-intrinsics". You can suppress this warning by setting "suppressInsecureJavaScriptEnvironmentWarning" to "true" at your own risk.
 # For more information, see https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning
 # Subtest: editor modes fields and monster behavior are bound
-ok 77 - editor modes fields and monster behavior are bound
+ok 78 - editor modes fields and monster behavior are bound
   ---
-  duration_ms: 161.251417
+  duration_ms: 145.504917
   type: 'test'
   ...
 # Warning! Happy DOM has JavaScript evaluation enabled and is running in an insecure environment.
@@ -494,9 +500,9 @@ ok 77 - editor modes fields and monster behavior are bound
 # It is recommended to disable code generation and freeze all builtins at process level by running node with the flags "--disallow-code-generation-from-strings" and "--frozen-intrinsics". You can suppress this warning by setting "suppressInsecureJavaScriptEnvironmentWarning" to "true" at your own risk.
 # For more information, see https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning
 # Subtest: profile backups roundtrip and corrupted schema rejected
-ok 78 - profile backups roundtrip and corrupted schema rejected
+ok 79 - profile backups roundtrip and corrupted schema rejected
   ---
-  duration_ms: 38.825666
+  duration_ms: 36.166334
   type: 'test'
   ...
 # Warning! Happy DOM has JavaScript evaluation enabled and is running in an insecure environment.
@@ -504,9 +510,9 @@ ok 78 - profile backups roundtrip and corrupted schema rejected
 # It is recommended to disable code generation and freeze all builtins at process level by running node with the flags "--disallow-code-generation-from-strings" and "--frozen-intrinsics". You can suppress this warning by setting "suppressInsecureJavaScriptEnvironmentWarning" to "true" at your own risk.
 # For more information, see https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning
 # Subtest: v0.1 config with extra custom level upgrades to full campaign without losing custom content
-ok 79 - v0.1 config with extra custom level upgrades to full campaign without losing custom content
+ok 80 - v0.1 config with extra custom level upgrades to full campaign without losing custom content
   ---
-  duration_ms: 39.321708
+  duration_ms: 39.468667
   type: 'test'
   ...
 # Warning! Happy DOM has JavaScript evaluation enabled and is running in an insecure environment.
@@ -514,9 +520,9 @@ ok 79 - v0.1 config with extra custom level upgrades to full campaign without lo
 # It is recommended to disable code generation and freeze all builtins at process level by running node with the flags "--disallow-code-generation-from-strings" and "--frozen-intrinsics". You can suppress this warning by setting "suppressInsecureJavaScriptEnvironmentWarning" to "true" at your own risk.
 # For more information, see https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning
 # Subtest: language switch translates virtual toolbar and settled result without double reward
-ok 80 - language switch translates virtual toolbar and settled result without double reward
+ok 81 - language switch translates virtual toolbar and settled result without double reward
   ---
-  duration_ms: 44.153208
+  duration_ms: 39.457042
   type: 'test'
   ...
 # Warning! Happy DOM has JavaScript evaluation enabled and is running in an insecure environment.
@@ -524,23 +530,23 @@ ok 80 - language switch translates virtual toolbar and settled result without do
 # It is recommended to disable code generation and freeze all builtins at process level by running node with the flags "--disallow-code-generation-from-strings" and "--frozen-intrinsics". You can suppress this warning by setting "suppressInsecureJavaScriptEnvironmentWarning" to "true" at your own risk.
 # For more information, see https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning
 # Subtest: bonus invitation survives menu and final boss bonus returns to first adventure level
-ok 81 - bonus invitation survives menu and final boss bonus returns to first adventure level
+ok 82 - bonus invitation survives menu and final boss bonus returns to first adventure level
   ---
-  duration_ms: 44.149666
+  duration_ms: 41.790458
   type: 'test'
   ...
 # Subtest: two-player menu opens during live virtual session
-ok 82 - two-player menu opens during live virtual session
+ok 83 - two-player menu opens during live virtual session
   ---
-  duration_ms: 38.271875
+  duration_ms: 38.19025
   type: 'test'
   ...
-1..82
-# tests 82
+1..83
+# tests 83
 # suites 0
-# pass 82
+# pass 83
 # fail 0
 # cancelled 0
 # skipped 0
 # todo 0
-# duration_ms 906.299834
+# duration_ms 836.629833

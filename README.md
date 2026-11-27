@@ -46,7 +46,7 @@ macOS 12+，Universal Apple Silicon/Intel，离线运行，不依赖 Windows、W
 
 四模式与主要 UI 流程均已连接，但这不是原版二进制逐函数等价移植。关卡/数值部分为重制编排；原版 MO3 音乐、Windows 存档、系统屏保、全部隐藏鱼/彩蛋和装饰动画尚未完全还原。背景音乐当前为生成的环境旋律，原版音效已接入。
 
-82 项自动测试通过；原生 mac 窗口实测模式入口、宠物、购鱼、产壳与备份导入导出。Intel 仅交叉编译，未实机测试。详细证据与差异见 `docs/acceptance-0.2.md` 与 `docs/original-coverage.md`。
+83 项自动测试通过；原生 mac 窗口实测模式入口、宠物、购鱼、产壳与备份导入导出。Intel 仅交叉编译，未实机测试。详细证据与差异见 `docs/acceptance-0.2.md` 与 `docs/original-coverage.md`。
 
 ## 开发
 
