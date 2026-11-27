@@ -14,6 +14,7 @@ $("closeAdmin").onclick = () => $("admin").close();
 $("admin").addEventListener("close", () => {
   paused = beforeAdmin;
   header();
+  if (screen === "page" && $("shopScene")) storePage();
 });
 async function checkCustomImages(c) {
   await Promise.all(
@@ -129,6 +130,19 @@ function renderEditor() {
     field(fields, adminProfileDraft, "shells");
     ed.append(
       fields,
+      btn(t("savePlayer"), () => {
+        if (
+          !Number.isSafeInteger(adminProfileDraft.shells) ||
+          adminProfileDraft.shells < 0
+        ) {
+          $("adminStatus").textContent = t("invalid") + "shells";
+          return;
+        }
+        profile().shells = adminProfileDraft.shells;
+        persist();
+        header();
+        $("adminStatus").textContent = t("saveDone");
+      }),
       btn(t("unlockAll"), () => {
         if (confirm(t("unlockConfirm"))) {
           P.grantAll(profile(), config, PETS);
@@ -233,6 +247,8 @@ function renderEditor() {
           "missile",
           "armored",
           "split",
+          "twin",
+          "reflector",
           "psycho",
           "boss",
         ];

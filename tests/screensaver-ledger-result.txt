@@ -1,0 +1,1 @@
+PASS: exclusive writer, monotonic cumulative ledger, one file per session, release/reacquire

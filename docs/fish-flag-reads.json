@@ -1,0 +1,1028 @@
+[
+  {
+    "field": "0xd8",
+    "address": "0x403477",
+    "context": [
+      "40346b: mov eax, 0x12c",
+      "403470: cmp edx, eax",
+      "403472: jge 0x403477",
+      "403474: mov dword ptr [ecx + 0x6c], eax",
+      "403477: mov al, byte ptr [ecx + 0xd8]",
+      "40347d: test al, al",
+      "40347f: je 0x4034c9",
+      "403481: push esi",
+      "403482: mov esi, dword ptr [ecx + 0xe0]",
+      "403488: mov eax, esi",
+      "40348a: push edi",
+      "40348b: cdq "
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x4034f6",
+    "context": [
+      "4034f0: push ebp",
+      "4034f1: mov ebp, esp",
+      "4034f3: push esi",
+      "4034f4: mov esi, ecx",
+      "4034f6: mov al, byte ptr [esi + 0xcc]",
+      "4034fc: test al, al",
+      "4034fe: je 0x40354b",
+      "403500: cmp dword ptr [esi + 0xec], 4",
+      "403507: jne 0x403512",
+      "403509: cmp dword ptr [esi + 0xe4], -1",
+      "403510: je 0x40354b",
+      "403512: mov eax, dword ptr [esi + 0xd0]"
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x404675",
+    "context": [
+      "404665: call 0x403930",
+      "40466a: mov ecx, dword ptr [esi + 0x58]",
+      "40466d: mov ecx, dword ptr [ecx + 0x620]",
+      "404673: xor eax, eax",
+      "404675: mov al, byte ptr [esi + 0xcc]",
+      "40467b: push eax",
+      "40467c: call 0x45dc40",
+      "404681: mov edx, dword ptr [esi + 0x6c]",
+      "404684: add edx, 0x3e8",
+      "40468a: mov eax, edx",
+      "40468c: cmp eax, 0x578",
+      "404691: mov dword ptr [esi + 0x6c], edx"
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x40d982",
+    "context": [
+      "40d977: cmp dword ptr [eax + 0x5c], 0x1c",
+      "40d97b: jne 0x40d996",
+      "40d97d: mov edx, dword ptr [esi + 0x58]",
+      "40d980: xor ecx, ecx",
+      "40d982: mov cl, byte ptr [esi + 0xcc]",
+      "40d988: push ecx",
+      "40d989: mov ecx, dword ptr [edx + 0x620]",
+      "40d98f: call 0x45dbb0",
+      "40d994: jmp 0x40d9ad",
+      "40d996: mov ecx, dword ptr [esi + 0x58]",
+      "40d999: mov ecx, dword ptr [ecx + 0x620]",
+      "40d99f: xor eax, eax"
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x40d9a1",
+    "context": [
+      "40d994: jmp 0x40d9ad",
+      "40d996: mov ecx, dword ptr [esi + 0x58]",
+      "40d999: mov ecx, dword ptr [ecx + 0x620]",
+      "40d99f: xor eax, eax",
+      "40d9a1: mov al, byte ptr [esi + 0xcc]",
+      "40d9a7: push eax",
+      "40d9a8: call 0x45dc40",
+      "40d9ad: mov edx, dword ptr [esi + 0x6c]",
+      "40d9b0: add edx, 0x2bc",
+      "40d9b6: mov eax, edx",
+      "40d9b8: cmp eax, 0x3e8",
+      "40d9bd: mov dword ptr [esi + 0x6c], edx"
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x40f16e",
+    "context": [
+      "40f165: pop ebp",
+      "40f166: ret 4",
+      "40f169: mov edx, dword ptr [esi + 0x58]",
+      "40f16c: xor ecx, ecx",
+      "40f16e: mov cl, byte ptr [esi + 0xcc]",
+      "40f174: push ecx",
+      "40f175: mov ecx, dword ptr [edx + 0x620]",
+      "40f17b: call 0x45dbb0",
+      "40f180: mov eax, dword ptr [ebp - 4]",
+      "40f183: push eax",
+      "40f184: mov ecx, esi",
+      "40f186: call 0x40d3f0"
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x40f713",
+    "context": [
+      "40f703: call 0x403430",
+      "40f708: mov ecx, dword ptr [esi + 0x58]",
+      "40f70b: mov ecx, dword ptr [ecx + 0x620]",
+      "40f711: xor eax, eax",
+      "40f713: mov al, byte ptr [esi + 0xcc]",
+      "40f719: push eax",
+      "40f71a: call 0x45dc40",
+      "40f71f: mov edx, dword ptr [esi + 0x6c]",
+      "40f722: add edx, 0x2bc",
+      "40f728: mov eax, edx",
+      "40f72a: cmp eax, 0x3e8",
+      "40f72f: mov dword ptr [esi + 0x6c], edx"
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x40fc3c",
+    "context": [
+      "40fc2c: mov ecx, dword ptr [eax + 0x620]",
+      "40fc32: call 0x45db90",
+      "40fc37: mov edx, dword ptr [esi + 0x58]",
+      "40fc3a: xor ecx, ecx",
+      "40fc3c: mov cl, byte ptr [esi + 0xcc]",
+      "40fc42: push ecx",
+      "40fc43: mov ecx, dword ptr [edx + 0x620]",
+      "40fc49: call 0x45dc40",
+      "40fc4e: mov edx, dword ptr [esi + 0x6c]",
+      "40fc51: add edx, 0x384",
+      "40fc57: mov eax, edx",
+      "40fc59: cmp eax, 0x514"
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x40fef3",
+    "context": [
+      "40fee3: call 0x403430",
+      "40fee8: mov ecx, dword ptr [esi + 0x58]",
+      "40feeb: mov ecx, dword ptr [ecx + 0x620]",
+      "40fef1: xor eax, eax",
+      "40fef3: mov al, byte ptr [esi + 0xcc]",
+      "40fef9: push eax",
+      "40fefa: call 0x45dbb0",
+      "40feff: mov edx, dword ptr [esi + 0x6c]",
+      "40ff02: add edx, 0x2bc",
+      "40ff08: mov eax, edx",
+      "40ff0a: cmp eax, 0x3e8",
+      "40ff0f: mov dword ptr [esi + 0x6c], edx"
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x410003",
+    "context": [
+      "40fff3: call 0x403430",
+      "40fff8: mov ecx, dword ptr [esi + 0x58]",
+      "40fffb: mov ecx, dword ptr [ecx + 0x620]",
+      "410001: xor eax, eax",
+      "410003: mov al, byte ptr [esi + 0xcc]",
+      "410009: push eax",
+      "41000a: call 0x45dc40",
+      "41000f: mov edx, dword ptr [esi + 0x6c]",
+      "410012: add edx, 0x2bc",
+      "410018: mov eax, edx",
+      "41001a: cmp eax, 0x3e8",
+      "41001f: mov dword ptr [esi + 0x6c], edx"
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x410c17",
+    "context": [
+      "410c0e: jmp 0x410c12",
+      "410c10: xor bl, bl",
+      "410c12: mov edx, dword ptr [esi + 0x58]",
+      "410c15: xor ecx, ecx",
+      "410c17: mov cl, byte ptr [esi + 0xcc]",
+      "410c1d: push ecx",
+      "410c1e: mov ecx, dword ptr [edx + 0x620]",
+      "410c24: call 0x45dbb0",
+      "410c29: mov eax, dword ptr [ebp + 8]",
+      "410c2c: mov eax, dword ptr [eax + 0x140]",
+      "410c32: test eax, eax",
+      "410c34: jne 0x410c65"
+    ]
+  },
+  {
+    "field": "0xd8",
+    "address": "0x411ac5",
+    "context": [
+      "411ab4: test eax, eax",
+      "411ab6: jg 0x411b88",
+      "411abc: mov edx, dword ptr [edi + 0x58]",
+      "411abf: mov eax, dword ptr [edx + 0x620]",
+      "411ac5: mov ecx, dword ptr [eax + 0xd8]",
+      "411acb: add eax, 0xd4",
+      "411ad0: mov dword ptr [ebp - 0x14], eax",
+      "411ad3: mov eax, dword ptr [ecx]",
+      "411ad5: cmp eax, ecx",
+      "411ad7: mov dword ptr [ebp - 8], eax",
+      "411ada: je 0x411b88",
+      "411ae0: mov esi, dword ptr [eax + 0xc]"
+    ]
+  },
+  {
+    "field": "0xd8",
+    "address": "0x411bf9",
+    "context": [
+      "411be6: mov dword ptr [ebp - 0x10], eax",
+      "411be9: mov eax, dword ptr [edi + 0x58]",
+      "411bec: mov byte ptr [edi + 0x148], 0",
+      "411bf3: mov eax, dword ptr [eax + 0x620]",
+      "411bf9: mov ecx, dword ptr [eax + 0xd8]",
+      "411bff: add eax, 0xd4",
+      "411c04: mov dword ptr [ebp - 0x14], eax",
+      "411c07: mov eax, dword ptr [ecx]",
+      "411c09: xor edx, edx",
+      "411c0b: cmp eax, ecx",
+      "411c0d: mov dword ptr [ebp - 4], 0",
+      "411c14: mov dword ptr [ebp - 0xc], edx"
+    ]
+  },
+  {
+    "field": "0xd8",
+    "address": "0x412040",
+    "context": [
+      "41202f: test eax, eax",
+      "412031: jg 0x412148",
+      "412037: mov ecx, dword ptr [esi + 0x58]",
+      "41203a: mov ebx, dword ptr [ecx + 0x620]",
+      "412040: mov ecx, dword ptr [ebx + 0xd8]",
+      "412046: mov eax, dword ptr [ecx]",
+      "412048: add ebx, 0xd4",
+      "41204e: cmp eax, ecx",
+      "412050: mov dword ptr [ebp - 0x1c], ebx",
+      "412053: mov dword ptr [ebp - 8], eax",
+      "412056: je 0x412148",
+      "41205c: lea esp, [esp]"
+    ]
+  },
+  {
+    "field": "0xd8",
+    "address": "0x4123a1",
+    "context": [
+      "412396: pop ebp",
+      "412397: ret ",
+      "412398: mov eax, dword ptr [edi + 0x58]",
+      "41239b: mov eax, dword ptr [eax + 0x620]",
+      "4123a1: mov ecx, dword ptr [eax + 0xd8]",
+      "4123a7: add eax, 0xd4",
+      "4123ac: mov dword ptr [ebp - 0x14], eax",
+      "4123af: mov eax, dword ptr [ecx]",
+      "4123b1: cmp eax, ecx",
+      "4123b3: mov dword ptr [ebp - 8], eax",
+      "4123b6: je 0x412469",
+      "4123bc: push esi"
+    ]
+  },
+  {
+    "field": "0xd8",
+    "address": "0x4124e4",
+    "context": [
+      "4124d6: add eax, edi",
+      "4124d8: mov dword ptr [ebp - 0x10], eax",
+      "4124db: mov eax, dword ptr [esi + 0x58]",
+      "4124de: mov edi, dword ptr [eax + 0x620]",
+      "4124e4: mov ecx, dword ptr [edi + 0xd8]",
+      "4124ea: mov eax, dword ptr [ecx]",
+      "4124ec: add edi, 0xd4",
+      "4124f2: cmp eax, ecx",
+      "4124f4: mov dword ptr [ebp - 0x14], edi",
+      "4124f7: mov dword ptr [ebp - 4], eax",
+      "4124fa: je 0x4125de",
+      "412500: mov esi, dword ptr [eax + 0xc]"
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x413c52",
+    "context": [
+      "413c3a: mov byte ptr [esi + 0xc4], al",
+      "413c40: mov dword ptr [esi + 0xc8], eax",
+      "413c46: mov byte ptr [esi + 0xbe], al",
+      "413c4c: mov dword ptr [esi + 0xc0], eax",
+      "413c52: mov byte ptr [esi + 0xcc], al",
+      "413c58: mov dword ptr [esi + 0xd0], eax",
+      "413c5e: mov dword ptr [esi + 0xd4], eax",
+      "413c64: mov byte ptr [esi + 0xd8], al",
+      "413c6a: mov dword ptr [esi + 0xdc], eax",
+      "413c70: mov dword ptr [esi + 0xe0], eax",
+      "413c76: mov dword ptr [esi + 0x5c], ecx",
+      "413c79: mov dword ptr [esi + 0x74], 0x12c"
+    ]
+  },
+  {
+    "field": "0xd8",
+    "address": "0x413c64",
+    "context": [
+      "413c4c: mov dword ptr [esi + 0xc0], eax",
+      "413c52: mov byte ptr [esi + 0xcc], al",
+      "413c58: mov dword ptr [esi + 0xd0], eax",
+      "413c5e: mov dword ptr [esi + 0xd4], eax",
+      "413c64: mov byte ptr [esi + 0xd8], al",
+      "413c6a: mov dword ptr [esi + 0xdc], eax",
+      "413c70: mov dword ptr [esi + 0xe0], eax",
+      "413c76: mov dword ptr [esi + 0x5c], ecx",
+      "413c79: mov dword ptr [esi + 0x74], 0x12c",
+      "413c80: mov dword ptr [esi + 0x7c], ecx",
+      "413c83: mov dword ptr [esi + 0xe4], ecx",
+      "413c89: xor edx, edx"
+    ]
+  },
+  {
+    "field": "0xd8",
+    "address": "0x413db2",
+    "context": [
+      "413da6: push ebx",
+      "413da7: mov ebx, ecx",
+      "413da9: mov eax, dword ptr [ebx + 0x58]",
+      "413dac: mov eax, dword ptr [eax + 0x620]",
+      "413db2: mov ecx, dword ptr [eax + 0xd8]",
+      "413db8: add eax, 0xd4",
+      "413dbd: mov eax, dword ptr [ecx]",
+      "413dbf: push esi",
+      "413dc0: xor esi, esi",
+      "413dc2: cmp eax, ecx",
+      "413dc4: push edi",
+      "413dc5: mov dword ptr [ebp - 8], esi"
+    ]
+  },
+  {
+    "field": "0xd8",
+    "address": "0x413fbf",
+    "context": [
+      "413fb1: mov ebp, esp",
+      "413fb3: sub esp, 0x14",
+      "413fb6: mov eax, dword ptr [ecx + 0x58]",
+      "413fb9: mov eax, dword ptr [eax + 0x620]",
+      "413fbf: mov edx, dword ptr [eax + 0xd8]",
+      "413fc5: add eax, 0xd4",
+      "413fca: mov eax, dword ptr [edx]",
+      "413fcc: cmp eax, edx",
+      "413fce: push ebx",
+      "413fcf: push esi",
+      "413fd0: push edi",
+      "413fd1: mov dword ptr [ebp - 8], ecx"
+    ]
+  },
+  {
+    "field": "0xd8",
+    "address": "0x4166ef",
+    "context": [
+      "4166e4: pop ebp",
+      "4166e5: ret ",
+      "4166e6: mov eax, dword ptr [edi + 0x58]",
+      "4166e9: mov eax, dword ptr [eax + 0x620]",
+      "4166ef: mov ecx, dword ptr [eax + 0xd8]",
+      "4166f5: add eax, 0xd4",
+      "4166fa: mov eax, dword ptr [ecx]",
+      "4166fc: cmp eax, ecx",
+      "4166fe: mov ebx, 0x5f5e100",
+      "416703: mov dword ptr [ebp - 0xc], 0",
+      "41670a: mov dword ptr [ebp - 0x14], ecx",
+      "41670d: mov dword ptr [ebp - 8], eax"
+    ]
+  },
+  {
+    "field": "0xd8",
+    "address": "0x4176e6",
+    "context": [
+      "4176d5: call 0x401250",
+      "4176da: mov dword ptr [ebp - 0xc], eax",
+      "4176dd: mov eax, dword ptr [edi + 0x58]",
+      "4176e0: mov eax, dword ptr [eax + 0x620]",
+      "4176e6: mov ecx, dword ptr [eax + 0xd8]",
+      "4176ec: add eax, 0xd4",
+      "4176f1: mov dword ptr [ebp - 0x18], eax",
+      "4176f4: mov eax, dword ptr [ecx]",
+      "4176f6: cmp eax, ecx",
+      "4176f8: mov dword ptr [ebp - 4], eax",
+      "4176fb: je 0x417788",
+      "417701: mov esi, dword ptr [eax + 0xc]"
+    ]
+  },
+  {
+    "field": "0xd8",
+    "address": "0x417802",
+    "context": [
+      "4177f1: call 0x401250",
+      "4177f6: mov dword ptr [ebp - 8], eax",
+      "4177f9: mov eax, dword ptr [edi + 0x58]",
+      "4177fc: mov eax, dword ptr [eax + 0x620]",
+      "417802: mov ecx, dword ptr [eax + 0xd8]",
+      "417808: add eax, 0xd4",
+      "41780d: mov dword ptr [ebp - 0x10], eax",
+      "417810: mov eax, dword ptr [ecx]",
+      "417812: cmp eax, ecx",
+      "417814: mov dword ptr [ebp - 4], eax",
+      "417817: je 0x4178b7",
+      "41781d: push esi"
+    ]
+  },
+  {
+    "field": "0xd8",
+    "address": "0x41790c",
+    "context": [
+      "417901: pop ebp",
+      "417902: ret ",
+      "417903: mov eax, dword ptr [ecx + 0x58]",
+      "417906: mov eax, dword ptr [eax + 0x620]",
+      "41790c: mov ecx, dword ptr [eax + 0xd8]",
+      "417912: add eax, 0xd4",
+      "417917: mov eax, dword ptr [ecx]",
+      "417919: cmp eax, ecx",
+      "41791b: mov edi, 0x5f5e100",
+      "417920: mov dword ptr [ebp - 8], 0",
+      "417927: mov dword ptr [ebp - 0x10], ecx",
+      "41792a: mov dword ptr [ebp - 4], eax"
+    ]
+  },
+  {
+    "field": "0xd8",
+    "address": "0x417a1a",
+    "context": [
+      "417a0f: pop ebp",
+      "417a10: ret ",
+      "417a11: mov eax, dword ptr [edi + 0x58]",
+      "417a14: mov eax, dword ptr [eax + 0x620]",
+      "417a1a: mov ecx, dword ptr [eax + 0xd8]",
+      "417a20: add eax, 0xd4",
+      "417a25: mov eax, dword ptr [ecx]",
+      "417a27: cmp eax, ecx",
+      "417a29: mov dword ptr [ebp - 0xc], ecx",
+      "417a2c: mov dword ptr [ebp - 4], eax",
+      "417a2f: je 0x417aba",
+      "417a35: push esi"
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x41cad3",
+    "context": [
+      "41cac5: mov ecx, dword ptr [esi + 0x58]",
+      "41cac8: mov ecx, dword ptr [ecx + 0x620]",
+      "41cace: mov byte ptr [ebp - 0x10], al",
+      "41cad1: xor eax, eax",
+      "41cad3: mov al, byte ptr [esi + 0xcc]",
+      "41cad9: push eax",
+      "41cada: call 0x45dbb0",
+      "41cadf: mov edi, dword ptr [ebp + 8]",
+      "41cae2: cmp dword ptr [edi + 0x14c], 2",
+      "41cae9: sete bl",
+      "41caec: mov byte ptr [ebp + 8], bl",
+      "41caef: mov edx, dword ptr [ebp + 8]"
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x41d114",
+    "context": [
+      "41d0fc: mov cl, byte ptr [edi + 0xbe]",
+      "41d102: mov byte ptr [esi + 0xbe], cl",
+      "41d108: mov dl, byte ptr [edi + 0xc4]",
+      "41d10e: mov byte ptr [esi + 0xc4], dl",
+      "41d114: mov al, byte ptr [edi + 0xcc]",
+      "41d11a: mov byte ptr [esi + 0xcc], al",
+      "41d120: mov cl, byte ptr [edi + 0xd8]",
+      "41d126: pop edi",
+      "41d127: mov byte ptr [esi + 0xd8], cl",
+      "41d12d: pop esi",
+      "41d12e: pop ebp",
+      "41d12f: ret 4"
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x41d11a",
+    "context": [
+      "41d102: mov byte ptr [esi + 0xbe], cl",
+      "41d108: mov dl, byte ptr [edi + 0xc4]",
+      "41d10e: mov byte ptr [esi + 0xc4], dl",
+      "41d114: mov al, byte ptr [edi + 0xcc]",
+      "41d11a: mov byte ptr [esi + 0xcc], al",
+      "41d120: mov cl, byte ptr [edi + 0xd8]",
+      "41d126: pop edi",
+      "41d127: mov byte ptr [esi + 0xd8], cl",
+      "41d12d: pop esi",
+      "41d12e: pop ebp",
+      "41d12f: ret 4",
+      "41d132: nop "
+    ]
+  },
+  {
+    "field": "0xd8",
+    "address": "0x41d120",
+    "context": [
+      "41d108: mov dl, byte ptr [edi + 0xc4]",
+      "41d10e: mov byte ptr [esi + 0xc4], dl",
+      "41d114: mov al, byte ptr [edi + 0xcc]",
+      "41d11a: mov byte ptr [esi + 0xcc], al",
+      "41d120: mov cl, byte ptr [edi + 0xd8]",
+      "41d126: pop edi",
+      "41d127: mov byte ptr [esi + 0xd8], cl",
+      "41d12d: pop esi",
+      "41d12e: pop ebp",
+      "41d12f: ret 4",
+      "41d132: nop ",
+      "41d133: nop "
+    ]
+  },
+  {
+    "field": "0xd8",
+    "address": "0x41d127",
+    "context": [
+      "41d114: mov al, byte ptr [edi + 0xcc]",
+      "41d11a: mov byte ptr [esi + 0xcc], al",
+      "41d120: mov cl, byte ptr [edi + 0xd8]",
+      "41d126: pop edi",
+      "41d127: mov byte ptr [esi + 0xd8], cl",
+      "41d12d: pop esi",
+      "41d12e: pop ebp",
+      "41d12f: ret 4",
+      "41d132: nop ",
+      "41d133: nop ",
+      "41d134: nop ",
+      "41d135: nop "
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x41d9ea",
+    "context": [
+      "41d9dd: mov esi, ecx",
+      "41d9df: mov ecx, dword ptr [esi + 0x58]",
+      "41d9e2: mov ecx, dword ptr [ecx + 0x620]",
+      "41d9e8: xor eax, eax",
+      "41d9ea: mov al, byte ptr [esi + 0xcc]",
+      "41d9f0: push edi",
+      "41d9f1: push eax",
+      "41d9f2: call 0x45dc40",
+      "41d9f7: mov ecx, esi",
+      "41d9f9: call 0x4038e0",
+      "41d9fe: xor ebx, ebx",
+      "41da00: push ebx"
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x42aa76",
+    "context": [
+      "42aa68: mov eax, 9",
+      "42aa6d: je 0x42aa76",
+      "42aa6f: xor eax, eax",
+      "42aa71: mov ecx, 1",
+      "42aa76: mov bl, byte ptr [edx + 0xcc]",
+      "42aa7c: test bl, bl",
+      "42aa7e: je 0x42aa86",
+      "42aa80: mov eax, 1",
+      "42aa85: inc ecx",
+      "42aa86: mov bl, byte ptr [edx + 0xbe]",
+      "42aa8c: test bl, bl",
+      "42aa8e: je 0x42aa96"
+    ]
+  },
+  {
+    "field": "0xd8",
+    "address": "0x42aa96",
+    "context": [
+      "42aa8c: test bl, bl",
+      "42aa8e: je 0x42aa96",
+      "42aa90: mov eax, 2",
+      "42aa95: inc ecx",
+      "42aa96: mov bl, byte ptr [edx + 0xd8]",
+      "42aa9c: test bl, bl",
+      "42aa9e: je 0x42aaa6",
+      "42aaa0: mov eax, 3",
+      "42aaa5: inc ecx",
+      "42aaa6: mov bl, byte ptr [edx + 0xbd]",
+      "42aaac: test bl, bl",
+      "42aaae: je 0x42aab6"
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x43d2ec",
+    "context": [
+      "43d2e4: je 0x43d2ec",
+      "43d2e6: mov eax, dword ptr [ecx]",
+      "43d2e8: push 1",
+      "43d2ea: call dword ptr [eax]",
+      "43d2ec: mov ecx, dword ptr [esi + 0xcc]",
+      "43d2f2: test ecx, ecx",
+      "43d2f4: je 0x43d2fc",
+      "43d2f6: mov edx, dword ptr [ecx]",
+      "43d2f8: push 1",
+      "43d2fa: call dword ptr [edx]",
+      "43d2fc: mov ecx, dword ptr [esi + 0x68]",
+      "43d2ff: test ecx, ecx"
+    ]
+  },
+  {
+    "field": "0xd8",
+    "address": "0x43d548",
+    "context": [
+      "43d540: je 0x43d548",
+      "43d542: mov edx, dword ptr [ecx]",
+      "43d544: push 1",
+      "43d546: call dword ptr [edx]",
+      "43d548: mov ecx, dword ptr [esi + 0xd8]",
+      "43d54e: test ecx, ecx",
+      "43d550: je 0x43d558",
+      "43d552: mov eax, dword ptr [ecx]",
+      "43d554: push 1",
+      "43d556: call dword ptr [eax]",
+      "43d558: mov ecx, dword ptr [esi + 0x80]",
+      "43d55e: test ecx, ecx"
+    ]
+  },
+  {
+    "field": "0xd8",
+    "address": "0x43d6e1",
+    "context": [
+      "43d6d5: mov ecx, dword ptr [edi + 0xc]",
+      "43d6d8: mov edx, dword ptr [edi + 8]",
+      "43d6db: mov eax, dword ptr [0x58d550]",
+      "43d6e0: push ecx",
+      "43d6e1: mov ecx, dword ptr [esi + 0xd8]",
+      "43d6e7: push edx",
+      "43d6e8: push eax",
+      "43d6e9: push ecx",
+      "43d6ea: call 0x42c880",
+      "43d6ef: add esp, 0x10",
+      "43d6f2: mov ecx, dword ptr [ebp - 0xc]",
+      "43d6f5: pop edi"
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x43deb8",
+    "context": [
+      "43deae: nop ",
+      "43deaf: nop ",
+      "43deb0: xor ecx, ecx",
+      "43deb2: mov dword ptr [eax + 0xb8], ecx",
+      "43deb8: mov byte ptr [eax + 0xcc], cl",
+      "43debe: mov byte ptr [eax + 0xbd], cl",
+      "43dec4: mov byte ptr [eax + 0xc4], cl",
+      "43deca: mov byte ptr [eax + 0xd8], cl",
+      "43ded0: mov byte ptr [eax + 0xbe], cl",
+      "43ded6: ret ",
+      "43ded7: nop ",
+      "43ded8: nop "
+    ]
+  },
+  {
+    "field": "0xd8",
+    "address": "0x43deca",
+    "context": [
+      "43deb2: mov dword ptr [eax + 0xb8], ecx",
+      "43deb8: mov byte ptr [eax + 0xcc], cl",
+      "43debe: mov byte ptr [eax + 0xbd], cl",
+      "43dec4: mov byte ptr [eax + 0xc4], cl",
+      "43deca: mov byte ptr [eax + 0xd8], cl",
+      "43ded0: mov byte ptr [eax + 0xbe], cl",
+      "43ded6: ret ",
+      "43ded7: nop ",
+      "43ded8: nop ",
+      "43ded9: nop ",
+      "43deda: nop ",
+      "43dedb: nop "
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x43e3c6",
+    "context": [
+      "43e3b0: cmp edx, 6",
+      "43e3b3: ja 0x43e46f",
+      "43e3b9: jmp dword ptr [edx*4 + 0x43e49c]",
+      "43e3c0: mov byte ptr [esi + 0xc4], bl",
+      "43e3c6: mov byte ptr [esi + 0xcc], bl",
+      "43e3cc: jmp 0x43e46f",
+      "43e3d1: mov byte ptr [esi + 0xc4], bl",
+      "43e3d7: mov byte ptr [esi + 0xd8], bl",
+      "43e3dd: jmp 0x43e46f",
+      "43e3e2: mov byte ptr [esi + 0xbd], bl",
+      "43e3e8: mov byte ptr [esi + 0xbe], bl",
+      "43e3ee: jmp 0x43e46f"
+    ]
+  },
+  {
+    "field": "0xd8",
+    "address": "0x43e3d7",
+    "context": [
+      "43e3c0: mov byte ptr [esi + 0xc4], bl",
+      "43e3c6: mov byte ptr [esi + 0xcc], bl",
+      "43e3cc: jmp 0x43e46f",
+      "43e3d1: mov byte ptr [esi + 0xc4], bl",
+      "43e3d7: mov byte ptr [esi + 0xd8], bl",
+      "43e3dd: jmp 0x43e46f",
+      "43e3e2: mov byte ptr [esi + 0xbd], bl",
+      "43e3e8: mov byte ptr [esi + 0xbe], bl",
+      "43e3ee: jmp 0x43e46f",
+      "43e3f0: mov byte ptr [esi + 0xcc], bl",
+      "43e3f6: mov byte ptr [esi + 0xbe], bl",
+      "43e3fc: jmp 0x43e46f"
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x43e3f0",
+    "context": [
+      "43e3dd: jmp 0x43e46f",
+      "43e3e2: mov byte ptr [esi + 0xbd], bl",
+      "43e3e8: mov byte ptr [esi + 0xbe], bl",
+      "43e3ee: jmp 0x43e46f",
+      "43e3f0: mov byte ptr [esi + 0xcc], bl",
+      "43e3f6: mov byte ptr [esi + 0xbe], bl",
+      "43e3fc: jmp 0x43e46f",
+      "43e3fe: mov byte ptr [esi + 0xc4], bl",
+      "43e404: mov byte ptr [esi + 0xcc], bl",
+      "43e40a: mov byte ptr [esi + 0xd8], bl",
+      "43e410: jmp 0x43e46f",
+      "43e412: mov ecx, edi"
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x43e404",
+    "context": [
+      "43e3f0: mov byte ptr [esi + 0xcc], bl",
+      "43e3f6: mov byte ptr [esi + 0xbe], bl",
+      "43e3fc: jmp 0x43e46f",
+      "43e3fe: mov byte ptr [esi + 0xc4], bl",
+      "43e404: mov byte ptr [esi + 0xcc], bl",
+      "43e40a: mov byte ptr [esi + 0xd8], bl",
+      "43e410: jmp 0x43e46f",
+      "43e412: mov ecx, edi",
+      "43e414: call 0x477110",
+      "43e419: xor edx, edx",
+      "43e41b: mov ecx, 5",
+      "43e420: div ecx"
+    ]
+  },
+  {
+    "field": "0xd8",
+    "address": "0x43e40a",
+    "context": [
+      "43e3f6: mov byte ptr [esi + 0xbe], bl",
+      "43e3fc: jmp 0x43e46f",
+      "43e3fe: mov byte ptr [esi + 0xc4], bl",
+      "43e404: mov byte ptr [esi + 0xcc], bl",
+      "43e40a: mov byte ptr [esi + 0xd8], bl",
+      "43e410: jmp 0x43e46f",
+      "43e412: mov ecx, edi",
+      "43e414: call 0x477110",
+      "43e419: xor edx, edx",
+      "43e41b: mov ecx, 5",
+      "43e420: div ecx",
+      "43e422: cmp edx, 4"
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x43e436",
+    "context": [
+      "43e425: ja 0x43e454",
+      "43e427: jmp dword ptr [edx*4 + 0x43e4b8]",
+      "43e42e: mov byte ptr [esi + 0xc4], bl",
+      "43e434: jmp 0x43e454",
+      "43e436: mov byte ptr [esi + 0xcc], bl",
+      "43e43c: jmp 0x43e454",
+      "43e43e: mov byte ptr [esi + 0xbe], bl",
+      "43e444: jmp 0x43e454",
+      "43e446: mov byte ptr [esi + 0xd8], bl",
+      "43e44c: jmp 0x43e454",
+      "43e44e: mov byte ptr [esi + 0xbd], bl",
+      "43e454: mov ecx, edi"
+    ]
+  },
+  {
+    "field": "0xd8",
+    "address": "0x43e446",
+    "context": [
+      "43e436: mov byte ptr [esi + 0xcc], bl",
+      "43e43c: jmp 0x43e454",
+      "43e43e: mov byte ptr [esi + 0xbe], bl",
+      "43e444: jmp 0x43e454",
+      "43e446: mov byte ptr [esi + 0xd8], bl",
+      "43e44c: jmp 0x43e454",
+      "43e44e: mov byte ptr [esi + 0xbd], bl",
+      "43e454: mov ecx, edi",
+      "43e456: call 0x477110",
+      "43e45b: test bl, al",
+      "43e45d: mov ecx, dword ptr [ebp - 4]",
+      "43e460: push esi"
+    ]
+  },
+  {
+    "field": "0xd8",
+    "address": "0x43e50c",
+    "context": [
+      "43e4fc: mov byte ptr [esi + 0xc4], bl",
+      "43e502: jmp 0x43e540",
+      "43e504: mov byte ptr [esi + 0xbe], bl",
+      "43e50a: jmp 0x43e540",
+      "43e50c: mov byte ptr [esi + 0xd8], bl",
+      "43e512: jmp 0x43e540",
+      "43e514: mov byte ptr [esi + 0xcc], bl",
+      "43e51a: jmp 0x43e540",
+      "43e51c: mov byte ptr [esi + 0xbd], bl",
+      "43e522: jmp 0x43e540",
+      "43e524: push esi",
+      "43e525: mov ecx, edi"
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x43e514",
+    "context": [
+      "43e504: mov byte ptr [esi + 0xbe], bl",
+      "43e50a: jmp 0x43e540",
+      "43e50c: mov byte ptr [esi + 0xd8], bl",
+      "43e512: jmp 0x43e540",
+      "43e514: mov byte ptr [esi + 0xcc], bl",
+      "43e51a: jmp 0x43e540",
+      "43e51c: mov byte ptr [esi + 0xbd], bl",
+      "43e522: jmp 0x43e540",
+      "43e524: push esi",
+      "43e525: mov ecx, edi",
+      "43e527: call 0x43e160",
+      "43e52c: jmp 0x43e540"
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x440212",
+    "context": [
+      "4401fd: add esp, 4",
+      "440200: mov dword ptr [esi + 0xe8], edi",
+      "440206: mov dword ptr [esi + 0xe4], ebx",
+      "44020c: mov byte ptr [esi + 0xd4], bl",
+      "440212: cmp dword ptr [esi + 0xcc], 0x10",
+      "440219: jb 0x44022a",
+      "44021b: mov eax, dword ptr [esi + 0xb8]",
+      "440221: push eax",
+      "440222: call 0x527b8e",
+      "440227: add esp, 4",
+      "44022a: mov dword ptr [esi + 0xcc], edi",
+      "440230: mov dword ptr [esi + 0xc8], ebx"
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x44022a",
+    "context": [
+      "44021b: mov eax, dword ptr [esi + 0xb8]",
+      "440221: push eax",
+      "440222: call 0x527b8e",
+      "440227: add esp, 4",
+      "44022a: mov dword ptr [esi + 0xcc], edi",
+      "440230: mov dword ptr [esi + 0xc8], ebx",
+      "440236: mov ecx, esi",
+      "440238: mov byte ptr [esi + 0xb8], bl",
+      "44023e: mov dword ptr [ebp - 4], 0xffffffff",
+      "440245: call 0x4c4f00",
+      "44024a: mov ecx, dword ptr [ebp - 0xc]",
+      "44024d: pop edi"
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x44d55c",
+    "context": [
+      "44d54e: call 0x4b1ab0",
+      "44d553: jmp 0x44d557",
+      "44d555: xor eax, eax",
+      "44d557: push 0x1e0",
+      "44d55c: mov dword ptr [esi + 0xcc], eax",
+      "44d562: mov edx, dword ptr [eax]",
+      "44d564: push 0x280",
+      "44d569: mov ecx, eax",
+      "44d56b: mov byte ptr [ebp - 4], 0",
+      "44d56f: call dword ptr [edx + 0x60]",
+      "44d572: mov ecx, dword ptr [esi + 0xcc]",
+      "44d578: mov eax, dword ptr [ecx]"
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x44d572",
+    "context": [
+      "44d564: push 0x280",
+      "44d569: mov ecx, eax",
+      "44d56b: mov byte ptr [ebp - 4], 0",
+      "44d56f: call dword ptr [edx + 0x60]",
+      "44d572: mov ecx, dword ptr [esi + 0xcc]",
+      "44d578: mov eax, dword ptr [ecx]",
+      "44d57a: push 1",
+      "44d57c: push 1",
+      "44d57e: call dword ptr [eax + 0x68]",
+      "44d581: mov ecx, dword ptr [esi + 0xcc]",
+      "44d587: push ecx",
+      "44d588: lea ecx, [ebp - 0x98]"
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x44d581",
+    "context": [
+      "44d578: mov eax, dword ptr [ecx]",
+      "44d57a: push 1",
+      "44d57c: push 1",
+      "44d57e: call dword ptr [eax + 0x68]",
+      "44d581: mov ecx, dword ptr [esi + 0xcc]",
+      "44d587: push ecx",
+      "44d588: lea ecx, [ebp - 0x98]",
+      "44d58e: call 0x4a2d10",
+      "44d593: mov edx, dword ptr [0x58d374]",
+      "44d599: mov eax, 0xfffffffb",
+      "44d59e: mov dword ptr [ebp - 0x28], eax",
+      "44d5a1: mov dword ptr [ebp - 0x24], eax"
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x44d800",
+    "context": [
+      "44d7f4: mov ecx, dword ptr [eax + 0xc]",
+      "44d7f7: mov edx, dword ptr [eax + 8]",
+      "44d7fa: mov eax, dword ptr [0x58d550]",
+      "44d7ff: push ecx",
+      "44d800: mov ecx, dword ptr [esi + 0xcc]",
+      "44d806: push edx",
+      "44d807: push eax",
+      "44d808: push ecx",
+      "44d809: call 0x42c880",
+      "44d80e: mov edx, dword ptr [ebp - 0x10]",
+      "44d811: mov eax, dword ptr [esi + 0x5c]",
+      "44d814: mov ecx, dword ptr [eax + 0x7a0]"
+    ]
+  },
+  {
+    "field": "0xd8",
+    "address": "0x44d86f",
+    "context": [
+      "44d863: jne 0x44d8df",
+      "44d865: mov ebx, dword ptr [eax + 0x620]",
+      "44d86b: test ebx, ebx",
+      "44d86d: je 0x44d8df",
+      "44d86f: mov ecx, dword ptr [ebx + 0xd8]",
+      "44d875: mov eax, dword ptr [ecx]",
+      "44d877: cmp eax, ecx",
+      "44d879: mov dword ptr [ebp - 0x14], eax",
+      "44d87c: je 0x44d8df",
+      "44d87e: mov edi, edi",
+      "44d880: mov eax, dword ptr [eax + 0xc]",
+      "44d883: mov edi, dword ptr [eax + 0x7c]"
+    ]
+  },
+  {
+    "field": "0xd8",
+    "address": "0x44d8d2",
+    "context": [
+      "44d8bd: call 0x458350",
+      "44d8c2: mov byte ptr [esi + edi + 0xd0], 1",
+      "44d8ca: lea ecx, [ebp - 0x14]",
+      "44d8cd: call 0x4a6030",
+      "44d8d2: mov ecx, dword ptr [ebx + 0xd8]",
+      "44d8d8: mov eax, dword ptr [ebp - 0x14]",
+      "44d8db: cmp eax, ecx",
+      "44d8dd: jne 0x44d880",
+      "44d8df: mov edx, dword ptr [ebp + 8]",
+      "44d8e2: mov eax, dword ptr [edx + 0x7a0]",
+      "44d8e8: mov ecx, dword ptr [eax + 0x18]",
+      "44d8eb: mov eax, dword ptr [eax + 0xac]"
+    ]
+  },
+  {
+    "field": "0xcc",
+    "address": "0x44e19b",
+    "context": [
+      "44e193: mov byte ptr [ebp - 0x48], al",
+      "44e196: mov esi, dword ptr [ebp + 8]",
+      "44e199: push eax",
+      "44e19a: push eax",
+      "44e19b: mov eax, dword ptr [ebx + 0xcc]",
+      "44e1a1: push eax",
+      "44e1a2: mov ecx, esi",
+      "44e1a4: mov byte ptr [ebp - 4], 1",
+      "44e1a8: call 0x4a3170",
+      "44e1ad: lea ecx, [ebx + 0x6c]",
+      "44e1b0: mov dword ptr [ebp + 8], ecx",
+      "44e1b3: mov dword ptr [ebp - 0x14], 0x18"
+    ]
+  },
+  {
+    "field": "0xd8",
+    "address": "0x44e9b3",
+    "context": [
+      "44e9ab: push edi",
+      "44e9ac: mov edi, ecx",
+      "44e9ae: push 0",
+      "44e9b0: mov dword ptr [ebp - 0x10], eax",
+      "44e9b3: mov eax, dword ptr [edi + 0xd8]",
+      "44e9b9: push 0",
+      "44e9bb: push eax",
+      "44e9bc: mov ecx, ebx",
+      "44e9be: mov dword ptr [ebp - 0x34], edi",
+      "44e9c1: call 0x4a3170",
+      "44e9c6: mov ecx, dword ptr [edi + 0x60]",
+      "44e9c9: push ebx"
+    ]
+  }
+]

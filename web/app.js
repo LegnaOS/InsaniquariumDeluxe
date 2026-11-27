@@ -29,7 +29,9 @@ let config = clone(defaults),
   pendingStart = null,
   showcase = false,
   settlement = null,
-  virtualBanked = 0;
+  virtualBanked = 0,
+  lastSnapshotSync = 0,
+  lastPetRoster = "";
 try {
   const saved = JSON.parse(localStorage.getItem("aqua.config"));
   if (saved) {
@@ -69,6 +71,18 @@ config.modes = {
   storeRefreshPrice: 25,
   ...config.modes,
 };
+// Versioned content fixes preserve an exact copy of prior configuration.
+if (config.contentRevision !== 3) {
+  localStorage.setItem("aqua.config.v02", JSON.stringify(config));
+  for (const m of defaults.monsters)
+    if (!config.monsters.some((v) => v.id === m.id))
+      config.monsters.push(clone(m));
+  const ulysses = config.monsters.find((m) => m.id === "ulysses");
+  if (ulysses?.behavior === "armored") ulysses.behavior = "reflector";
+  if (config.settings.coinValue === 25) config.settings.coinValue = 15;
+  config.contentRevision = 3;
+  localStorage.setItem("aqua.config", JSON.stringify(config));
+}
 try {
   const saved = JSON.parse(localStorage.getItem("aqua.library.v2"));
   if (saved && Array.isArray(saved.profiles) && saved.profiles.length)
@@ -106,6 +120,8 @@ db.archived = db.archived || [];
 try {
   Object.assign(prefs, JSON.parse(localStorage.getItem("aqua.prefs")) || {});
 } catch {}
+for (const p of [...db.profiles, ...db.archived])
+  p.inventory = p.inventory.map((f) => FishAppearance.metadataFor(f));
 const profile = () => db.profiles.find((p) => p.id === db.active);
 function toast(message) {
   $("toast").textContent = message;
@@ -132,6 +148,9 @@ function syncVirtual() {
         "dir",
         "age",
         "coin",
+        "lifetimeMeals",
+        "adultAge",
+        "king",
       ])
         if (fish[key] !== undefined) owned[key] = fish[key];
     }
@@ -147,6 +166,17 @@ function persist() {
     localStorage.setItem("aqua.library.v2", JSON.stringify(db));
     localStorage.setItem("aqua.prefs", JSON.stringify(prefs));
     localStorage.setItem("aqua.lang", lang);
+    if (
+      db.screenSaverProfileId === profile().id &&
+      window.webkit?.messageHandlers?.screenSaverSnapshot &&
+      Date.now() - lastSnapshotSync > 5000
+    ) {
+      lastSnapshotSync = Date.now();
+      window.webkit.messageHandlers.screenSaverSnapshot.postMessage({
+        ...screenSaverSnapshot(),
+        silent: true,
+      });
+    }
   } catch (e) {
     toast(t("saveFail") + e.message);
   }
@@ -155,6 +185,8 @@ function assets() {
   return { ...BASE_ASSETS, ...config.assets };
 }
 async function loadAssets() {
+  let loaded = 0;
+  const total = Object.keys(assets()).length;
   await Promise.all(
     Object.entries(assets()).map(
       ([id, a]) =>
@@ -162,10 +194,13 @@ async function loadAssets() {
           const im = new Image();
           im.onload = () => {
             images[id] = im;
+            loaded++;
+            if ($("loadingProgress"))
+              $("loadingProgress").value = (loaded / total) * 100;
             resolve();
           };
           im.onerror = () => reject(Error(id));
-          im.src = a.src;
+          im.src = window.FISH_LAYER_DATA?.[id] || a.src;
         }),
     ),
   );
@@ -185,10 +220,10 @@ function sprite(ctx, key, x, y, w, h, row = 0, flip = false, frame = 0) {
     Math.floor(row % a.rows) * sh,
     sw,
     sh,
-    -w / 2,
-    -h / 2,
-    w,
-    h,
+    (-Math.min(w / sw, h / sh) * sw) / 2,
+    (-Math.min(w / sw, h / sh) * sh) / 2,
+    Math.min(w / sw, h / sh) * sw,
+    Math.min(w / sw, h / sh) * sh,
   );
   ctx.restore();
 }
@@ -206,11 +241,16 @@ function preview(key) {
   return im;
 }
 const audio = {};
-let musicCtx = null,
-  musicTimer = null;
+
 function sound(key) {
   if (!prefs.sfx) return;
-  const aliases = { win: "points", lost: "die", coin: "points" };
+  const aliases = {
+    win: "applause",
+    lost: "die",
+    coin: "points",
+    explosion: "hit",
+    laser: "zap",
+  };
   key = aliases[key] || key;
   if (
     ![
@@ -228,6 +268,11 @@ function sound(key) {
       "hatch",
       "bonus",
       "roar",
+      "applause",
+      "grow",
+      "tapglass",
+      "ricochet",
+      "zap",
       "explosion",
     ].includes(key)
   )
@@ -239,35 +284,31 @@ function sound(key) {
     audio[key].play().catch(() => {});
   } catch {}
 }
-// Lightweight generated ambient score; effects use the original local assets.
 function music() {
-  if (!musicCtx) {
-    try {
-      musicCtx = new (window.AudioContext || window.webkitAudioContext)();
-    } catch {
-      return;
-    }
-  }
-  if (musicCtx.state === "suspended") musicCtx.resume();
-  if (musicTimer) return;
-  let note = 0;
-  const notes = [196, 246.94, 293.66, 369.99, 329.63, 293.66, 246.94, 220];
-  musicTimer = setInterval(() => {
-    if (!prefs.music || document.hidden) return;
-    const now = musicCtx.currentTime,
-      o = musicCtx.createOscillator(),
-      g = musicCtx.createGain();
-    o.type = "sine";
-    o.frequency.value =
-      notes[note++ % notes.length] * (game?.aliens.length ? 0.5 : 1);
-    g.gain.setValueAtTime(0, now);
-    g.gain.linearRampToValueAtTime(prefs.music * 0.08, now + 0.2);
-    g.gain.exponentialRampToValueAtTime(0.0001, now + 1.5);
-    o.connect(g);
-    g.connect(musicCtx.destination);
-    o.start(now);
-    o.stop(now + 1.6);
-  }, 750);
+  AudioSystem.unlock();
+  updateMusic();
+}
+function updateMusic() {
+  AudioSystem.setContext({
+    screen,
+    mode: game?.mode || "adventure",
+    tank: game?.stage?.tank || 1,
+    invasion: screen === "game" && Boolean(game?.aliens.length),
+    warning:
+      screen === "game" &&
+      game?.mode !== "virtual" &&
+      !game?.aliens.length &&
+      game?.status === "playing" &&
+      game.stage.waveSeconds /
+        game.difficulty /
+        (game.mode === "challenge" ? 1 + game.time / 180 : 1) -
+        game.wave <=
+        2.75,
+    phase: game?.status === "won" && settlement?.pet ? "hatch" : undefined,
+    paused: document.hidden || (screen === "game" && paused),
+    volume: prefs.music,
+    outcome: screen === "game" ? game?.status : "playing",
+  });
 }
 document.addEventListener("pointerdown", music, { once: true });
 function header() {
@@ -293,9 +334,11 @@ function showScreen(name) {
   for (const s of ["home", "page", "game"]) $(s + "Screen").hidden = s !== name;
   screen = name;
   header();
+  updateMusic();
 }
 function leaveGame() {
   persist();
+  AudioSystem.stopFishSong();
   paused = true;
   showcase = false;
   document.body.classList.remove("showcase");
@@ -308,6 +351,8 @@ function home() {
 }
 function page(title, render) {
   leaveGame();
+  $("pageScreen").classList.remove("isShop");
+  $("pageCounter").className = "";
   showScreen("page");
   $("pageTitle").textContent = title;
   $("pageCounter").textContent = "";
@@ -411,8 +456,18 @@ function modePage(mode) {
           card,
           t("shellReward") + ": " + config.modes.challengeRewards[tank],
         );
-      const b = btn(ok ? t("choosePets") : t("locked"), () =>
-        choosePets({ mode, level: index }),
+      const b = btn(
+        ok
+          ? t(
+              mode === "adventure" && stage.id === "final_boss"
+                ? "start"
+                : "choosePets",
+            )
+          : t("locked"),
+        () =>
+          mode === "adventure" && stage.id === "final_boss"
+            ? startGame(mode, index)
+            : choosePets({ mode, level: index }),
       );
       b.disabled = !ok;
       card.append(b);
@@ -574,6 +629,10 @@ function virtualToolbar() {
       ["star", "feedStar"],
       ["beetle", "feedBeetle"],
       ["carnivore", "carnivore"],
+      ["ultravore", "ultravore"],
+      ["pizza", "pizza"],
+      ["icecream", "icecream"],
+      ["chicken", "chicken"],
     ]) {
       const o = el("option", t(label));
       o.value = value;
@@ -590,6 +649,7 @@ function virtualToolbar() {
       btn(t("fishCollection"), fishPage),
       btn(t("choosePets"), () => choosePets({ mode: "virtual", level: 0 })),
       btn(t("tankOptions"), tankOptions),
+      btn(t("screenSaver"), screenSaverOptions),
       btn(t("showcase"), () => {
         showcase = true;
         document.body.classList.add("showcase");
@@ -678,6 +738,11 @@ function prestoPicker() {
 }
 function hud() {
   if (!game) return;
+  const roster = game.pets.map((p) => p.id + ":" + (p.form || "")).join();
+  if (lastPetRoster !== roster) {
+    lastPetRoster = roster;
+    renderShop();
+  }
   const balance = "◈ " + profile().shells.toLocaleString() + " " + t("shells");
   if ($("shellBalance").textContent !== balance)
     $("shellBalance").textContent = balance;
@@ -745,6 +810,9 @@ function hud() {
   $("banner").textContent = t(
     paused ? "paused" : game.aliens.length ? "attack" : "radar",
   );
+  if (game.bossSurvival)
+    $("eggCount").textContent =
+      t("survivingPets") + " " + game.pets.length + "/" + game.totalBossPets;
   $("overlay").hidden = game.status === "playing";
   if (game.status !== "playing" && !settlement) settleGame();
 }
@@ -776,11 +844,31 @@ function settleGame() {
         ? formatTime(game.time)
         : t(won ? "winDetail" : "lostDetail");
   $("reward").replaceChildren();
+  if (game.bossSurvival) {
+    paragraph(
+      $("reward"),
+      t("survivingPets") + " " + game.pets.length + "/" + game.totalBossPets,
+    );
+    if (game.deadPets.length)
+      paragraph(
+        $("reward"),
+        t("fallenPets") +
+          ": " +
+          game.deadPets
+            .map((p) => PETS.find((v) => v.id === p.id)?.[lang] || p.id)
+            .join("、"),
+      );
+  }
   if (settlement.reward)
     paragraph($("reward"), "◈ " + t("shellReward") + " " + settlement.reward);
   if (settlement.pet) {
     const pet = PETS.find((p) => p.id === settlement.pet);
-    $("reward").append(icon(pet.asset));
+    const hatch = el("canvas");
+    hatch.id = "hatchCanvas";
+    hatch.width = 180;
+    hatch.height = 150;
+    settlement.hatchStarted = performance.now();
+    $("reward").append(hatch);
     paragraph($("reward"), t("petReward") + " · " + pet[lang]);
   }
   $("continue").textContent = !won
@@ -805,12 +893,19 @@ function settleGame() {
       return;
     }
     if (game.mode === "bonus") {
-      choosePets({ mode: "adventure", level: game.level });
+      {
+        const level = game.level;
+        if (config.levels[level].id === "final_boss")
+          startGame("adventure", level);
+        else choosePets({ mode: "adventure", level });
+      }
       return;
     }
-    if (game.mode === "adventure" && game.level < config.levels.length - 1)
-      choosePets({ mode: "adventure", level: game.level + 1 });
-    else home();
+    if (game.mode === "adventure" && game.level < config.levels.length - 1) {
+      const next = game.level + 1;
+      if (config.levels[next].id === "final_boss") startGame("adventure", next);
+      else choosePets({ mode: "adventure", level: next });
+    } else home();
   };
   header();
 }
@@ -859,29 +954,285 @@ $("gameMenu").onclick = () => {
 $("tank").onpointerdown = (e) => {
   if (!game || paused || $("modal").open || $("admin").open) return;
   const r = $("tank").getBoundingClientRect();
-  game.click(
-    ((e.clientX - r.left) * 960) / r.width,
-    ((e.clientY - r.top) * 600) / r.height,
-  );
+  const x = ((e.clientX - r.left) * 960) / r.width,
+    y = ((e.clientY - r.top) * 600) / r.height;
+  const singer =
+    game.mode === "virtual" &&
+    game.fish.find(
+      (f) =>
+        (f.trait === "musical" || f.traits?.includes("musical")) &&
+        Math.hypot(f.x - x, f.y - y) < 30,
+    );
+  if (singer) playFish(singer);
+  else game.click(x, y);
   syncVirtual();
   hud();
 };
+$("tank").oncontextmenu = (e) => {
+  e.preventDefault();
+  if (!game || paused) return;
+  const r = $("tank").getBoundingClientRect(),
+    x = ((e.clientX - r.left) * 960) / r.width,
+    y = ((e.clientY - r.top) * 600) / r.height;
+  const presto = game.pets.find(
+    (p) => p.id === "presto" && Math.hypot(p.x - x, p.y - y) < 50,
+  );
+  if (presto) prestoPicker();
+  else {
+    game.scareFish?.(x, y);
+    sound("tapglass");
+  }
+};
+function fishIcon(fish) {
+  const c = document.createElement("canvas");
+  c.width = 120;
+  c.height = 96;
+  const spec = FISH_TYPES[fish.type] || FISH_TYPES.guppy;
+  if (
+    !FishAppearance.draw(
+      c.getContext("2d"),
+      { ...fish, grown: fish.grown || 1, dir: -1 },
+      images,
+      60,
+      48,
+      90,
+      90,
+      0,
+    )
+  )
+    sprite(c.getContext("2d"), spec.asset, 60, 48, 90, 90, spec.row || 0);
+  return c;
+}
+function playFish(fish) {
+  const songs = AudioSystem.getFishSongState?.();
+  if (songs?.playing) AudioSystem.stopFishSong();
+  else AudioSystem.playFishSong(fish.songId || "furelise");
+}
+function buyStoreOffer(offer) {
+  const p = profile();
+  if (offer.sold || offer.owned) {
+    toast(t(offer.owned ? "owned" : "sold"));
+    return;
+  }
+  if (p.shells < offer.price) {
+    toast(t("noMoney"));
+    return;
+  }
+  const commit = (name) => {
+    if (P.purchase(p, offer, name)) {
+      const f = p.inventory[p.inventory.length - 1];
+      if (offer.kind === "fish")
+        Object.assign(f, FishAppearance.metadataFor(f));
+      sound("buy");
+      persist();
+      storePage();
+    } else toast(t("noMoney"));
+  };
+  if (offer.kind === "fish") {
+    modal(t("fishName"), (body) => {
+      const input = el("input");
+      input.value = offer[lang];
+      input.maxLength = 24;
+      body.append(
+        fishIcon(offer),
+        input,
+        btn(t("purchase"), () => {
+          if (!input.value.trim()) return;
+          $("modal").close();
+          commit(input.value.trim());
+        }),
+      );
+    });
+  } else commit();
+}
+let shopCategory = "fish",
+  shopPage = 0,
+  shopPreviews = [];
+function paintShopPreview(canvas, offer, time = 0) {
+  const c = canvas.getContext("2d");
+  c.clearRect(0, 0, 120, 96);
+  if (offer.kind === "fish") {
+    const spec = FISH_TYPES[offer.type] || FISH_TYPES.guppy;
+    if (
+      !FishAppearance.draw(
+        c,
+        { ...offer, grown: 1, dir: -1 },
+        images,
+        60,
+        48,
+        90,
+        90,
+        time,
+      )
+    )
+      sprite(
+        c,
+        spec.asset,
+        60,
+        48,
+        90,
+        90,
+        spec.row || 0,
+        false,
+        Math.floor(time * 8),
+      );
+  } else {
+    const asset =
+      offer.id === "attractor"
+        ? "aastore"
+        : offer.id === "bubbulator"
+          ? "bubbulatorstore"
+          : offer.asset;
+    sprite(c, asset, 60, 48, 76, 82);
+  }
+}
+function shopSlot(offer, rect, kind) {
+  const button = btn(
+    "",
+    () => {
+      if (offer.owned || offer.sold) {
+        toast(t(offer.owned ? "owned" : "sold"));
+        return;
+      }
+      if (profile().shells < offer.price) {
+        toast(t("noMoney") + " · " + offer.price + " ◈");
+        return;
+      }
+      buyStoreOffer(offer);
+    },
+    "shopSlot " + kind,
+  );
+  Object.assign(button.style, {
+    left: rect.x + "px",
+    top: rect.y + "px",
+    width: rect.w + "px",
+    height: rect.h + "px",
+  });
+  button.dataset.offerId = offer.id;
+  button.setAttribute(
+    "aria-label",
+    offer[lang] +
+      " · " +
+      offer.price +
+      " " +
+      t("shells") +
+      " · " +
+      t(offer.owned ? "owned" : offer.sold ? "sold" : "purchase"),
+  );
+  const poor = profile().shells < offer.price;
+  button.classList.toggle("poor", poor);
+  button.classList.toggle("sold", offer.sold);
+  button.classList.toggle("owned", offer.owned);
+  if (kind === "backdropSlot") {
+    const image = preview(offer.asset);
+    button.append(image);
+  } else {
+    const canvas = el("canvas");
+    canvas.width = 120;
+    canvas.height = 96;
+    canvas.className = "shopItemArt";
+    paintShopPreview(canvas, offer);
+    shopPreviews.push({ canvas, offer });
+    button.append(canvas);
+  }
+  button.append(
+    el("span", offer[lang], "shopSlotName"),
+    el("span", offer.owned ? t("owned") : offer.price + " ◈", "shopSlotPrice"),
+  );
+  if (offer.sold) button.append(el("span", t("sold"), "shopSlotStatus"));
+  return button;
+}
+function fitStore() {
+  const viewport = $("shopViewport"),
+    scene = $("shopScene");
+  if (screen !== "page" || !viewport || !scene) return;
+  const footer = $("shopActions");
+  const availableWidth = Math.min(960, $("pageContent").clientWidth || 960);
+  const availableHeight = Math.max(
+    240,
+    window.innerHeight -
+      viewport.getBoundingClientRect().top -
+      (footer?.offsetHeight || 44) -
+      30,
+  );
+  const size = ShopLayout.fit(availableWidth, availableHeight);
+  viewport.style.width = size.width + "px";
+  viewport.style.height = size.height + "px";
+  scene.style.transform = "scale(" + size.scale + ")";
+}
 function storePage() {
   const render = (body) => {
+    $("pageScreen").classList.add("isShop");
     $("pageTitle").textContent = t("store");
-    const p = profile();
-    const banner = el("div", undefined, "storebanner");
-    banner.append(el("h2", t("store")));
-    paragraph(banner, t("storeInfo"));
-    body.append(banner);
-    const bar = el("div", undefined, "toolbar");
-    bar.append(
+    shopPreviews = [];
+    const offers = P.offers(profile(), config, FISH_TYPES, PETS),
+      model = ShopLayout.view(offers, shopCategory, shopPage);
+    shopPage = model.index;
+    const nav = $("pageCounter");
+    nav.replaceChildren();
+    nav.className = "shopNavigation";
+    const categories = el("select");
+    categories.setAttribute("aria-label", t("shopCategory"));
+    for (const [id, label] of [
+      ["fish", "shopFish"],
+      ["backgrounds", "shopBackdrops"],
+      ["rewards", "shopRewards"],
+    ]) {
+      const option = el("option", t(label));
+      option.value = id;
+      categories.append(option);
+    }
+    categories.value = shopCategory;
+    categories.onchange = () => {
+      shopCategory = categories.value;
+      shopPage = 0;
+      storePage();
+    };
+    const previous = btn("‹", () => {
+        shopPage--;
+        storePage();
+      }),
+      next = btn("›", () => {
+        shopPage++;
+        storePage();
+      });
+    previous.setAttribute("aria-label", t("previous"));
+    next.setAttribute("aria-label", t("nextPage"));
+    previous.disabled = model.index === 0;
+    next.disabled = model.index + 1 >= model.pages;
+    nav.append(
+      categories,
+      previous,
+      el("span", model.index + 1 + " / " + model.pages),
+      next,
+    );
+    const viewport = el("div", undefined, "shopViewport");
+    viewport.id = "shopViewport";
+    const scene = el("div", undefined, "shopScene");
+    scene.id = "shopScene";
+    viewport.append(scene);
+    model.top.forEach((offer, i) =>
+      scene.append(shopSlot(offer, ShopLayout.TOP[i], "fishSlot")),
+    );
+    model.side.forEach((offer, i) =>
+      scene.append(shopSlot(offer, ShopLayout.SIDE[i], "sideSlot")),
+    );
+    if (model.backdrop)
+      scene.append(
+        shopSlot(model.backdrop, ShopLayout.BACKDROP, "backdropSlot"),
+      );
+    scene.append(el("div", profile().shells.toLocaleString(), "shopWallet"));
+    body.append(viewport);
+    const actions = el("div", undefined, "shopActions");
+    actions.id = "shopActions";
+    actions.append(
       btn(t("virtual"), openVirtual),
       btn(t("fishCollection"), fishPage),
       btn(
         t("refreshStore") + " · " + config.modes.storeRefreshPrice + " ◈",
         () => {
-          if (P.refreshShop(p, config)) {
+          if (P.refreshShop(profile(), config)) {
+            shopPage = 0;
             persist();
             storePage();
           } else toast(t("noMoney"));
@@ -889,53 +1240,16 @@ function storePage() {
       ),
       el(
         "span",
-        t("restockIn") + " " + Math.ceil(P.syncShop(p, config) / 3600000) + "h",
+        t("restockIn") +
+          " " +
+          Math.ceil(P.syncShop(profile(), config) / 3600000) +
+          "h",
       ),
     );
-    body.append(bar);
-    const grid = el("div", undefined, "grid");
-    body.append(grid);
-    for (const offer of P.offers(p, config, FISH_TYPES, PETS)) {
-      const card = el("div", undefined, "card");
-      card.append(
-        offer.kind === "background"
-          ? preview(offer.asset)
-          : icon(offer.asset, FISH_TYPES[offer.type]?.row || 0),
-        el("h3", offer[lang]),
-        el("div", offer.price + " ◈", "price"),
-      );
-      const buy = btn(
-        offer.owned ? t("owned") : offer.sold ? t("sold") : t("purchase"),
-        () => {
-          const commit = (name) => {
-            if (P.purchase(p, offer, name)) {
-              sound("buy");
-              persist();
-              storePage();
-            } else toast(t("noMoney"));
-          };
-          if (offer.kind === "fish") {
-            modal(t("fishName"), (body) => {
-              const input = el("input");
-              input.value = offer[lang];
-              input.maxLength = 24;
-              body.append(
-                input,
-                btn(t("purchase"), () => {
-                  if (!input.value.trim()) return;
-                  $("modal").close();
-                  commit(input.value.trim());
-                }),
-              );
-            });
-          } else commit();
-        },
-      );
-      buy.disabled = offer.owned || offer.sold || p.shells < offer.price;
-      card.append(buy);
-      grid.append(card);
-    }
+    body.append(actions);
     header();
+    fitStore();
+    requestAnimationFrame(fitStore);
   };
   page(t("store"), render);
 }
@@ -944,7 +1258,30 @@ function fishPage() {
     $("pageTitle").textContent = t("fishCollection");
     const p = profile(),
       bar = el("div", undefined, "toolbar");
-    bar.append(btn(t("virtual"), openVirtual), btn(t("store"), storePage));
+    bar.append(
+      btn(t("virtual"), openVirtual),
+      btn(t("store"), storePage),
+      btn(t("showAll"), () => {
+        P.showAllFish(p, true);
+        persist();
+        fishPage();
+      }),
+      btn(t("hideAll"), () => {
+        P.showAllFish(p, false);
+        persist();
+        fishPage();
+      }),
+    );
+    bar.append(
+      el(
+        "span",
+        t("fishCapacity") +
+          ": " +
+          p.inventory.filter((f) => f.active).length +
+          "/" +
+          P.displayCapacity(p),
+      ),
+    );
     body.append(bar);
     if (!p.inventory.length) paragraph(body, t("noFish"), "empty");
     const grid = el("div", undefined, "grid");
@@ -952,11 +1289,14 @@ function fishPage() {
     for (const fish of p.inventory) {
       const spec = FISH_TYPES[fish.type] || FISH_TYPES.guppy,
         card = el("div", undefined, "card");
-      card.append(icon(spec.asset, spec.row), el("h3", fish.name));
+      card.append(fishIcon(fish), el("h3", fish.name));
       paragraph(
         card,
         spec[lang] + " · " + (fish.active ? t("showFish") : t("hideFish")),
       );
+      card.append(btn(t("fishDetails"), () => fishDetails(fish)));
+      if (fish.trait === "musical" || fish.traits?.includes("musical"))
+        card.append(btn(t("playSong"), () => playFish(fish)));
       const input = el("input");
       input.value = fish.name;
       input.maxLength = 24;
@@ -973,7 +1313,7 @@ function fishPage() {
         btn(t(fish.active ? "hideFish" : "showFish"), () => {
           if (
             !fish.active &&
-            p.inventory.filter((f) => f.active).length >= 10
+            p.inventory.filter((f) => f.active).length >= P.displayCapacity(p)
           ) {
             toast(t("capacity"));
             return;
@@ -1035,7 +1375,24 @@ function tankOptions() {
       b.append(preview(key));
       b.style.width = "140px";
       if (key === p.background) b.style.borderColor = "#aaffbc";
-      bar.append(b);
+      const cell = el("div", undefined, "backdropChoice");
+      cell.append(b);
+      const sale = btn(t("sellBackdrop"), () => {
+        if (p.backgrounds.length <= 1) {
+          toast(t("cannotSellOnlyBackdrop"));
+          return;
+        }
+        if (confirm(t("confirmSell"))) {
+          P.sellBackdrop(p, key);
+          if (game?.mode === "virtual")
+            game.config.levels[game.level].background = p.background;
+          persist();
+          tankOptions();
+        }
+      });
+      sale.disabled = p.backgrounds.length <= 1;
+      cell.append(sale);
+      bar.append(cell);
     }
     body.append(bar);
     for (const key of [
@@ -1126,8 +1483,22 @@ function options() {
     paragraph(
       body,
       lang === "zh"
-        ? "背景音乐为重制环境旋律；原版 MO3 音乐尚未转换。"
-        : "Background music is a generated ambient score; original MO3 music is not yet converted.",
+        ? "背景音乐已从原版 MO3 解码，保留原曲循环；音乐鱼使用随附原谱。"
+        : "Background music is decoded from the original MO3 modules with original loops; musical fish use shipped scores.",
+    );
+    const state = AudioSystem.getState();
+    paragraph(
+      body,
+      t("musicSource") +
+        ": " +
+        (state.originalSource || "—") +
+        " · " +
+        (state.track || "—") +
+        " · " +
+        (state.playing ? "▶" : "Ⅱ") +
+        " " +
+        Math.floor(state.position) +
+        "s",
     );
   });
 }
@@ -1425,6 +1796,9 @@ function checkBackup(backup) {
         !Number.isFinite(f.price)
       )
         throw Error("fish");
+    for (const f of p.inventory)
+      if (f.appearance && !FishAppearance.validAppearance(f.appearance))
+        throw Error("fish appearance");
     for (const s of Object.values(p.saves)) Game.restore(backup.config, s);
   }
   if (!backup.db.profiles.some((p) => p.id === backup.db.active))
@@ -1505,7 +1879,7 @@ function draw() {
     const def = FISH_TYPES[f.type] || FISH_TYPES.guppy;
     let row =
       f.type === "guppy"
-        ? f.starred
+        ? f.king
           ? 3
           : Math.min(2, Math.floor(f.grown))
         : def.row || 0;
@@ -1515,7 +1889,25 @@ function draw() {
       key = f.animation === "eat" ? "smalleat" : "smallturn";
     if (f.hunger > game.settings.hungerSeconds * 0.65 && key === "smallswim")
       key = "hungryswim";
-    sprite(ctx, key, f.x, f.y, size, size, row, f.dir > 0, frame);
+    if (!(
+      virtual &&
+      FishAppearance.draw(ctx, f, images, f.x, f.y, size, size, game.time)
+    )) {
+      ctx.save();
+      if (f.starred && !f.king) ctx.filter = "saturate(.7) brightness(1.15)";
+      sprite(
+        ctx,
+        key,
+        f.x,
+        f.y,
+        size,
+        size,
+        row,
+        f.dir > 0 !== (f.trait === "reverse"),
+        frame,
+      );
+      ctx.restore();
+    }
     if (
       ((!virtual || v.showHungry) &&
         f.hunger > game.settings.hungerSeconds * 0.65) ||
@@ -1538,6 +1930,18 @@ function draw() {
   }
   for (const food of game.food) {
     const type = food.foodType || "food";
+    if (type === "ultravore") {
+      sprite(ctx, "ultravore", food.x, food.y, 45, 45, 0, false, frame);
+      continue;
+    }
+    if (["pizza", "icecream", "chicken"].includes(type)) {
+      sprite(ctx, type === "pizza" ? "pizza2" : type, food.x, food.y, 40, 40);
+      continue;
+    }
+    if (type === "potion") {
+      sprite(ctx, "food", food.x, food.y, 35, 35, 2, false, frame);
+      continue;
+    }
     sprite(
       ctx,
       ["guppy", "carnivore"].includes(type)
@@ -1592,10 +1996,47 @@ function draw() {
       frame,
     );
     ctx.restore();
+    if (a.behavior === "twin") {
+      for (const head of game.alienTargets(a)) {
+        ctx.strokeStyle = "#ffcf8888";
+        ctx.beginPath();
+        ctx.arc(head.x, head.y, 17, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+    }
     ctx.fillStyle = "#122a36";
     ctx.fillRect(a.x - 40, a.y - 65, 80, 7);
     ctx.fillStyle = a.blue ? "#80d7ff" : "#ff9370";
     ctx.fillRect(a.x - 40, a.y - 65, 80 * Math.max(0, a.hp / a.maxHP), 7);
+  }
+  for (const fx of game.visuals || []) {
+    const progress = 1 - fx.life / fx.duration;
+    ctx.save();
+    ctx.globalAlpha = Math.max(0, Math.min(1, fx.life / 0.25));
+    const key =
+      fx.type === "death"
+        ? fx.asset
+        : fx.type === "growth"
+          ? "sparkle"
+          : fx.type === "hatch"
+            ? "hatchanimation"
+            : fx.type === "warp"
+              ? "warphole"
+              : "explosion";
+    const a = assets()[key];
+    if (a)
+      sprite(
+        ctx,
+        key,
+        fx.x,
+        fx.y - (fx.type === "death" ? progress * 40 : 0),
+        fx.type === "death" ? 90 : 120,
+        fx.type === "death" ? 90 : 120,
+        fx.row || 0,
+        fx.dir > 0,
+        Math.min(a.cols - 1, Math.floor(progress * a.cols)),
+      );
+    ctx.restore();
   }
   for (const p of game.projectiles)
     sprite(
@@ -1646,21 +2087,65 @@ function fitGame() {
       Math.min(1120, available * 1.6 + width - canvasBox.width) + "px";
   }
 }
-window.addEventListener("resize", fitGame);
+window.addEventListener("resize", () => {
+  fitGame();
+  fitStore();
+});
 let last = 0,
   saveAt = 0,
   hudAt = 0;
 function loop(now) {
   const dt = last ? Math.min((now - last) / 1000, 0.05) : 0;
   last = now;
+  if (
+    screen === "page" &&
+    $("shopScene") &&
+    !$("modal").open &&
+    !$("admin").open
+  )
+    for (const item of shopPreviews)
+      paintShopPreview(item.canvas, item.offer, now / 1000);
   if (game && screen === "game") {
     if (!paused && !$("modal").open && !$("admin").open && !document.hidden)
       game.step(dt);
     for (const event of game.events.splice(0)) sound(event);
     draw();
+    const hatch = $("hatchCanvas");
+    if (hatch && settlement?.pet) {
+      const hc = hatch.getContext("2d"),
+        elapsed = (now - settlement.hatchStarted) / 1000;
+      hc.clearRect(0, 0, 180, 150);
+      if (elapsed < 1.2)
+        sprite(
+          hc,
+          "hatchanimation",
+          90,
+          75,
+          145,
+          145,
+          0,
+          false,
+          Math.min(2, Math.floor(elapsed * 2.5)),
+        );
+      else {
+        const pet = PETS.find((p) => p.id === settlement.pet);
+        sprite(
+          hc,
+          pet.asset,
+          90,
+          75,
+          130,
+          130,
+          0,
+          false,
+          Math.floor(elapsed * 10),
+        );
+      }
+    }
     if (now - hudAt > 100) {
       syncVirtual();
       hud();
+      updateMusic();
       hudAt = now;
     }
   }
@@ -1699,6 +2184,10 @@ loadAssets()
   .then(() => {
     header();
     home();
+    window.webkit?.messageHandlers?.screenSaverEarnings?.postMessage(true);
+    $("enterAquarium").disabled = false;
+    $("loadingLabel").textContent =
+      lang === "zh" ? "素材已就绪" : "Ready to play";
     requestAnimationFrame(loop);
   })
   .catch((e) => toast("Asset loading error: " + e.message));
@@ -1706,3 +2195,149 @@ loadAssets()
 window.addEventListener("error", (e) =>
   toast((lang === "zh" ? "界面错误：" : "UI error: ") + e.message),
 );
+
+function fishDetails(fish) {
+  modal(t("fishDetails"), (body) => {
+    body.append(fishIcon(fish), el("h3", fish.name));
+    const grid = el("dl", undefined, "fishFacts");
+    const spec = FISH_TYPES[fish.type] || FISH_TYPES.guppy,
+      trait = FishAppearance.traits[fish.trait] || FishAppearance.traits.normal;
+    const data = [
+      [t("birthDate"), fish.birthDate || "—"],
+      [
+        t("palette"),
+        fish.appearance
+          ? Object.values(fish.appearance)
+              .map((c) => (Array.isArray(c) ? c.join(",") : ""))
+              .join(" / ")
+          : "—",
+      ],
+      [t("boughtDate"), fish.boughtDay || "—"],
+      [t("purchasePrice"), fish.price + " ◈"],
+      [
+        t("resalePrice"),
+        (fish.boughtDay === new Date().toDateString()
+          ? fish.price
+          : Math.floor(fish.price / 2)) + " ◈",
+      ],
+      [t("hometown"), fish[lang === "zh" ? "hometownZh" : "hometownEn"] || "—"],
+      [
+        t("mentalState"),
+        t(
+          fish.feedCount >= 3
+            ? "wellFed"
+            : fish.hunger > config.settings.hungerSeconds * 0.65
+              ? "hungry"
+              : "content",
+        ),
+      ],
+      [
+        t("trait"),
+        (fish.traits || [fish.trait || "normal"])
+          .map((k) => FishAppearance.traits[k]?.[lang] || k)
+          .join(" · "),
+      ],
+      [t("diet"), t(fish.customDiet || spec.diet)],
+    ];
+    for (const [key, value] of data)
+      grid.append(el("dt", key), el("dd", value));
+    body.append(grid);
+    paragraph(body, trait[lang === "zh" ? "descriptionZh" : "descriptionEn"]);
+    paragraph(body, fish[lang === "zh" ? "notesZh" : "notesEn"] || "");
+    if (fish.trait === "musical" || fish.traits?.includes("musical")) {
+      const selector = el("select");
+      for (const song of Object.values(
+        window.ORIGINAL_FISH_SONGS?.songs || {},
+      )) {
+        if (!song?.id) continue;
+        const o = el("option", song.attributes?.title || song.id);
+        o.value = song.id;
+        selector.append(o);
+      }
+      if (!selector.options.length) {
+        const o = el("option", "Für Elise");
+        o.value = "furelise";
+        selector.append(o);
+      }
+      selector.value = fish.songId || "furelise";
+      selector.onchange = () => {
+        fish.songId = selector.value;
+        persist();
+      };
+      body.append(
+        selector,
+        btn(t("playSong"), () => playFish(fish)),
+        btn(t("stopSong"), () => AudioSystem.stopFishSong()),
+      );
+    }
+  });
+}
+function screenSaverSnapshot() {
+  syncVirtual();
+  const p = profile();
+  return {
+    version: 1,
+    profileId: p.id,
+    config: clone(config),
+    fish: clone(p.inventory.filter((f) => f.active)),
+    pets: [...p.selectedPets.slice(0, petLimit("virtual"))],
+    background: p.background,
+    backgrounds: [...p.backgrounds],
+    options: {
+      ...p.virtualOptions,
+      showBubbulator:
+        p.upgrades.includes("bubbulator") && p.virtualOptions.showBubbulator,
+      showAttractor:
+        p.upgrades.includes("attractor") && p.virtualOptions.showAttractor,
+      alienAttractor:
+        p.upgrades.includes("attractor") && p.virtualOptions.showAttractor,
+      enableSound: Boolean(p.virtualOptions.screenSaverSound),
+    },
+    generatedAt: Date.now(),
+  };
+}
+function screenSaverOptions() {
+  modal(t("screenSaver"), (body) => {
+    paragraph(body, t("screenSaverHint"));
+    toggleRow(
+      body,
+      t("screenSaverSound"),
+      profile().virtualOptions,
+      "screenSaverSound",
+    );
+    const native = window.webkit?.messageHandlers;
+    body.append(
+      btn(t("syncScreenSaver"), () => {
+        const snapshot = screenSaverSnapshot();
+        if (native?.screenSaverSnapshot) {
+          db.screenSaverProfileId = profile().id;
+          lastSnapshotSync = Date.now();
+          native.screenSaverSnapshot.postMessage(snapshot);
+          localStorage.setItem("aqua.library.v2", JSON.stringify(db));
+        } else downloadJSON(snapshot, "screensaver.json");
+      }),
+      btn(t("revealScreenSaver"), () =>
+        native?.revealScreenSaver?.postMessage(true),
+      ),
+      btn(t("collectScreenSaver"), () => {
+        native?.screenSaverEarnings?.postMessage(true);
+      }),
+    );
+  });
+}
+window.screenSaverResult = (result) => {
+  if (!result.silent || !result.ok)
+    toast(result.ok ? t("screenSaverSaved") : result.error);
+};
+window.screenSaverIncome = (result) => {
+  const value = P.collectScreenSaverEarnings(db, result.records || []);
+  persist();
+  header();
+  if (value && screen === "page" && $("shopScene")) storePage();
+  if (value) toast(t("screenSaverIncome") + " +" + value + " ◈");
+};
+
+$("enterAquarium").onclick = () => {
+  $("loadingScreen").hidden = true;
+  music();
+};

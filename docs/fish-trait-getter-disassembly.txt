@@ -1,0 +1,148 @@
+42aa40: push ebp
+42aa41: mov ebp, esp
+42aa43: mov edx, dword ptr [ebp + 8]
+42aa46: cmp dword ptr [edx + 0xec], -1
+42aa4d: je 0x42aa56
+42aa4f: mov eax, 8
+42aa54: pop ebp
+42aa55: ret
+42aa56: push ebx
+42aa57: mov bl, byte ptr [edx + 0xc4]
+42aa5d: xor ecx, ecx
+42aa5f: test bl, bl
+42aa61: push esi
+42aa62: mov esi, dword ptr [edx + 0xb8]
+42aa68: mov eax, 9
+42aa6d: je 0x42aa76
+42aa6f: xor eax, eax
+42aa71: mov ecx, 1
+42aa76: mov bl, byte ptr [edx + 0xcc]
+42aa7c: test bl, bl
+42aa7e: je 0x42aa86
+42aa80: mov eax, 1
+42aa85: inc ecx
+42aa86: mov bl, byte ptr [edx + 0xbe]
+42aa8c: test bl, bl
+42aa8e: je 0x42aa96
+42aa90: mov eax, 2
+42aa95: inc ecx
+42aa96: mov bl, byte ptr [edx + 0xd8]
+42aa9c: test bl, bl
+42aa9e: je 0x42aaa6
+42aaa0: mov eax, 3
+42aaa5: inc ecx
+42aaa6: mov bl, byte ptr [edx + 0xbd]
+42aaac: test bl, bl
+42aaae: je 0x42aab6
+42aab0: mov eax, 4
+42aab5: inc ecx
+42aab6: cmp esi, 3
+42aab9: je 0x42aac5
+42aabb: cmp esi, 4
+42aabe: je 0x42aac5
+42aac0: cmp esi, 5
+42aac3: jne 0x42aacb
+42aac5: mov eax, 5
+42aaca: inc ecx
+42aacb: cmp esi, 0x3ee
+42aad1: je 0x42aae3
+42aad3: cmp esi, 0x3ed
+42aad9: je 0x42aae3
+42aadb: cmp esi, 0x3e8
+42aae1: jne 0x42aae9
+42aae3: mov eax, 6
+42aae8: inc ecx
+42aae9: cmp ecx, 1
+42aaec: pop esi
+42aaed: pop ebx
+42aaee: jle 0x42aaf5
+42aaf0: mov eax, 7
+42aaf5: pop ebp
+42aaf6: ret
+42aaf7: nop
+42aaf8: nop
+42aaf9: nop
+42aafa: nop
+42aafb: nop
+42aafc: nop
+42aafd: nop
+42aafe: nop
+42aaff: nop
+42ab00: push ebp
+42ab01: mov ebp, esp
+42ab03: push esi
+42ab04: mov esi, dword ptr [ebp + 8]
+42ab07: push esi
+42ab08: call 0x42aa40
+42ab0d: add esp, 4
+42ab10: cmp eax, 9
+42ab13: je 0x42ab8b
+42ab15: cmp eax, 6
+42ab18: ja 0x42aba8
+42ab1e: jmp dword ptr [eax*4 + 0x42abb0]
+42ab25: mov eax, 0x54b4e8
+42ab2a: pop esi
+42ab2b: pop ebp
+42ab2c: ret
+42ab2d: mov eax, 0x54b4e0
+42ab32: pop esi
+42ab33: pop ebp
+42ab34: ret
+42ab35: mov eax, 0x54b4d4
+42ab3a: pop esi
+42ab3b: pop ebp
+42ab3c: ret
+42ab3d: mov eax, 0x54b4cc
+42ab42: pop esi
+42ab43: pop ebp
+42ab44: ret
+42ab45: mov eax, 0x54b4b8
+42ab4a: pop esi
+42ab4b: pop ebp
+42ab4c: ret
+42ab4d: mov eax, dword ptr [esi + 0xb8]
+42ab53: sub eax, 3
+42ab56: je 0x42ab6e
+42ab58: dec eax
+42ab59: je 0x42ab66
+42ab5b: dec eax
+42ab5c: jne 0x42ab8b
+42ab5e: mov eax, 0x54b4b0
+42ab63: pop esi
+42ab64: pop ebp
+42ab65: ret
+42ab66: mov eax, 0x54b4a4
+42ab6b: pop esi
+42ab6c: pop ebp
+42ab6d: ret
+42ab6e: mov eax, 0x54b49c
+42ab73: pop esi
+42ab74: pop ebp
+42ab75: ret
+42ab76: mov eax, dword ptr [esi + 0xb8]
+42ab7c: sub eax, 0x3e8
+42ab81: je 0x42aba0
+42ab83: sub eax, 5
+42ab86: je 0x42ab98
+42ab88: dec eax
+42ab89: je 0x42ab90
+42ab8b: xor eax, eax
+42ab8d: pop esi
+42ab8e: pop ebp
+42ab8f: ret
+42ab90: mov eax, 0x54b488
+42ab95: pop esi
+42ab96: pop ebp
+42ab97: ret
+42ab98: mov eax, 0x54b474
+42ab9d: pop esi
+42ab9e: pop ebp
+42ab9f: ret
+42aba0: mov eax, 0x54b464
+42aba5: pop esi
+42aba6: pop ebp
+42aba7: ret
+42aba8: mov eax, 0x54b454
+42abad: pop esi
+42abae: pop ebp
+42abaf: ret

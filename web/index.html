@@ -7,6 +7,18 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <section id="loadingScreen" aria-label="Loading">
+      <div class="titleArt">
+        <div class="loadingBox">
+          <span id="loadingLabel"
+            >正在加载原版素材 / Loading original assets</span
+          ><progress id="loadingProgress" max="100" value="0"></progress
+          ><button id="enterAquarium" data-t="startAdventure" disabled>
+            进入水族馆 / Enter aquarium
+          </button>
+        </div>
+      </div>
+    </section>
     <header class="appbar">
       <button id="home">⌂</button><span class="appname" data-t="title"></span
       ><span class="spacer"></span><button id="profile"></button
@@ -136,8 +148,14 @@
     </dialog>
     <div id="toast" role="status"></div>
     <script src="assets.js"></script>
+    <script src="music/manifest.js"></script>
+    <script src="music/fishsongs.js"></script>
+    <script src="audio.js"></script>
     <script src="engine.js"></script>
+    <script src="fish-layers.js"></script>
+    <script src="fish-appearance.js"></script>
     <script src="progression.js"></script>
+    <script src="shop-layout.js"></script>
     <script src="locale.js"></script>
     <script src="app.js"></script>
     <script src="workshop.js"></script>

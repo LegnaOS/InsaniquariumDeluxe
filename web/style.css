@@ -719,3 +719,266 @@ dialog p {
   font-size: 12px;
   padding: 8px 12px;
 }
+.fishFacts {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 9px 20px;
+  padding: 15px;
+  background: #1c3b60;
+  border-radius: 12px;
+}
+.fishFacts dt {
+  color: #b7cede;
+}
+.fishFacts dd {
+  margin: 0;
+  color: #ffe3a4;
+}
+.backdropChoice {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.backdropChoice > button:last-child {
+  font-size: 11px;
+  padding: 5px;
+}
+#loadingScreen {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  background: #05223b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.titleArt {
+  width: min(100vw, calc(100vh * 1.333));
+  height: min(100vh, 75vw);
+  position: relative;
+  background: url("assets/titlescreen.png") center/100% 100%;
+}
+.loadingBox {
+  position: absolute;
+  bottom: 3%;
+  left: 20%;
+  right: 20%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  padding: 15px;
+  border-radius: 20px;
+  background: #052742e8;
+  border: 2px solid #d8bc72;
+}
+.loadingBox span {
+  font-size: 12px;
+  color: #e1f3ec;
+}
+.loadingBox progress {
+  width: 100%;
+  height: 13px;
+  accent-color: #ddbd68;
+}
+.loadingBox button {
+  min-width: 180px;
+}
+#hatchCanvas {
+  display: block;
+  margin: auto;
+}
+/* One 640×480 coordinate system; all slot visuals and hit areas scale together. */
+.isShop {
+  max-width: 1040px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+}
+.isShop .pagehead {
+  margin-bottom: 12px;
+  min-height: 42px;
+}
+.isShop .pagehead h1 {
+  font-size: 22px;
+}
+.isShop #pageCounter {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-left: auto;
+}
+.shopNavigation button {
+  padding: 4px 14px;
+  font-size: 22px;
+  line-height: 1.1;
+}
+.shopNavigation select {
+  font-size: 12px;
+  padding: 6px 10px;
+}
+.shopNavigation span {
+  font-size: 12px;
+  min-width: 40px;
+  text-align: center;
+}
+.shopViewport {
+  position: relative;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0 12px 36px #00172e88;
+}
+.shopScene {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 640px;
+  height: 480px;
+  transform-origin: 0 0;
+  background: url("assets/store.png") no-repeat 0 0/640px 480px;
+  isolation: isolate;
+}
+.shopScene .shopSlot {
+  position: absolute;
+  padding: 0;
+  display: block;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  box-shadow: none;
+  filter: none;
+  opacity: 1;
+  color: #fff4cd;
+  letter-spacing: 0;
+  transform: none;
+  text-shadow:
+    0 1px 2px #162047,
+    1px 0 #162047,
+    -1px 0 #162047;
+  font-weight: 700;
+}
+.shopScene .shopSlot:hover {
+  background: #bcceff16;
+  outline: 1px solid #f4d38199;
+  outline-offset: -2px;
+  filter: none;
+}
+.shopScene .shopSlot:focus-visible {
+  outline: 2px solid #ffdd7e;
+  outline-offset: -2px;
+}
+.shopScene .shopItemArt {
+  position: absolute;
+  left: 5px;
+  top: 3px;
+  width: calc(100% - 10px);
+  height: 102px;
+  pointer-events: none;
+}
+.shopScene .shopSlotName {
+  position: absolute;
+  left: 1px;
+  right: 1px;
+  top: 118px;
+  font-size: 11px;
+  line-height: 14px;
+  text-align: center;
+  white-space: nowrap;
+  pointer-events: none;
+}
+.shopScene .shopSlotPrice {
+  position: absolute;
+  left: 1px;
+  right: 1px;
+  top: 134px;
+  font-size: 12px;
+  line-height: 15px;
+  text-align: center;
+  color: #fff1a3;
+  pointer-events: none;
+}
+.shopScene .poor .shopSlotPrice {
+  color: #ffc0a8;
+}
+.shopScene .sold .shopItemArt {
+  opacity: 0.34;
+}
+.shopScene .shopSlotStatus {
+  position: absolute;
+  top: 92px;
+  left: 18px;
+  right: 18px;
+  border: 1px solid #e4c381;
+  background: #302765e8;
+  border-radius: 4px;
+  font-size: 10px;
+  line-height: 15px;
+  text-align: center;
+  color: #ffe7a0;
+  pointer-events: none;
+}
+.shopScene .sideSlot .shopItemArt {
+  left: 8px;
+  top: 5px;
+  width: 90px;
+  height: 88px;
+}
+.shopScene .sideSlot .shopSlotName {
+  top: 100px;
+  font-size: 10px;
+}
+.shopScene .sideSlot .shopSlotPrice {
+  top: 115px;
+  font-size: 11px;
+}
+.shopScene .backdropSlot .bgpreview {
+  position: absolute;
+  left: 11px;
+  top: 15px;
+  width: 131px;
+  height: 75px;
+  object-fit: cover;
+  clip-path: polygon(9% 9%, 90% 0, 100% 85%, 0 100%);
+  border-radius: 0;
+  pointer-events: none;
+}
+.shopScene .backdropSlot .shopSlotName {
+  top: 95px;
+  font-size: 10px;
+}
+.shopScene .backdropSlot .shopSlotPrice {
+  top: 108px;
+  font-size: 11px;
+}
+.shopWallet {
+  position: absolute;
+  left: 238px;
+  top: 434px;
+  width: 95px;
+  height: 27px;
+  color: #ffedac;
+  text-align: center;
+  font-size: 19px;
+  font-weight: 850;
+  line-height: 27px;
+  text-shadow: 0 2px #83220b;
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+}
+.shopActions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 12px 0 0;
+  min-height: 36px;
+  flex-wrap: wrap;
+}
+.shopActions button {
+  font-size: 12px;
+  padding: 8px 14px;
+}
+.shopActions > span {
+  font-size: 11px;
+  color: #c5deeb;
+}

@@ -8,7 +8,7 @@
       foodNutrition: 28,
       hungerSeconds: 65,
       coinInterval: 9,
-      coinValue: 25,
+      coinValue: 15,
       eggPrice: 300,
       weaponPrice: 200,
       weaponDamage: 10,
@@ -156,6 +156,8 @@
           "armored",
           "split",
           "psycho",
+          "reflector",
+          "twin",
           "boss",
         ].includes(m.behavior)
       )
@@ -188,6 +190,13 @@
       }
       num(c.modes.bonusSeconds, 1, 600, "bonusSeconds");
       num(c.modes.virtualShellInterval, 1, 3600, "virtualShellInterval");
+      if (c.modes.kingAgeSeconds !== undefined)
+        num(c.modes.kingAgeSeconds, 1, 86400, "kingAgeSeconds");
+      if (c.modes.kingMeals !== undefined) {
+        num(c.modes.kingMeals, 1, 1000, "kingMeals");
+        if (!Number.isInteger(c.modes.kingMeals))
+          throw Error("kingMeals must be integer");
+      }
     }
     if (JSON.stringify(c).length > 3500000)
       throw Error("Configuration exceeds 3.5 MB");
@@ -463,9 +472,11 @@
   };
   const extraMonsters = [
     ["destructor", "机械毁灭者", "Destructor", "missile", 160],
-    ["ulysses", "装甲巨兽", "Ulysses", "armored", 220],
+    ["ulysses", "独眼巨兽", "Ulysses", "reflector", 220],
     ["psychosquid", "精神乌贼", "Psychosquid", "psycho", 170],
     ["boss", "终极怪物", "Final boss", "boss", 1000],
+    ["bilaterus", "双头巨兽", "Bilaterus", "twin", 260],
+    ["smallsylv", "小型入侵者", "MiniSylvester", "chase", 30],
   ];
   defaults.monsters[0].behavior = "chase";
   defaults.monsters[1].behavior = "chase";
@@ -482,6 +493,7 @@
       reward: hp * 2,
       biteSeconds: 6,
     });
+  defaults.monsters.find((m) => m.id === "smallsylv").summonOnly = true;
   defaults.levels = Array.from({ length: 20 }, (_, i) => {
     const tank = Math.floor(i / 5) + 1,
       n = (i % 5) + 1;
@@ -496,8 +508,14 @@
       monster: [
         ["sylv", "sylv", "balrog", "sylv", "balrog"],
         ["gus", "sylv", "gus", "balrog", "gus"],
-        ["destructor", "psychosquid", "destructor", "psychosquid", "destructor"],
-        ["ulysses", "psychosquid", "balrog", "destructor", "ulysses"],
+        [
+          "destructor",
+          "psychosquid",
+          "destructor",
+          "psychosquid",
+          "destructor",
+        ],
+        ["ulysses", "psychosquid", "bilaterus", "destructor", "ulysses"],
       ][tank - 1][n - 1],
       waveSeconds: 60 - n * 5,
       eggPieces: 3,
@@ -522,6 +540,8 @@
     challengeRewards: [2000, 5000, 10000, 20000],
     bonusSeconds: 20,
     virtualShellInterval: 30,
+    kingAgeSeconds: 600,
+    kingMeals: 20,
   };
   const distance = (a, b) => Math.hypot(a.x - b.x, a.y - b.y);
   const nearest = (a, list) =>
@@ -543,7 +563,11 @@
       this.effects = [];
       this.projectiles = [];
       this.deadFish = [];
+      this.visuals = [];
       this.pets = [];
+      this.deadPets = [];
+      this.bossSurvival =
+        this.mode === "adventure" && this.stage.id === "final_boss";
       this.feedType = "food";
       this.time = 0;
       this.wave = 0;
@@ -573,12 +597,17 @@
       this.events = [];
       this.refresh();
       this.discount = "fish";
-      for (const p of options.pets || [])
+      for (const p of this.bossSurvival
+        ? PETS.slice(0, 20)
+            .filter((p) => p.id !== "angie")
+            .map((p) => p.id)
+        : options.pets || [])
         this.addPet(typeof p === "string" ? p : p.id);
+      this.totalBossPets = this.bossSurvival ? this.pets.length : 0;
       if (this.mode === "virtual") {
         for (const f of options.virtualFish || [])
           this.addFish(f.type || "guppy", f);
-      } else if (this.mode !== "bonus") {
+      } else if (this.mode !== "bonus" && !this.bossSurvival) {
         for (let i = 0; i < this.stage.startFish; i++)
           this.addFish(this.stage.tank === 4 ? "breeder" : "guppy");
       }
@@ -614,8 +643,26 @@
         this.stage.waveSeconds / this.difficulty - this.wave <= 10
       );
     }
+    hasFishTrait(f, trait) {
+      return (
+        f.trait === trait ||
+        (Array.isArray(f.traits) && f.traits.includes(trait))
+      );
+    }
     setFeedType(type) {
-      if (!["food", "guppy", "star", "beetle", "carnivore"].includes(type))
+      if (
+        ![
+          "food",
+          "guppy",
+          "star",
+          "beetle",
+          "carnivore",
+          "ultravore",
+          "pizza",
+          "chicken",
+          "icecream",
+        ].includes(type)
+      )
         return false;
       this.feedType = type;
       return true;
@@ -659,6 +706,8 @@
         age: 0,
         coin: Math.random() * 5,
         grown: 0,
+        adultAge: 0,
+        lifetimeMeals: 0,
         feedCount: 0,
         ...extra,
       };
@@ -674,10 +723,31 @@
         dir: 1,
         timer: 0,
         cooldown: 0,
+        alive: true,
+        health: 100,
+        maxHealth: 100,
       });
       return true;
     }
+    damagePet(p, amount = 100) {
+      if (!this.bossSurvival || !this.pets.includes(p) || p.alive === false)
+        return false;
+      p.health = Math.max(0, (p.health ?? 100) - amount);
+      if (p.health <= 0) {
+        p.alive = false;
+        this.pets = this.pets.filter((v) => v !== p);
+        this.deadPets.push({ ...p });
+        this.visual("death", p.x, p.y, { asset: p.id, dir: p.dir });
+        this.emit("die");
+      }
+      if (!this.pets.length && this.status === "playing") {
+        this.status = "lost";
+        this.emit("lost");
+      }
+      return true;
+    }
     shopKeys() {
+      if (this.bossSurvival) return ["weapon"];
       if (this.mode === "bonus" || this.mode === "virtual") return [];
       const keys = ["fish", "food", "weapon"];
       const tank = this.stage.tank || 1;
@@ -733,6 +803,12 @@
         this.priceAge = 0;
         if (this.eggs >= this.stage.eggPieces) {
           this.status = "won";
+          this.visual("hatch", 480, 270, {
+            asset: "hatchanimation",
+            life: 2,
+            duration: 2,
+          });
+          this.emit("hatch");
           if (this.mode === "challenge")
             this.shells += this.modeSettings.challengeRewards[this.tankIndex];
           this.emit("win");
@@ -810,6 +886,27 @@
       this.collected++;
       this.emit("points");
     }
+    visual(type, x, y, extra = {}) {
+      this.visuals.push({ type, x, y, life: 1.1, duration: 1.1, ...extra });
+    }
+    alienTargets(a) {
+      return a.behavior === "twin"
+        ? [
+            { x: a.x - 48, y: a.y - 24 },
+            { x: a.x + 48, y: a.y + 24 },
+          ]
+        : [{ x: a.x, y: a.y }];
+    }
+    scareFish(x, y) {
+      if (this.mode !== "virtual") return false;
+      for (const f of this.fish)
+        if (distance(f, { x, y }) < 180) {
+          f.dir = f.x >= x ? 1 : -1;
+          f.scaredUntil = this.time + 2;
+          f.mood = "scared";
+        }
+      return true;
+    }
     damage(a, value) {
       if (a.behavior === "psycho" && a.blue) {
         a.hp = Math.min(a.maxHP, a.hp + value);
@@ -818,6 +915,7 @@
       a.hp -= value;
       if (a.hp > 0) return;
       this.aliens = this.aliens.filter((v) => v !== a);
+      this.visual("explosion", a.x, a.y, { asset: "explosion" });
       this.money += a.reward;
       this.totalEarned += a.reward;
       if (a.behavior === "split" && !a.child) {
@@ -866,17 +964,15 @@
             if (p !== pet && distance(p, pet) < 240) p.timer += 25;
         return "pet";
       }
-      const potionFish = this.fish.find(
-        (f) => f.type === "guppy" && distance(f, point) < 35,
-      );
-      if (potionFish && this.potionCharges > 0) {
+      if (this.potionCharges > 0) {
         this.potionCharges--;
-        if (potionFish.grown >= 2) potionFish.starred = true;
-        else if (this.mode !== "virtual")
-          potionFish.hunger = this.settings.hungerSeconds + 1;
+        this.food.push({ x, y, life: 14, foodType: "potion" });
+        this.emit("dropfood");
         return "potion";
       }
-      const a = this.aliens.find((a) => distance(a, point) < 65);
+      const a = this.aliens.find((a) =>
+        this.alienTargets(a).some((t) => distance(t, point) < 65),
+      );
       if (a) {
         if (a.behavior === "food") {
           if (
@@ -897,7 +993,11 @@
         let damage = this.settings.weaponDamage * this.weapon;
         if (a.behavior === "armored" && x > a.x) damage *= 0.2;
         this.damage(a, damage);
-        a.x = Math.max(70, Math.min(890, a.x + (x < a.x ? 15 : -15)));
+        const pushX = a.x - x,
+          pushY = a.y - y,
+          d = Math.hypot(pushX, pushY) || 1;
+        a.x = Math.max(70, Math.min(890, a.x + (pushX / d) * 15));
+        a.y = Math.max(70, Math.min(530, a.y + (pushY / d) * 15));
         this.effects.push({ x, y, life: 0.25 });
         this.emit("hit");
         return "hit";
@@ -906,7 +1006,27 @@
         (p) => p.hostile && distance(p, point) < 25,
       );
       if (missile) {
-        this.projectiles = this.projectiles.filter((p) => p !== missile);
+        if (missile.reflectable) {
+          missile.hostile = false;
+          missile.reflected = true;
+          missile.life = 6;
+        } else this.projectiles = this.projectiles.filter((p) => p !== missile);
+        this.emit("hit");
+        return "hit";
+      }
+      const nearby = this.aliens.find((a) => distance(a, point) < 120);
+      if (nearby) {
+        const dx = nearby.x - x,
+          dy = nearby.y - y,
+          d = Math.hypot(dx, dy) || 1;
+        nearby.x = Math.max(50, Math.min(910, nearby.x + (dx / d) * 20));
+        nearby.y = Math.max(50, Math.min(550, nearby.y + (dy / d) * 20));
+        this.effects.push({ x, y, life: 0.25 });
+        this.emit("hit");
+        return "deflect";
+      }
+      if (this.bossSurvival) {
+        this.effects.push({ x, y, life: 0.25 });
         this.emit("hit");
         return "hit";
       }
@@ -1044,6 +1164,11 @@
       }
     }
     step(dt) {
+      for (const v of this.visuals) {
+        v.life -= Math.min(0.05, Math.max(0, dt));
+        if (v.type === "death") v.y -= 15 * dt;
+      }
+      this.visuals = this.visuals.filter((v) => v.life > 0);
       if (this.status !== "playing") return;
       dt = Math.min(0.05, Math.max(0, dt));
       if (["timeTrial", "bonus"].includes(this.mode))
@@ -1094,16 +1219,64 @@
       for (const f of this.fish) {
         f.type = f.type || "guppy";
         f.age += dt;
+        if (f.grown >= 2) f.adultAge = (f.adultAge || 0) + dt;
+        // Reachable authored rule pending recovery of the original random growth condition.
+        if (
+          this.mode !== "virtual" &&
+          f.type === "guppy" &&
+          !f.starred &&
+          !f.king &&
+          f.grown >= 2 &&
+          (f.adultAge || 0) >= this.modeSettings.kingAgeSeconds &&
+          (f.lifetimeMeals || 0) >= this.modeSettings.kingMeals
+        ) {
+          f.king = true;
+          this.visual("growth", f.x, f.y, {
+            asset: "sparkle",
+            life: 1.5,
+            duration: 1.5,
+          });
+          this.emit("grow");
+        }
         const day = new Date().toISOString().slice(0, 10);
         if (this.mode === "virtual" && f.feedDay !== day) {
           f.feedDay = day;
           f.feedCount = 0;
         }
         if (this.mode === "virtual" && f.feedCount >= 3) f.hunger = 0;
-        else f.hunger += dt * this.difficulty;
+        else
+          f.hunger +=
+            dt *
+            this.difficulty *
+            (this.mode === "virtual" && this.hasFishTrait(f, "voracious")
+              ? 2
+              : 1);
         f.coin += dt * (this.hasPet("meryl") && this.time % 30 < 10 ? 2 : 1);
+        if (this.mode === "virtual" && f.variant === "cookie") {
+          f.abilityTimer = (f.abilityTimer || 0) + dt;
+          if (f.abilityTimer >= 12) {
+            const hungry = this.fish.find(
+              (other) =>
+                other !== f &&
+                other.hunger > 8 &&
+                other.customDiet &&
+                other.customDiet !== "food",
+            );
+            if (hungry) {
+              this.food.push({
+                x: hungry.x,
+                y: Math.max(30, hungry.y - 25),
+                life: 14,
+                foodType: hungry.customDiet,
+              });
+              f.abilityTimer = 0;
+              this.emit("dropfood");
+            }
+          }
+        }
         const def = FISH_TYPES[f.type] || FISH_TYPES.guppy;
-        let diet = def.diet;
+        let diet =
+          this.mode === "virtual" && f.customDiet ? f.customDiet : def.diet;
         let targets = this.food.filter(
           (p) =>
             p.life > 0 &&
@@ -1120,7 +1293,17 @@
           targets = this.coins.filter((c) => c.foodType === diet);
         const target = nearest(f, targets);
         if (target && f.hunger > 8) {
-          if (this.moveTo(f, target, 65, dt) < 15) {
+          if (
+            this.moveTo(
+              f,
+              target,
+              65 *
+                (this.mode === "virtual" && this.hasFishTrait(f, "fast")
+                  ? 2
+                  : 1),
+              dt,
+            ) < 15
+          ) {
             if (this.mode === "virtual" || diet === "food") target.life = 0;
             else if (["guppy", "carnivore"].includes(diet))
               target.hunger = this.settings.hungerSeconds + 1;
@@ -1130,8 +1313,21 @@
               f.hunger -
                 this.settings.foodNutrition * (1 + this.nutrition * 0.35),
             );
+            const oldGrowth = Math.floor(f.grown);
+            if (target.foodType === "potion" && this.mode !== "virtual") {
+              if (f.type === "guppy" && f.grown >= 2) f.starred = true;
+              else {
+                f.hunger = this.settings.hungerSeconds + 1;
+                continue;
+              }
+            }
             f.grown = Math.min(3, f.grown + 0.22);
+            if (Math.floor(f.grown) > oldGrowth) {
+              this.visual("growth", f.x, f.y, { asset: "sparkle" });
+              this.emit("grow");
+            }
             f.feedCount = (f.feedCount || 0) + 1;
+            f.lifetimeMeals = (f.lifetimeMeals || 0) + 1;
             if (this.mode === "virtual") {
               f.feedDay = new Date().toISOString().slice(0, 10);
               if (f.feedCount >= 3) f.hunger = 0;
@@ -1140,7 +1336,11 @@
             f.animUntil = this.time + 0.5;
           }
         } else {
-          f.x += f.dir * 24 * dt;
+          f.x +=
+            f.dir *
+            (f.scaredUntil > this.time ? 90 : 24) *
+            (this.mode === "virtual" && this.hasFishTrait(f, "fast") ? 2 : 1) *
+            dt;
           f.y += Math.sin(f.age * 0.65 + f.x * 0.01) * 9 * dt;
           if (f.x < 40 || f.x > 920) {
             f.dir *= -1;
@@ -1180,10 +1380,12 @@
             let value =
                 f.type === "guppy"
                   ? Math.round(
-                      this.settings.coinValue * (1 + Math.floor(f.grown)),
+                      this.settings.coinValue *
+                        (f.king ? 200 / 15 : f.grown >= 2 ? 35 / 15 : 1),
                     )
                   : def.value,
-              row = f.type === "guppy" ? (Math.floor(f.grown) > 0 ? 1 : 0) : 3,
+              row =
+                f.type === "guppy" ? (f.king ? 3 : f.grown >= 2 ? 1 : 0) : 3,
               foodType;
             if (f.type === "guppy" && f.starred) {
               value = 40;
@@ -1214,21 +1416,51 @@
             continue;
           }
         }
-        if (["missile", "boss"].includes(a.behavior) && a.shot > 4) {
+        if (
+          ["missile", "reflector", "boss"].includes(a.behavior) &&
+          a.shot > 4
+        ) {
           a.shot = 0;
-          this.projectiles.push({ x: a.x, y: a.y, hostile: true, life: 6 });
+          this.projectiles.push({
+            x: a.x,
+            y: a.y,
+            hostile: true,
+            life: 6,
+            source: a.id,
+            reflectable: a.behavior === "reflector",
+          });
+        }
+        if (a.behavior === "boss") {
+          a.summon = (a.summon || 0) + dt;
+          if (a.summon > 12 && this.aliens.length < 8) {
+            a.summon = 0;
+            const child = this.spawnAlien("smallsylv");
+            if (child) {
+              child.x = a.x;
+              child.y = a.y;
+              this.visual("warp", a.x, a.y, { asset: "warphole" });
+            }
+          }
         }
         const target = nearest(
           a,
-          this.fish.filter(
-            (f) =>
-              !this.hasPet("wadsworth") || f.type !== "guppy" || f.grown >= 2,
-          ),
+          this.bossSurvival
+            ? this.pets
+            : this.fish.filter(
+                (f) =>
+                  !this.hasPet("wadsworth") ||
+                  f.type !== "guppy" ||
+                  f.grown >= 2,
+              ),
         );
         if (target) {
           const d = this.moveTo(a, target, a.speed, dt);
-          if (d < 45 && a.bite > a.biteSeconds / this.difficulty) {
-            if (this.mode !== "virtual")
+          if (
+            this.alienTargets(a).some((head) => distance(head, target) < 45) &&
+            a.bite > a.biteSeconds / this.difficulty
+          ) {
+            if (this.bossSurvival) this.damagePet(target);
+            else if (this.mode !== "virtual")
               target.hunger = this.settings.hungerSeconds + 1;
             else target.hunger = this.settings.hungerSeconds;
             a.bite = 0;
@@ -1238,12 +1470,16 @@
       }
       for (const p of this.projectiles) {
         p.life -= dt;
-        const target = nearest(p, p.hostile ? this.fish : this.aliens);
+        const target = nearest(
+          p,
+          p.hostile ? (this.bossSurvival ? this.pets : this.fish) : this.aliens,
+        );
         if (target && this.moveTo(p, target, 110, dt) < 20) {
           if (p.hostile) {
-            if (this.mode !== "virtual")
+            if (this.bossSurvival) this.damagePet(target);
+            else if (this.mode !== "virtual")
               target.hunger = this.settings.hungerSeconds + 1;
-          } else this.damage(target, 15);
+          } else this.damage(target, p.reflected ? 40 : 15);
           p.life = 0;
         }
       }
@@ -1252,13 +1488,22 @@
         const dead = this.fish.filter(
           (f) => f.hunger >= this.settings.hungerSeconds,
         );
+        for (const f of dead)
+          this.visual("death", f.x, f.y, {
+            asset:
+              f.type === "guppy" || f.type === "carnivore"
+                ? "smalldie"
+                : f.asset,
+            row: f.type === "carnivore" ? 4 : Math.min(2, Math.floor(f.grown)),
+            dir: f.dir,
+          });
         this.deadFish.push(...dead);
         this.deadFish = this.deadFish.slice(-20);
         this.fish = this.fish.filter(
           (f) => f.hunger < this.settings.hungerSeconds,
         );
         if (dead.length) this.emit("die");
-        if (!this.fish.length) {
+        if (!this.fish.length && !this.bossSurvival) {
           this.status = "lost";
           this.emit("lost");
         }
@@ -1286,44 +1531,217 @@
       return clone(o);
     }
     static restore(c, s) {
-      const fail = () => { throw Error("Invalid save"); };
-      const number = (v, min=0, max=1e12) => typeof v === "number" && Number.isFinite(v) && v >= min && v <= max;
-      if (!s || typeof s !== "object" || !Number.isInteger(s.level) || s.level < 0 || s.level >= c.levels.length || !Array.isArray(s.fish) || !["playing","won","lost"].includes(s.status)) fail();
-      if (s.mode !== undefined && !["adventure","timeTrial","challenge","virtual","bonus"].includes(s.mode)) fail();
-      if (s.difficulty !== undefined && !number(s.difficulty,.1,10)) fail();
-      for (const key of ["money","time","timeLeft","shells","collected","totalEarned","wave","eggs","nutrition","priceAge","eggAge","potionCharges","combo","bonusSpawn"])
-        if(s[key] !== undefined && !number(s[key])) fail();
-      if(s.weapon !== undefined && !number(s.weapon,1,1e6)) fail();
-      if(s.refreshIn !== undefined && !number(s.refreshIn,0,1e6)) fail();
-      if(s.runId !== undefined && (typeof s.runId !== "string" || s.runId.length>128)) fail();
-      if(s.feedType !== undefined && !["food","guppy","star","beetle","carnivore"].includes(s.feedType)) fail();
-      for (const key of ["fish","food","coins","aliens","effects","projectiles","deadFish","pets"]) {
-        if(s[key] === undefined) continue;
-        if(!Array.isArray(s[key]) || s[key].length > 10000) fail();
-        for(const entity of s[key]) {
-          if(!entity || typeof entity !== "object" || !number(entity.x,-10000,10000) || !number(entity.y,-10000,10000)) fail();
-          for(const field of ["age","coin","grown","timer","cooldown","feedCount"])
-            if(entity[field] !== undefined && !number(entity[field])) fail();
-          if(key === "fish" && (!number(entity.hunger) || (entity.type !== undefined && !FISH_TYPES[entity.type]))) fail();
-          if(key === "pets" && (!PETS.some(p=>p.id===entity.id) || (entity.form !== undefined && !PETS.some(p=>p.id===entity.form)))) fail();
-          if(key === "aliens" && (!number(entity.hp,Number.MIN_VALUE) || !number(entity.maxHP,Number.MIN_VALUE) || entity.hp>entity.maxHP || !c.monsters.some(m=>m.id===entity.id))) fail();
-          if(key === "coins" && !number(entity.value)) fail();
-          if(["coins","food","effects","projectiles"].includes(key) && !number(entity.life,-1,1e6)) fail();
+      const fail = () => {
+        throw Error("Invalid save");
+      };
+      const number = (v, min = 0, max = 1e12) =>
+        typeof v === "number" && Number.isFinite(v) && v >= min && v <= max;
+      if (
+        !s ||
+        typeof s !== "object" ||
+        !Number.isInteger(s.level) ||
+        s.level < 0 ||
+        s.level >= c.levels.length ||
+        !Array.isArray(s.fish) ||
+        !["playing", "won", "lost"].includes(s.status)
+      )
+        fail();
+      if (
+        s.mode !== undefined &&
+        !["adventure", "timeTrial", "challenge", "virtual", "bonus"].includes(
+          s.mode,
+        )
+      )
+        fail();
+      if (s.difficulty !== undefined && !number(s.difficulty, 0.1, 10)) fail();
+      for (const key of [
+        "money",
+        "time",
+        "timeLeft",
+        "shells",
+        "collected",
+        "totalEarned",
+        "wave",
+        "eggs",
+        "nutrition",
+        "priceAge",
+        "eggAge",
+        "potionCharges",
+        "combo",
+        "bonusSpawn",
+      ])
+        if (s[key] !== undefined && !number(s[key])) fail();
+      if (s.weapon !== undefined && !number(s.weapon, 1, 1e6)) fail();
+      if (s.refreshIn !== undefined && !number(s.refreshIn, 0, 1e6)) fail();
+      if (
+        s.runId !== undefined &&
+        (typeof s.runId !== "string" || s.runId.length > 128)
+      )
+        fail();
+      if (
+        s.feedType !== undefined &&
+        ![
+          "food",
+          "guppy",
+          "star",
+          "beetle",
+          "carnivore",
+          "ultravore",
+          "pizza",
+          "chicken",
+          "icecream",
+        ].includes(s.feedType)
+      )
+        fail();
+      for (const key of [
+        "fish",
+        "food",
+        "coins",
+        "aliens",
+        "effects",
+        "projectiles",
+        "deadFish",
+        "deadPets",
+        "pets",
+        "visuals",
+      ]) {
+        if (s[key] === undefined) continue;
+        if (!Array.isArray(s[key]) || s[key].length > 10000) fail();
+        for (const entity of s[key]) {
+          if (
+            !entity ||
+            typeof entity !== "object" ||
+            !number(entity.x, -10000, 10000) ||
+            !number(entity.y, -10000, 10000)
+          )
+            fail();
+          for (const field of [
+            "age",
+            "coin",
+            "grown",
+            "timer",
+            "cooldown",
+            "feedCount",
+            "adultAge",
+            "lifetimeMeals",
+          ])
+            if (entity[field] !== undefined && !number(entity[field])) fail();
+          if (
+            key === "fish" &&
+            (!number(entity.hunger) ||
+              (entity.type !== undefined && !FISH_TYPES[entity.type]))
+          )
+            fail();
+          if (
+            ["pets", "deadPets"].includes(key) &&
+            (!PETS.some((p) => p.id === entity.id) ||
+              (entity.form !== undefined &&
+                !PETS.some((p) => p.id === entity.form)))
+          )
+            fail();
+          if (
+            key === "aliens" &&
+            (!number(entity.hp, Number.MIN_VALUE) ||
+              !number(entity.maxHP, Number.MIN_VALUE) ||
+              entity.hp > entity.maxHP ||
+              !c.monsters.some((m) => m.id === entity.id))
+          )
+            fail();
+          if (["pets", "deadPets"].includes(key)) {
+            if (
+              entity.health !== undefined &&
+              !number(entity.health, 0, 100000)
+            )
+              fail();
+            if (
+              entity.maxHealth !== undefined &&
+              !number(entity.maxHealth, 1, 100000)
+            )
+              fail();
+            if (
+              entity.health !== undefined &&
+              entity.maxHealth !== undefined &&
+              entity.health > entity.maxHealth
+            )
+              fail();
+          }
+          if (key === "coins" && !number(entity.value)) fail();
+          if (
+            ["coins", "food", "effects", "projectiles"].includes(key) &&
+            !number(entity.life, -1, 1e6)
+          )
+            fail();
         }
       }
-      if(s.virtualOptions !== undefined && (!s.virtualOptions || typeof s.virtualOptions !== "object" || Array.isArray(s.virtualOptions) || Object.values(s.virtualOptions).some(v=>typeof v!=="boolean")))fail();
-      if(s.stock !== undefined){if(!s.stock || typeof s.stock!=="object" || Array.isArray(s.stock))fail();for(const v of Object.values(s.stock))if(!number(v,0,1e6)||!Number.isInteger(v))fail()}
-      if(s.unlockedPets !== undefined && (!Array.isArray(s.unlockedPets)||s.unlockedPets.some(id=>!PETS.some(p=>p.id===id))))fail();
-      const g = new Game(c,s.level,s.difficulty||1,{mode:s.mode||"adventure"});
-      const stock = {...g.stock,...s.stock};
+      if (
+        s.virtualOptions !== undefined &&
+        (!s.virtualOptions ||
+          typeof s.virtualOptions !== "object" ||
+          Array.isArray(s.virtualOptions) ||
+          Object.values(s.virtualOptions).some((v) => typeof v !== "boolean"))
+      )
+        fail();
+      if (s.stock !== undefined) {
+        if (!s.stock || typeof s.stock !== "object" || Array.isArray(s.stock))
+          fail();
+        for (const v of Object.values(s.stock))
+          if (!number(v, 0, 1e6) || !Number.isInteger(v)) fail();
+      }
+      if (
+        s.unlockedPets !== undefined &&
+        (!Array.isArray(s.unlockedPets) ||
+          s.unlockedPets.some((id) => !PETS.some((p) => p.id === id)))
+      )
+        fail();
+      const g = new Game(c, s.level, s.difficulty || 1, {
+        mode: s.mode || "adventure",
+      });
+      const stock = { ...g.stock, ...s.stock };
       // Never copy arbitrary JSON keys onto an object with executable prototype methods.
-      const allowed = new Set([...Object.keys(g),"runId","potionCharges"]);
-      for(const key of Object.keys(s))if(allowed.has(key)&&key!=="config"&&key!=="events")g[key]=clone(s[key]);
-      g.stock=stock;g.config=clone(c);g.events=[];
+      const allowed = new Set([...Object.keys(g), "runId", "potionCharges"]);
+      for (const key of Object.keys(s))
+        if (allowed.has(key) && key !== "config" && key !== "events")
+          g[key] = clone(s[key]);
+      g.bossSurvival = g.mode === "adventure" && g.stage.id === "final_boss";
+      g.stock = stock;
+      g.config = clone(c);
+      g.events = [];
       // 0.1 saves predate fish types, independent timers, and expansion stock keys.
-      for(const f of g.fish){f.type=f.type||"guppy";f.asset=FISH_TYPES[f.type].asset;f.feedCount=f.feedCount||0;f.age=f.age||0;f.coin=f.coin||0;f.grown=f.grown||0;f.dir=f.dir===-1?-1:1}
-      for(const p of g.pets){p.timer=p.timer||0;p.cooldown=p.cooldown||0;p.dir=p.dir===-1?-1:1}
-      for(const a of g.aliens){const m=c.monsters.find(m=>m.id===a.id);for(const key of ["asset","behavior","speed","reward","biteSeconds"])a[key]=m[key];a.bite=a.bite||0;a.shot=a.shot||0;if(a.child){a.behavior="chase";a.speed=m.speed*1.5}}
+      for (const f of g.fish) {
+        f.type = f.type || "guppy";
+        f.asset = FISH_TYPES[f.type].asset;
+        f.feedCount = f.feedCount || 0;
+        f.age = f.age || 0;
+        f.coin = f.coin || 0;
+        f.grown = f.grown || 0;
+        f.dir = f.dir === -1 ? -1 : 1;
+      }
+      g.totalBossPets = g.bossSurvival ? g.pets.length + g.deadPets.length : 0;
+      for (const p of g.pets) {
+        p.alive = true;
+        p.health = p.health ?? 100;
+        p.maxHealth = p.maxHealth ?? 100;
+        p.timer = p.timer || 0;
+        p.cooldown = p.cooldown || 0;
+        p.dir = p.dir === -1 ? -1 : 1;
+      }
+      for (const a of g.aliens) {
+        const m = c.monsters.find((m) => m.id === a.id);
+        for (const key of [
+          "asset",
+          "behavior",
+          "speed",
+          "reward",
+          "biteSeconds",
+        ])
+          a[key] = m[key];
+        a.bite = a.bite || 0;
+        a.shot = a.shot || 0;
+        if (a.child) {
+          a.behavior = "chase";
+          a.speed = m.speed * 1.5;
+        }
+      }
       return g;
     }
   }

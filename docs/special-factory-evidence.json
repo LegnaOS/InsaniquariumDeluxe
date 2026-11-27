@@ -1,0 +1,82 @@
+{
+  "sha256": "d864bc2cabca6707ffd3e386902c2347f76eea1178b4e8dd7a77e4859524fd73",
+  "factory": "0x451210",
+  "cases": [
+    {
+      "case": 0,
+      "entry": "0x451243",
+      "name": "rocky",
+      "constructor": "0x418d60",
+      "vtable": "0x54761c",
+      "rtti": ".?AVFish@Sexy@@"
+    },
+    {
+      "case": 1,
+      "entry": "0x451308",
+      "name": "ludwig",
+      "constructor": "0x419ec0",
+      "vtable": "0x547b4c",
+      "rtti": ".?AVOscar@Sexy@@"
+    },
+    {
+      "case": 2,
+      "entry": "0x4513d8",
+      "name": "cookie",
+      "constructor": "0x419aa0",
+      "vtable": "0x547a2c",
+      "rtti": ".?AVGekko@Sexy@@"
+    },
+    {
+      "case": 3,
+      "entry": "0x45142a",
+      "name": "johnny",
+      "constructor": "0x419ec0",
+      "vtable": "0x547b4c",
+      "rtti": ".?AVOscar@Sexy@@"
+    },
+    {
+      "case": 4,
+      "entry": "0x4514a0",
+      "name": "kilgore",
+      "constructor": "0x41aba0",
+      "vtable": "0x547dac",
+      "rtti": ".?AVUltra@Sexy@@"
+    }
+  ],
+  "rawFields": {
+    "Rocky": {
+      "0x188": 1,
+      "0xcc": 1,
+      "0xb8": 1006,
+      "colorConstructorArgs": [
+        "0x2288ff",
+        "0xffffff"
+      ]
+    },
+    "Ludwig": {
+      "0xd8": 1,
+      "0x188": 1,
+      "colorConstructorArgs": [
+        "0x000000",
+        "0x8df5be",
+        "0x009ffa"
+      ]
+    },
+    "Cookie": {
+      "0xb8": 6
+    },
+    "Johnny V.": {
+      "0xb8": 3,
+      "virtualCall": "vtable+0x10c receives random value modulo 1000"
+    },
+    "Kilgore": {
+      "0xcc": 1,
+      "0xd8": 1
+    }
+  },
+  "limits": [
+    "Field semantics not independently established",
+    "No price field found in this factory",
+    "No runtime execution observed"
+  ]
+}

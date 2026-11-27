@@ -65,7 +65,7 @@ for a in tags:
 docs=ROOT/'mac-port/docs';docs.mkdir(exist_ok=True)
 (docs/'asset-manifest.json').write_text(json.dumps(report,indent=2)+'\n')
 sounds={p.stem.lower():p for p in (ROOT/'Sounds').iterdir() if p.suffix.lower() in ('.ogg','.wav','.au')}
-selected=['buy','dropfood','points','hit','die','awooga','buttonclick','buzzer','grow','hatch','applause','bonuscollect','chomp','pearl','splash','zap']
+selected=['buy','dropfood','points','hit','die','awooga','buttonclick','buzzer','grow','hatch','applause','bonuscollect','chomp','pearl','splash','zap','tapglass','ricochet','crowned1','sing','nikoopen','nikoclose']
 converted=[]
 for name in selected:
     if name not in sounds: continue

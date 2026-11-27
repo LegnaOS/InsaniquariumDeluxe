@@ -35,9 +35,15 @@ async function boot(seed = {}) {
       return this._src;
     }
   };
-  w.Audio = class {
+  w.Audio = class extends w.EventTarget {
+    paused = true;
+    currentTime = 0;
     play() {
+      this.paused = false;
       return Promise.resolve();
+    }
+    pause() {
+      this.paused = true;
     }
   };
   w.requestAnimationFrame = () => 0;
@@ -47,8 +53,14 @@ async function boot(seed = {}) {
   w.__context = vm.createContext(w);
   for (const name of [
     "assets",
+    "music/manifest",
+    "music/fishsongs",
+    "audio",
     "engine",
+    "fish-layers",
+    "fish-appearance",
     "progression",
+    "shop-layout",
     "locale",
     "app",
     "workshop",
@@ -200,5 +212,73 @@ test("two-player menu opens during live virtual session", async () => {
   assert(
     w.document.querySelector("#modalBody").textContent.includes("转赠贝壳"),
   );
+  w.happyDOM.abort();
+});
+test("fish details expose original metadata fields and 72 musical scores", async () => {
+  const w = await boot();
+  run(
+    w,
+    "fishDetails({uid:'test',type:'guppy',name:'Musician',trait:'musical',price:100,birthDate:'2026-11-27',songId:'furelise'})",
+  );
+  assert.equal(
+    w.document.querySelector("#modalBody select").options.length,
+    72,
+  );
+  assert(
+    w.document.querySelector("#modalBody").textContent.includes("出生日期"),
+  );
+  w.happyDOM.abort();
+});
+test("screensaver snapshot includes active owner, fish palette and purchase-gated devices", async () => {
+  const w = await boot();
+  run(
+    w,
+    "profile().inventory.push({uid:'color',type:'guppy',active:true,appearance:{body:[1,2,3],fin:[3,2,1]}});profile().virtualOptions.showAttractor=true",
+  );
+  assert.equal(run(w, "screenSaverSnapshot().fish.length"), 1);
+  assert.equal(run(w, "screenSaverSnapshot().options.alienAttractor"), false);
+  assert.equal(
+    run(w, "screenSaverSnapshot().profileId"),
+    run(w, "profile().id"),
+  );
+  w.happyDOM.abort();
+});
+test("shop has one scene only; each visible offer is its own real purchase target", async () => {
+  const w = await boot();
+  run(w, "profile().shells=1000;storePage()");
+  assert.equal(
+    w.document.querySelectorAll("#pageContent .grid,#pageContent .card").length,
+    0,
+  );
+  const buttons = [
+    ...w.document.querySelectorAll("#shopScene [data-offer-id]"),
+  ];
+  assert.equal(
+    new Set(buttons.map((b) => b.dataset.offerId)).size,
+    buttons.length,
+  );
+  const fish = buttons.find((b) => b.dataset.offerId === "fish0");
+  fish.click();
+  assert.equal(w.document.querySelector("#modal").open, true);
+  const input = w.document.querySelector("#modalBody input");
+  input.value = "Slot purchase";
+  w.document.querySelector("#modalBody button").click();
+  assert.equal(run(w, "profile().inventory.at(-1).name"), "Slot purchase");
+  assert(
+    w.document
+      .querySelector('[data-offer-id="fish0"]')
+      .classList.contains("sold"),
+  );
+  w.happyDOM.abort();
+});
+test("unaffordable shop slots remain readable and clicking them never opens a buy dialog", async () => {
+  const w = await boot();
+  run(w, "profile().shells=0;storePage()");
+  const b = w.document.querySelector('[data-offer-id="fish0"]');
+  assert.equal(b.disabled, false);
+  assert(b.classList.contains("poor"));
+  b.click();
+  assert.equal(w.document.querySelector("#modal").open, false);
+  assert.equal(run(w, "profile().inventory.length"), 0);
   w.happyDOM.abort();
 });

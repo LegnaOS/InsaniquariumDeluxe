@@ -125,6 +125,7 @@ test("food monster resists laser and loses HP by consuming pellets", () => {
 test("armored monster takes reduced frontal damage", () => {
   const g = create();
   const a = g.spawnAlien("ulysses");
+  a.behavior = "armored";
   g.click(a.x + 1, a.y);
   assert.equal(a.hp, a.maxHP - 2);
   g.click(a.x - 1, a.y);
@@ -284,10 +285,14 @@ test("star potion changes adults, is lethal for juveniles", () => {
   assert(g.buy("starPotion"));
   g.fish[0].grown = 2;
   const f = g.fish[0];
+  f.hunger = 20;
   g.click(f.x, f.y);
+  assert(!f.starred);
+  g.step(0.01);
   assert(f.starred);
   assert(g.buy("starPotion"));
   const baby = g.fish[1];
+  baby.hunger = 20;
   g.click(baby.x, baby.y);
   g.step(0.01);
   assert(!g.fish.includes(baby));
@@ -386,21 +391,63 @@ test("timed mode final partial frame consumes no more time than remains and sett
     assert.equal(g.events.filter((e) => e === "win").length, 1);
   }
 });
-test("boss fires hostile projectiles with real fish impact", () => {
+test("final boss fires hostile projectiles with real pet impact", () => {
   const g = create("adventure", {}, 20),
     a = g.aliens[0];
   a.shot = 4.1;
   g.step(0.01);
   const p = g.projectiles[0];
   assert(p && p.hostile);
-  const f = g.fish[0];
+  const f = g.pets[0];
   p.x = f.x;
   p.y = f.y;
   g.step(0.01);
-  assert(!g.fish.includes(f));
+  assert(!g.pets.includes(f));
+  assert(g.deadPets.some((p) => p.id === f.id));
   assert(!g.projectiles.includes(p));
 });
-test('authored default campaign actually includes every configured alien',()=>{const ids=new Set(defaults.levels.map(l=>l.monster));for(const m of defaults.monsters)assert(ids.has(m.id),m.id)});
-test('restore rejects broken monster health and numeric state',()=>{const g=create();g.spawnAlien();for(const edit of [s=>s.money=-1,s=>s.difficulty=0,s=>s.aliens[0].maxHP=0,s=>s.aliens[0].hp=-1,s=>s.fish[0].x=NaN,s=>s.virtualOptions=null]){const s=g.serialize();edit(s);assert.throws(()=>Game.restore(defaults,s))}});
-test('restore ignores unknown keys, protects methods and normalizes legacy fish',()=>{const g=create(),s=g.serialize();delete s.mode;delete s.fish[0].type;delete s.projectiles;delete s.pets;delete s.stock.pet;s.step='not a function';s.__proto__={bad:true};const r=Game.restore(defaults,s);assert.equal(typeof r.step,'function');assert.equal(r.fish[0].type,'guppy');assert.equal(r.stock.pet,99);r.step(.01)});
-test('restored monster uses configured reward instead of forged entity amount',()=>{const g=create();g.spawnAlien();const s=g.serialize();s.aliens[0].reward=1e11;const r=Game.restore(defaults,s);assert.equal(r.aliens[0].reward,defaults.monsters[0].reward)});
+test("authored default campaign actually includes every configured alien", () => {
+  const ids = new Set(defaults.levels.map((l) => l.monster));
+  for (const m of defaults.monsters)
+    assert(ids.has(m.id) || m.summonOnly, m.id);
+});
+test("restore rejects broken monster health and numeric state", () => {
+  const g = create();
+  g.spawnAlien();
+  for (const edit of [
+    (s) => (s.money = -1),
+    (s) => (s.difficulty = 0),
+    (s) => (s.aliens[0].maxHP = 0),
+    (s) => (s.aliens[0].hp = -1),
+    (s) => (s.fish[0].x = NaN),
+    (s) => (s.virtualOptions = null),
+  ]) {
+    const s = g.serialize();
+    edit(s);
+    assert.throws(() => Game.restore(defaults, s));
+  }
+});
+test("restore ignores unknown keys, protects methods and normalizes legacy fish", () => {
+  const g = create(),
+    s = g.serialize();
+  delete s.mode;
+  delete s.fish[0].type;
+  delete s.projectiles;
+  delete s.pets;
+  delete s.stock.pet;
+  s.step = "not a function";
+  s.__proto__ = { bad: true };
+  const r = Game.restore(defaults, s);
+  assert.equal(typeof r.step, "function");
+  assert.equal(r.fish[0].type, "guppy");
+  assert.equal(r.stock.pet, 99);
+  r.step(0.01);
+});
+test("restored monster uses configured reward instead of forged entity amount", () => {
+  const g = create();
+  g.spawnAlien();
+  const s = g.serialize();
+  s.aliens[0].reward = 1e11;
+  const r = Game.restore(defaults, s);
+  assert.equal(r.aliens[0].reward, defaults.monsters[0].reward);
+});

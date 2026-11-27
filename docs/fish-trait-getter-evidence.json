@@ -1,0 +1,33 @@
+{
+  "typeGetter": "0x42aa40",
+  "descriptionGetter": "0x42ab00",
+  "strings": {
+    "0x54b4e8": "stealth",
+    "0x54b4e0": "eating",
+    "0x54b4d4": "quickness",
+    "0x54b4cc": "singing",
+    "0x54b4b8": "swimming backwards",
+    "0x54b4b0": "chicken",
+    "0x54b4a4": "ice cream",
+    "0x54b49c": "pizza",
+    "0x54b488": "eating ultravores",
+    "0x54b474": "eating carnivores",
+    "0x54b464": "eating guppies",
+    "0x54b454": "being different"
+  },
+  "flags": {
+    "0xc4": "stealth",
+    "0xcc": "eating",
+    "0xbe": "quickness",
+    "0xd8": "singing",
+    "0xbd": "swimming backwards"
+  },
+  "dietValues": {
+    "3": "pizza",
+    "4": "ice cream",
+    "5": "chicken",
+    "1000": "eating guppies",
+    "1005": "eating carnivores",
+    "1006": "eating ultravores"
+  }
+}

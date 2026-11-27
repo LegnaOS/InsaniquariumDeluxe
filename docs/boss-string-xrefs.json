@@ -1,0 +1,177 @@
+[
+  {
+    "term": [
+      "Surviving Pets"
+    ],
+    "address": "0x4414de",
+    "context": [
+      "4414bb: push 0x5511e0",
+      "4414c0: lea ecx, [esi + 0x108]",
+      "4414c6: call 0x41ba20",
+      "4414cb: push 0x5511d8",
+      "4414d0: lea ecx, [esi + 0x124]",
+      "4414d6: jmp 0x44156a",
+      "4414db: mov ecx, dword ptr [ebp - 0x10]",
+      "4414de: push 0x5511c8",
+      "4414e3: call 0x41ba20",
+      "4414e8: push 0x5511bc",
+      "4414ed: lea ecx, [esi + 0xd0]",
+      "4414f3: call 0x41ba20",
+      "4414f8: push 0x5511b8",
+      "4414fd: lea ecx, [esi + 0xec]",
+      "441503: call 0x41ba20",
+      "441508: push 0x5511a8",
+      "44150d: lea ecx, [esi + 0x108]"
+    ]
+  },
+  {
+    "term": [
+      "Surviving Pets"
+    ],
+    "address": "0x4415df",
+    "context": [
+      "4415bb: jg 0x4415c2",
+      "4415bd: mov eax, 1",
+      "4415c2: imul eax, eax, 0x1388",
+      "4415c8: cmp eax, 0x61a8",
+      "4415cd: mov dword ptr [esi + 0x8c], eax",
+      "4415d3: jle 0x4415df",
+      "4415d5: mov dword ptr [esi + 0x8c], 0x61a8",
+      "4415df: mov eax, 0x5511c8",
+      "4415e4: lea edx, [eax + 1]",
+      "4415e7: mov cl, byte ptr [eax]",
+      "4415e9: inc eax",
+      "4415ea: test cl, cl",
+      "4415ec: jne 0x4415e7",
+      "4415ee: mov ecx, dword ptr [ebp - 0x10]",
+      "4415f1: sub eax, edx",
+      "4415f3: push eax",
+      "4415f4: push 0x5511c8"
+    ]
+  },
+  {
+    "term": [
+      "Surviving Pets"
+    ],
+    "address": "0x4415f4",
+    "context": [
+      "4415e7: mov cl, byte ptr [eax]",
+      "4415e9: inc eax",
+      "4415ea: test cl, cl",
+      "4415ec: jne 0x4415e7",
+      "4415ee: mov ecx, dword ptr [ebp - 0x10]",
+      "4415f1: sub eax, edx",
+      "4415f3: push eax",
+      "4415f4: push 0x5511c8",
+      "4415f9: call 0x41af60",
+      "4415fe: mov eax, 0x5511bc",
+      "441603: lea ecx, [eax + 1]",
+      "441606: mov dl, byte ptr [eax]",
+      "441608: inc eax",
+      "441609: test dl, dl",
+      "44160b: jne 0x441606",
+      "44160d: sub eax, ecx",
+      "44160f: push eax"
+    ]
+  },
+  {
+    "term": [
+      "Final Boss"
+    ],
+    "address": "0x44a083",
+    "context": [
+      "44a06b: push 0xffff88",
+      "44a070: lea ecx, [ebp - 0x5c]",
+      "44a073: call 0x494ed0",
+      "44a078: lea edx, [ebp - 0x5c]",
+      "44a07b: push edx",
+      "44a07c: mov ecx, esi",
+      "44a07e: call 0x49bcb0",
+      "44a083: mov eax, 0x553600",
+      "44a088: mov dword ptr [ebp - 0x34], 0xf",
+      "44a08f: mov dword ptr [ebp - 0x38], ebx",
+      "44a092: mov byte ptr [ebp - 0x48], bl",
+      "44a095: lea ecx, [eax + 1]",
+      "44a098: mov dl, byte ptr [eax]",
+      "44a09a: inc eax",
+      "44a09b: cmp dl, bl",
+      "44a09d: jne 0x44a098",
+      "44a09f: sub eax, ecx"
+    ]
+  },
+  {
+    "term": [
+      "Final Boss"
+    ],
+    "address": "0x44a0a2",
+    "context": [
+      "44a095: lea ecx, [eax + 1]",
+      "44a098: mov dl, byte ptr [eax]",
+      "44a09a: inc eax",
+      "44a09b: cmp dl, bl",
+      "44a09d: jne 0x44a098",
+      "44a09f: sub eax, ecx",
+      "44a0a1: push eax",
+      "44a0a2: push 0x553600",
+      "44a0a7: lea ecx, [ebp - 0x4c]",
+      "44a0aa: call 0x41af60",
+      "44a0af: push edi",
+      "44a0b0: push 0xdc",
+      "44a0b5: lea eax, [ebp - 0x4c]",
+      "44a0b8: push eax",
+      "44a0b9: mov ecx, esi",
+      "44a0bb: mov byte ptr [ebp - 4], 4",
+      "44a0bf: call 0x49bd40"
+    ]
+  },
+  {
+    "term": [
+      "Angie purposefully"
+    ],
+    "address": "0x44acdb",
+    "context": [
+      "44acca: mov ecx, edi",
+      "44accc: call 0x440490",
+      "44acd1: push ebx",
+      "44acd2: push 1",
+      "44acd4: push 2",
+      "44acd6: sub esp, 0x1c",
+      "44acd9: mov ecx, esp",
+      "44acdb: mov eax, 0x553b60",
+      "44ace0: lea edx, [eax + 1]",
+      "44ace3: mov dword ptr [ecx + 0x18], 0xf",
+      "44acea: mov dword ptr [ecx + 0x14], ebx",
+      "44aced: mov dword ptr [ebp - 0x1c], esp",
+      "44acf0: mov byte ptr [ecx + 4], bl",
+      "44acf3: mov dword ptr [ebp - 0xc], edx",
+      "44acf6: mov dl, byte ptr [eax]",
+      "44acf8: inc eax",
+      "44acf9: cmp dl, bl"
+    ]
+  },
+  {
+    "term": [
+      "Angie purposefully"
+    ],
+    "address": "0x44ad01",
+    "context": [
+      "44acf3: mov dword ptr [ebp - 0xc], edx",
+      "44acf6: mov dl, byte ptr [eax]",
+      "44acf8: inc eax",
+      "44acf9: cmp dl, bl",
+      "44acfb: jne 0x44acf6",
+      "44acfd: sub eax, dword ptr [ebp - 0xc]",
+      "44ad00: push eax",
+      "44ad01: push 0x553b60",
+      "44ad06: call 0x41af60",
+      "44ad0b: push esi",
+      "44ad0c: mov ecx, edi",
+      "44ad0e: call 0x440490",
+      "44ad13: push ebx",
+      "44ad14: push 1",
+      "44ad16: push 1",
+      "44ad18: sub esp, 0x1c",
+      "44ad1b: mov ecx, esp"
+    ]
+  }
+]

@@ -83,7 +83,14 @@
     const mode = g.mode || "adventure";
     if (g.status === "won") {
       if (mode === "adventure") {
-        if (c.levels[g.level].boss) reward = 5000;
+        if (c.levels[g.level].boss) {
+          reward = 5000;
+          if (g.bossSurvival)
+            p.scores.bossSurvivors = Math.max(
+              p.scores.bossSurvivors || 0,
+              g.pets.length,
+            );
+        }
         const id = c.levels[g.level].id,
           first = !p.completed.includes(id);
         if (first) {
@@ -138,6 +145,7 @@
   function offers(p, c, fishTypes, pets, now = Date.now()) {
     syncShop(p, c, now);
     const available = Object.keys(fishTypes);
+    const visual = root.FishAppearance;
     let seed = (p.shop.cycle * 31 + p.shop.rerolls * 13) >>> 0;
     const random = () => {
       seed = (seed * 1664525 + 1013904223) >>> 0;
@@ -152,10 +160,91 @@
         type,
         asset: fishTypes[type].asset,
         price: 80 + i * 60,
+        appearance:
+          type === "guppy" && visual
+            ? visual.appearanceFor(
+                p.shop.cycle + ":" + p.shop.rerolls + ":" + i,
+              )
+            : null,
+        trait:
+          i === 3
+            ? ["fast", "reverse", "musical", "exotic", "voracious"][
+                Math.floor(random() * 5)
+              ]
+            : "normal",
+        customDiet:
+          i === 3
+            ? ["pizza", "icecream", "chicken"][Math.floor(random() * 3)]
+            : null,
         zh: fishTypes[type].zh,
         en: fishTypes[type].en,
       });
     }
+    // Character classes and constructor colors are recovered from original 0x451210.
+    // Prices and daily scheduling remain explicit remake tuning, not recovered constants.
+    const named = [
+      {
+        variant: "rocky",
+        type: "guppy",
+        zh: "洛奇",
+        en: "Rocky",
+        price: 2500,
+        trait: "voracious",
+        traits: ["voracious"],
+        customDiet: "ultravore",
+        appearance: { body: [34, 136, 255], fin: [255, 255, 255] },
+      },
+      {
+        variant: "ludwig",
+        type: "carnivore",
+        zh: "路德维希",
+        en: "Ludwig",
+        price: 5000,
+        trait: "musical",
+        songId: "furelise",
+        appearance: {
+          body: [0, 0, 0],
+          fin: [141, 245, 190],
+          accent: [0, 159, 250],
+        },
+      },
+      {
+        variant: "cookie",
+        type: "beetlemuncher",
+        zh: "曲奇",
+        en: "Cookie",
+        price: 4000,
+      },
+      {
+        variant: "johnny",
+        type: "carnivore",
+        zh: "约翰尼 V.",
+        en: "Johnny V.",
+        price: 5000,
+        trait: "exotic",
+        customDiet: "pizza",
+      },
+      {
+        variant: "kilgore",
+        type: "ultravore",
+        zh: "基尔戈",
+        en: "Kilgore",
+        price: 10000,
+        trait: "musical",
+        traits: ["musical", "voracious"],
+        songId: "ridevalkery_long",
+      },
+    ];
+    const special =
+      named[(p.shop.cycle + p.shop.rerolls + named.length) % named.length];
+    result.push({
+      id: "special",
+      kind: "fish",
+      trait: "normal",
+      ...special,
+      asset: fishTypes[special.type].asset,
+      special: true,
+    });
     for (let i = 2; i <= 6; i++)
       result.push({
         id: "background" + i,
@@ -226,11 +315,26 @@
         name: String(name || offer.zh).slice(0, 24),
         price: offer.price,
         boughtDay: new Date().toDateString(),
-        active: p.inventory.filter((f) => f.active).length < 10,
+        active: p.inventory.filter((f) => f.active).length < displayCapacity(p),
         hunger: 0,
         grown: 0,
         feedCount: 0,
         feedDay: new Date().toISOString().slice(0, 10),
+        appearance:
+          offer.appearance ||
+          (offer.type === "guppy" && root.FishAppearance
+            ? root.FishAppearance.appearanceFor(offer.id + ":" + p.shop.cycle)
+            : null),
+        trait: offer.trait || "normal",
+        variant: offer.variant || null,
+        customDiet:
+          offer.customDiet && ["exotic", "voracious"].includes(offer.trait)
+            ? offer.customDiet
+            : null,
+        traits: copy(offer.traits || [offer.trait || "normal"]),
+        songId: offer.songId || (offer.trait === "musical" ? "furelise" : null),
+        birthDate: new Date().toISOString().slice(0, 10),
+        boughtAt: Date.now(),
       });
     if (offer.kind === "background") p.backgrounds.push(offer.asset);
     if (offer.kind === "upgrade") p.upgrades.push(offer.id);
@@ -260,12 +364,60 @@
         : Math.floor(fish.price / 2);
     return true;
   }
+  function displayCapacity(p) {
+    return p.upgrades.includes("bubbulator") ? 20 : 10;
+  }
+  function showAllFish(p, show) {
+    let n = 0;
+    for (const f of p.inventory) f.active = show && n++ < displayCapacity(p);
+    return p.inventory.filter((f) => f.active).length;
+  }
+  function sellBackdrop(p, id) {
+    if (!p.backgrounds.includes(id) || p.backgrounds.length <= 1) return false;
+    const number = Number(id.replace("aquarium", ""));
+    if (!Number.isInteger(number) || number < 1 || number > 6) return false;
+    p.backgrounds = p.backgrounds.filter((x) => x !== id);
+    if (p.background === id) p.background = p.backgrounds[0];
+    p.shells += number === 1 ? 0 : Math.floor((250 * (number - 1)) / 2);
+    return true;
+  }
+  function collectScreenSaverEarnings(db, records) {
+    let credited = 0;
+    for (const r of records) {
+      if (
+        r?.version !== 1 ||
+        typeof r.sessionId !== "string" ||
+        !/^[A-Za-z0-9-]{8,80}$/.test(r.sessionId) ||
+        typeof r.profileId !== "string" ||
+        !Number.isSafeInteger(r.totalShells) ||
+        r.totalShells < 0 ||
+        r.totalShells > 1e12
+      )
+        continue;
+      const p = [...db.profiles, ...(db.archived || [])].find(
+        (p) => p.id === r.profileId,
+      );
+      if (!p) continue;
+      p.screensaverReceipts = p.screensaverReceipts || {};
+      const old = p.screensaverReceipts[r.sessionId] || 0,
+        diff = Math.max(0, r.totalShells - old);
+      if (!Number.isSafeInteger(p.shells + diff)) continue;
+      p.shells += diff;
+      p.screensaverReceipts[r.sessionId] = Math.max(old, r.totalShells);
+      credited += diff;
+    }
+    return credited;
+  }
   function grantAll(p, c, pets) {
     p.completed = c.levels.map((l) => l.id);
     p.unlockedPets = pets.map((p) => p.id);
   }
   const api = {
     newProfile,
+    displayCapacity,
+    showAllFish,
+    sellBackdrop,
+    collectScreenSaverEarnings,
     tankOf,
     unlocked,
     adventureComplete,

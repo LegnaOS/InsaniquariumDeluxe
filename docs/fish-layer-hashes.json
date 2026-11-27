@@ -1,0 +1,54 @@
+{
+  "guppy_swim1": {
+    "sha256": "8dfbd8129d45ed44b481b1aacdbc6920771bb5bfc4aaba758805de4b816886af",
+    "bytes": 24879
+  },
+  "guppy_swim2": {
+    "sha256": "617b3afc896cfd1b1573e68319f66cad803e4517c5ce78dcf779effbab6b423f",
+    "bytes": 34522
+  },
+  "guppy_swim3": {
+    "sha256": "5027ce71ce293ab560bb5bb42194518b06023f61fe0e1336d37eacf9467170ed",
+    "bytes": 42779
+  },
+  "guppy_eat1": {
+    "sha256": "41260fe0fc3b64bc94700f5bbca287c35feb3387a9e7dbd89ead659ce10edd5c",
+    "bytes": 25006
+  },
+  "guppy_eat2": {
+    "sha256": "13a14618a811f0c56ee5584b740a58f6a97deee98fd52dea0a1d3dd8170d537f",
+    "bytes": 31265
+  },
+  "guppy_eat3": {
+    "sha256": "68f7a66ec606c73380c19329a4a86a6c4e5ed8ebc9cc279df0739960e15b9db3",
+    "bytes": 42276
+  },
+  "guppy_turn1": {
+    "sha256": "fa7bcef13dc0e526ba93cb132c6aad34a54cadc19b6157bcdf16f270a2ddd71b",
+    "bytes": 32659
+  },
+  "guppy_turn2": {
+    "sha256": "2d9994b6d704c46719645b181fbe2a72ae12b1ae6c2c627b44188b60d025bd17",
+    "bytes": 39639
+  },
+  "guppy_turn3": {
+    "sha256": "8020bc16346418a222f2a4e5875e8ffd78f82e9e707de729b0cef67dd40be1e5",
+    "bytes": 27906
+  },
+  "simcarnivore": {
+    "sha256": "e92110fdacd69704a033233e8f29f058e6c5041d614522a0b2c2748a1cfa3b9d",
+    "bytes": 191390
+  },
+  "smallswim": {
+    "sha256": "fd3f4010b9ed6fa5e8a8d22f5cdcc23ff9c2650fa4c466b83edfc189328de56f",
+    "bytes": 103586
+  },
+  "smalleat": {
+    "sha256": "7648e32161f45b9b32d76e0e65f2889e37c82e7398f7e839cc67e8ee4530a0f8",
+    "bytes": 105379
+  },
+  "smallturn": {
+    "sha256": "3bb952811dd6b5f26199676626bf40b9ba15060497ee8148c7fce4db4d744fc0",
+    "bytes": 134502
+  }
+}

@@ -1,0 +1,2 @@
+PASS: 192000 RGBA pixels, identical additive formula and base alpha preservation
+PASS: Carnivore swim/eat/turn 192000 pixels, three light maps and row-4 alpha
