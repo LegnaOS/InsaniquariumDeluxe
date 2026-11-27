@@ -76,6 +76,7 @@ function renderEditor() {
   for (const key of [
     "settings",
     "modes",
+    "mechanical",
     "monsters",
     "levels",
     "assets",
@@ -122,6 +123,34 @@ function renderEditor() {
       } else field(fields, draft.modes, key);
     }
     ed.append(fields);
+    return;
+  }
+  if (tab === "mechanical") {
+    const fields = el("div", undefined, "fields");
+    field(fields, draft.mechanical, "repairSeconds");
+    field(fields, draft.mechanical, "magnetSpeed");
+    ed.append(fields);
+    const currencies = el("div", undefined, "fields");
+    draft.mechanical.currencyValues.forEach((v, i) => {
+      const label = el("label", t("currency" + i)),
+        input = el("input");
+      input.type = "number";
+      input.value = v;
+      input.oninput = () =>
+        (draft.mechanical.currencyValues[i] = Number(input.value));
+      label.append(input);
+      currencies.append(label);
+    });
+    ed.append(currencies);
+    for (const [id, spec] of Object.entries(draft.mechanical.fish)) {
+      const card = el("div", undefined, "record");
+      card.append(el("h3", FISH_TYPES[id][lang]));
+      const fields = el("div", undefined, "fields");
+      for (const key of ["price", "metabolism", "production", "growth"])
+        field(fields, spec, key);
+      card.append(fields);
+      ed.append(card);
+    }
     return;
   }
   if (tab === "players") {
@@ -337,6 +366,7 @@ $("import").onchange = async (e) => {
       storeRefreshPrice: 25,
       ...c.modes,
     };
+    Mechanical.migrate(c);
     draft = c;
     renderEditor();
     $("adminStatus").textContent = t("imported");

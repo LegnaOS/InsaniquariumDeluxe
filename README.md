@@ -1,7 +1,17 @@
-# 怪怪水族馆 · 珊瑚工坊 0.3.0
+# 怪怪水族馆 · 珊瑚工坊 0.4.0
 
 双击当前游戏目录的 **怪怪水族馆 Mac.app**，或 `dist/怪怪水族馆·珊瑚工坊.app`。
 macOS 12+，Universal Apple Silicon/Intel，离线运行，不依赖 Windows、Wine 或虚拟机。技术为 Swift AppKit + 系统 WKWebView + Canvas。
+
+## 0.4 机械海洋扩展
+
+**冒险模式 → 机械海洋**：6 个新关卡、工业港/深海反应堆 2 地图、铆钉/流明 2 机器宠物，以及铜鳍鱼/电鳍鱼/金库鱼 3 鱼种。
+
+三种新鱼均有幼鱼、成长期、成熟体三套不同外形，每阶段 4 帧游动；实际喂养跨阶段切换，不是同图放大。机械货币分 25/75/200/500 四级。
+
+**虚拟水族箱 → 水族馆养成**：扩容、过滤器、反应堆各 3 级；影响实际展示容量、饥饿速度、产壳速度，旧档自动兼容。**管理工坊 → 机械海洋** 可编辑对应数值。
+
+素材显式请求 Image 2.6 Sunburst；生成提示词与成图在 `output/imagegen/mechanical/`，运行素材在 `web/assets/expansion/`。完整内容和验证记录见 [机械海洋 0.4](docs/mechanical-ocean-0.4.md)。
 
 ## 界面与模式
 
@@ -46,7 +56,7 @@ macOS 12+，Universal Apple Silicon/Intel，离线运行，不依赖 Windows、W
 
 四模式与主要 UI 流程均已连接，但这不是原版二进制逐函数等价移植。关卡/数值部分为重制编排；Windows 存档、全部隐藏彩蛋和部分规则时序仍未完全还原。原生屏保已交付独立 `.saver`，系统锁屏宿主仍待安装后的实机验证。原版 MO3 音乐与音乐鱼原谱已接入，具体映射依据见 `docs/music-evidence.md`。
 
-完整自动测试见 `tests/results-0.3.tap`，已全部通过；原生 mac 窗口实测模式入口、宠物、购鱼、产壳与备份导入导出。Intel 仅交叉编译，未实机测试。详细证据与差异见 `docs/acceptance-0.3.md` 与 `docs/original-coverage.md`。
+完整自动测试见 `tests/results-0.4.tap`，已全部通过；原生 mac 窗口实测模式入口、宠物、购鱼、产壳与备份导入导出。Intel 仅交叉编译，未实机测试。详细证据与差异见 `docs/acceptance-0.3.md` 与 `docs/original-coverage.md`。
 
 ## 开发
 

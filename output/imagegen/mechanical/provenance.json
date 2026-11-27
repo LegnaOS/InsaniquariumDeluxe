@@ -1,0 +1,19 @@
+{
+  "requestedModel": "gpt-image-2.6-sunburst",
+  "listedModelVerified": true,
+  "returnedModel": "CLI does not persist returned model metadata; not independently verified",
+  "style": "mechanical ocean",
+  "promptFile": "prompts.jsonl",
+  "assetCount": 8,
+  "date": "2026-11-27",
+  "workflow": "bundled image_gen.py generate-batch plus one edit",
+  "quality": "high",
+  "acceptedAfterVisualInspection": true,
+  "rejected": [
+    "lumen.png: cloudy nonzero-alpha backdrop, replaced by lumen-clean.png"
+  ],
+  "runtimePacking": "Full alpha-connected silhouettes extracted before row grouping, avoids cross-row fin fragments",
+  "runtimeManifest": "docs/mechanical-asset-report.json",
+  "animation": "36 generated fish frames plus 8 generated pet frames; no interpolated growth or recolor substitute",
+  "growthRevision": "Three fish re-rendered as 3 distinct life stages x 4 swim frames; input originals used as adult references"
+}

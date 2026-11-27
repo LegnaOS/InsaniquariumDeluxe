@@ -47,6 +47,15 @@
   function unlocked(p, c, mode, index = 0) {
     if (mode === "virtual" || (mode === "adventure" && index === 0))
       return true;
+    if (mode === "adventure" && c.levels[index]?.chapter === "mechanical") {
+      const stages = c.levels.filter((l) => l.chapter === "mechanical"),
+        n = stages.findIndex((l) => l.id === c.levels[index].id);
+      return (
+        n === 0 ||
+        p.completed.includes(stages[n - 1]?.id) ||
+        p.completed.includes(stages[n].id)
+      );
+    }
     if (mode === "adventure")
       return (
         p.completed.includes(c.levels[index - 1]?.id) ||
@@ -95,7 +104,20 @@
           first = !p.completed.includes(id);
         if (first) {
           p.completed.push(id);
-          const spec = g.level < 20 ? pets[g.level] : null;
+          const stage = c.levels[g.level];
+          if (stage.chapter === "mechanical") {
+            reward = stage.rewardShells || 0;
+            if (
+              stage.rewardBackground &&
+              !p.backgrounds.includes(stage.rewardBackground)
+            )
+              p.backgrounds.push(stage.rewardBackground);
+          }
+          const spec = stage.rewardPet
+            ? pets.find((v) => v.id === stage.rewardPet)
+            : g.level < 20
+              ? pets[g.level]
+              : null;
           if (spec && !p.unlockedPets.includes(spec.id)) {
             p.unlockedPets.push(spec.id);
             pet = spec.id;
@@ -103,10 +125,11 @@
         }
         const key = String(g.level);
         bonus =
-          adventureComplete(p, c) ||
-          (g.level < 19 &&
-            (g.level + 1) % 5 === 0 &&
-            !p.bonusClaimed.includes(key));
+          c.levels[g.level].chapter !== "mechanical" &&
+          (adventureComplete(p, c) ||
+            (g.level < 19 &&
+              (g.level + 1) % 5 === 0 &&
+              !p.bonusClaimed.includes(key)));
         if (bonus) p.bonusClaimed.push(key);
       }
       if (mode === "timeTrial") {
@@ -144,7 +167,9 @@
   }
   function offers(p, c, fishTypes, pets, now = Date.now()) {
     syncShop(p, c, now);
-    const available = Object.keys(fishTypes);
+    const available = Object.keys(fishTypes).filter(
+      (id) => !fishTypes[id].mechanical,
+    );
     const visual = root.FishAppearance;
     let seed = (p.shop.cycle * 31 + p.shop.rerolls * 13) >>> 0;
     const random = () => {
@@ -287,6 +312,30 @@
         en: pet.en,
         owned: p.unlockedPets.includes(pet.id),
       });
+    for (const [id, f] of Object.entries(fishTypes).filter(
+      ([, f]) => f.mechanical,
+    ))
+      result.push({
+        id: "mech_" + id,
+        kind: "fish",
+        type: id,
+        asset: f.asset,
+        zh: f.zh,
+        en: f.en,
+        price: c.mechanical?.fish?.[id]?.price || f.price,
+        trait: "normal",
+      });
+    for (const pet of pets.filter((p) => ["rivet", "lumen"].includes(p.id)))
+      result.push({
+        id: "pet_" + pet.id,
+        kind: "pet",
+        pet: pet.id,
+        asset: pet.asset,
+        price: pet.id === "rivet" ? 600 : 900,
+        zh: pet.zh,
+        en: pet.en,
+        owned: p.unlockedPets.includes(pet.id),
+      });
     return result.map((o) => ({ ...o, sold: p.shop.purchased.includes(o.id) }));
   }
   function purchase(p, offer, name) {
@@ -365,7 +414,10 @@
     return true;
   }
   function displayCapacity(p) {
-    return p.upgrades.includes("bubbulator") ? 20 : 10;
+    return (
+      (p.upgrades.includes("bubbulator") ? 20 : 10) +
+      4 * (root.Mechanical?.normalizeHabitat(p).capacity || 0)
+    );
   }
   function showAllFish(p, show) {
     let n = 0;

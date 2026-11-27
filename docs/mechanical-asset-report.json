@@ -1,0 +1,122 @@
+[
+  {
+    "id": "mech_harbor",
+    "source": "output/imagegen/mechanical/mech_harbor.png",
+    "sha256": "643d8488804c444f8346b781d4bb5a0062db1ed8db4e8a913da2d48d3d323e45",
+    "sourceSize": [
+      1672,
+      941
+    ],
+    "runtimeSize": [
+      960,
+      600
+    ],
+    "frames": 1,
+    "alpha": false
+  },
+  {
+    "id": "mech_reactor",
+    "source": "output/imagegen/mechanical/mech_reactor.png",
+    "sha256": "213a1d121ca4de008a64910f39f494538e5e07f104c350c6a3f6e3941d700a8a",
+    "sourceSize": [
+      1672,
+      941
+    ],
+    "runtimeSize": [
+      960,
+      600
+    ],
+    "frames": 1,
+    "alpha": false
+  },
+  {
+    "id": "rivet",
+    "source": "output/imagegen/mechanical/rivet.png",
+    "sha256": "5e068980480246a01ec76ab4ba12e371b13857222bd4dd42d7fd8faf536fbe16",
+    "sourceSize": [
+      1261,
+      1247
+    ],
+    "runtimeSize": [
+      512,
+      128
+    ],
+    "frames": 4,
+    "alpha": true
+  },
+  {
+    "id": "lumen",
+    "source": "output/imagegen/mechanical/lumen-clean.png",
+    "sha256": "7af172af7581a9b742d63919fdbf21bd6ad8cd1f71f53dff670bab4d58f723ec",
+    "sourceSize": [
+      1254,
+      1254
+    ],
+    "runtimeSize": [
+      512,
+      128
+    ],
+    "frames": 4,
+    "alpha": true
+  },
+  {
+    "id": "copperfin",
+    "source": "output/imagegen/mechanical/copperfin-growth.png",
+    "sha256": "f8444677fdca4fd93d2e625a99fc03c17156f362e5b90ff7379eb18d72fa5d1f",
+    "sourceSize": [
+      1448,
+      1086
+    ],
+    "runtimeSize": [
+      512,
+      384
+    ],
+    "frames": 12,
+    "alpha": true
+  },
+  {
+    "id": "voltfin",
+    "source": "output/imagegen/mechanical/voltfin-growth.png",
+    "sha256": "2a261e29980c614f3fa467dc86a70c9f3746fe880be95f126ffdeb468489928a",
+    "sourceSize": [
+      1448,
+      1086
+    ],
+    "runtimeSize": [
+      512,
+      384
+    ],
+    "frames": 12,
+    "alpha": true
+  },
+  {
+    "id": "vaultfin",
+    "source": "output/imagegen/mechanical/vaultfin-growth.png",
+    "sha256": "e0dd75f28b93cd715a3d11f1c72162d84387cc29666af486603abd62113e5b73",
+    "sourceSize": [
+      1448,
+      1086
+    ],
+    "runtimeSize": [
+      512,
+      384
+    ],
+    "frames": 12,
+    "alpha": true
+  },
+  {
+    "id": "mech_currency",
+    "source": "output/imagegen/mechanical/mech_currency.png",
+    "sha256": "7ce841ad02749d7d10939d1dce7e347d035760b8f69b4a077a34cf1ec30d359c",
+    "sourceSize": [
+      1261,
+      1247
+    ],
+    "runtimeSize": [
+      128,
+      512
+    ],
+    "frames": 4,
+    "alpha": true
+  }
+]

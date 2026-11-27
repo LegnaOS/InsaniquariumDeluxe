@@ -37,7 +37,7 @@ public final class CoralScreenSaverView: ScreenSaverView {
         context = js
         js.exceptionHandler = { [weak self] _, exception in self?.lastError = exception?.toString() ?? "JavaScript error" }
         js.evaluateScript("var window = globalThis;")
-        for name in ["assets", "engine"] {
+        for name in ["assets", "engine", "mechanical"] {
             do { js.evaluateScript(try String(contentsOf: root.appendingPathComponent("web/\(name).js"), encoding: .utf8)) }
             catch { lastError = "Missing \(name): \(error)"; return }
         }
@@ -62,7 +62,7 @@ public final class CoralScreenSaverView: ScreenSaverView {
         Aqua.validate(__config, BASE_ASSETS);
         var __game = new Aqua.Game(__config,0,1,{
           mode:'virtual', pets:__snapshot.pets || [], unlockedPets:__snapshot.pets || [],
-          virtualFish:__snapshot.fish || [], virtualOptions:Object.assign({dropShells:true},__snapshot.options || {},{alienAttractor:!!(__snapshot.options||{}).showAttractor})
+          habitat:__snapshot.habitat || {}, virtualFish:__snapshot.fish || [], virtualOptions:Object.assign({dropShells:true},__snapshot.options || {},{alienAttractor:!!(__snapshot.options||{}).showAttractor})
         });
         function __step(dt){__game.step(dt);var events=__game.events.splice(0);return JSON.stringify({events:events,time:__game.time,fish:__game.fish,pets:__game.pets,coins:__game.coins,food:__game.food,aliens:__game.aliens,projectiles:__game.projectiles,visuals:__game.visuals||[],shells:__game.shells});}
         function __pet(id){return Aqua.PETS.find(p=>p.id===id)}
@@ -134,11 +134,11 @@ public final class CoralScreenSaverView: ScreenSaverView {
             let type = f["type"] as? String ?? "guppy"
             let spec = context?.objectForKeyedSubscript("__fish")?.call(withArguments: [type])?.toDictionary() as? [String: Any] ?? [:]
             var key = spec["asset"] as? String ?? "smallswim"
-            let row = type == "guppy" ? min(2,Int(f["grown"] as? Double ?? 0)) : (spec["row"] as? Int ?? 0)
+            let row = (type == "guppy" || spec["mechanical"] as? Bool == true) ? max(0,min(2,Int(f["grown"] as? Double ?? 0))) : (spec["row"] as? Int ?? 0)
             if key == "smallswim", let animation = f["animation"] as? String {
                 if animation == "eat" { key = "smalleat" }; if animation == "turn" { key = "smallturn" }
             }
-            let size: Double = type == "ultravore" ? 125 : type == "breeder" ? 100 : 75
+            let size: Double = spec["mechanical"] as? Bool == true ? 68 + min(3, f["grown"] as? Double ?? 0) * 6 : type == "ultravore" ? 125 : type == "breeder" ? 100 : 75
             var rendered = f
             if f["trait"] as? String == "reverse" {rendered["dir"] = -(f["dir"] as? Double ?? -1)}
             if ["guppy","carnivore"].contains(type), !(f["king"] as? Bool ?? false), let colored = coloredAtlas(f) {key=colored}
@@ -206,7 +206,7 @@ public final class CoralScreenSaverView: ScreenSaverView {
     }
     private func text(_ value:String,x:Double,y:Double,centered:Bool=false){let attrs:[NSAttributedString.Key:Any] = [.font:NSFont.systemFont(ofSize:15,weight:.semibold),.foregroundColor:NSColor.white,.strokeColor:NSColor.black,.strokeWidth:-2];let s=value as NSString;s.draw(at:NSPoint(x:x-(centered ? s.size(withAttributes:attrs).width/2:0),y:y),withAttributes:attrs)}
     @objc public func diagnosticJSON() -> String {
-        let value:[String:Any] = ["frame":frameCount,"time":state["time"] ?? 0,"fish":state["fish"] ?? [],"shells":state["shells"] ?? 0,"assetCount":images.count,"paletteAtlases":paletteKeys.count,"error":lastError,"realSnapshot":realSnapshot,"preview":isPreview,"ledgerWriter":ledger?.isWriter ?? false]
+        let value:[String:Any] = ["frame":frameCount,"time":state["time"] ?? 0,"fish":state["fish"] ?? [],"pets":state["pets"] ?? [],"shells":state["shells"] ?? 0,"assetCount":images.count,"paletteAtlases":paletteKeys.count,"error":lastError,"realSnapshot":realSnapshot,"preview":isPreview,"ledgerWriter":ledger?.isWriter ?? false]
         return String(data:(try? JSONSerialization.data(withJSONObject:value,options:[.sortedKeys])) ?? Data(),encoding:.utf8) ?? "{}"
     }
 }

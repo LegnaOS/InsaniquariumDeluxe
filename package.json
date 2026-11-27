@@ -1,6 +1,6 @@
 {
   "name": "coral-workshop",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Offline bilingual macOS aquarium remake and configuration workshop",
   "directories": {
     "test": "tests"

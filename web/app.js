@@ -48,7 +48,7 @@ try {
       legacyLevelMap = originalLevels.map((l) =>
         ["reef", "ruins", "deep"].includes(l.id)
           ? { reef: 0, ruins: 5, deep: 10 }[l.id]
-          : 21 + custom.indexOf(l),
+          : defaults.levels.length + custom.indexOf(l),
       );
       config.levels = [...clone(defaults.levels), ...custom];
       const old = new Map(config.monsters.map((m) => [m.id, m]));
@@ -81,6 +81,13 @@ if (config.contentRevision !== 3) {
   if (ulysses?.behavior === "armored") ulysses.behavior = "reflector";
   if (config.settings.coinValue === 25) config.settings.coinValue = 15;
   config.contentRevision = 3;
+  localStorage.setItem("aqua.config", JSON.stringify(config));
+}
+if (Mechanical.migrate(config)) {
+  localStorage.setItem(
+    "aqua.config.v03",
+    localStorage.getItem("aqua.config") || JSON.stringify(config),
+  );
   localStorage.setItem("aqua.config", JSON.stringify(config));
 }
 try {
@@ -122,6 +129,8 @@ try {
 } catch {}
 for (const p of [...db.profiles, ...db.archived])
   p.inventory = p.inventory.map((f) => FishAppearance.metadataFor(f));
+for (const p of [...db.profiles, ...db.archived])
+  Mechanical.normalizeHabitat(p);
 const profile = () => db.profiles.find((p) => p.id === db.active);
 function toast(message) {
   $("toast").textContent = message;
@@ -322,12 +331,22 @@ function header() {
   $("shellBalance").textContent =
     "◈ " + profile().shells.toLocaleString() + " " + t("shells");
   $("welcomeName").textContent = t("welcome") + profile().name;
+  const classics = config.levels.filter((l) => l.chapter !== "mechanical"),
+    expansion = config.levels.filter((l) => l.chapter === "mechanical");
+  const done = (list) =>
+    list.filter((l) => profile().completed.includes(l.id)).length;
   $("welcomeProgress").textContent =
-    t("adventure") +
+    t("classicChapter") +
     " " +
-    profile().completed.length +
-    " / " +
-    config.levels.length;
+    done(classics) +
+    "/" +
+    classics.length +
+    " · " +
+    t("mechanical") +
+    " " +
+    done(expansion) +
+    "/" +
+    expansion.length;
   $("tank").style.cursor = prefs.customCursor ? "crosshair" : "default";
 }
 function showScreen(name) {
@@ -393,15 +412,32 @@ $("language").onchange = () => {
   if ($("admin").open) renderEditor();
   if ($("modal").open) $("modal").close();
 };
-function modePage(mode) {
+function modePage(mode, chapter = "classic") {
   const render = (body) => {
     $("pageTitle").textContent = t(mode);
     paragraph(
       body,
-      t(mode === "timeTrial" ? "trialInfo" : mode + "Info"),
+      t(
+        mode === "adventure" && chapter === "mechanical"
+          ? "mechanicalInfo"
+          : mode === "timeTrial"
+            ? "trialInfo"
+            : mode + "Info",
+      ),
       "notice",
     );
     const p = profile();
+    if (mode === "adventure") {
+      const chapters = el("div", undefined, "toolbar");
+      chapters.append(
+        btn(t("classicChapter"), () => modePage(mode, "classic")),
+        btn(t("mechanical"), () => modePage(mode, "mechanical")),
+        btn(t("habitat"), habitatPage),
+      );
+      body.prepend(chapters);
+      if (chapter === "mechanical")
+        $("pageTitle").textContent = t("mechanical");
+    }
     if (mode === "adventure") {
       if (p.saves.bonus?.status === "playing")
         body.append(
@@ -419,7 +455,13 @@ function modePage(mode) {
     body.append(grid);
     const indices =
       mode === "adventure"
-        ? config.levels.map((_, i) => i)
+        ? config.levels
+            .map((_, i) => i)
+            .filter((i) =>
+              chapter === "mechanical"
+                ? config.levels[i].chapter === "mechanical"
+                : config.levels[i].chapter !== "mechanical",
+            )
         : [0, 5, 10, 15].filter((i) => i < config.levels.length);
     for (const index of indices) {
       const tank = Math.floor(index / 5);
@@ -455,6 +497,15 @@ function modePage(mode) {
         paragraph(
           card,
           t("shellReward") + ": " + config.modes.challengeRewards[tank],
+        );
+      if (stage.chapter === "mechanical")
+        paragraph(
+          card,
+          t("shellReward") +
+            ": " +
+            stage.rewardShells +
+            " ◈ · " +
+            (lang === "zh" ? "首通" : "First clear"),
         );
       const b = btn(
         ok
@@ -581,6 +632,7 @@ function startGame(mode, level = 0) {
     unlockedPets: p.unlockedPets,
     virtualFish: p.inventory.filter((f) => f.active),
     virtualOptions,
+    habitat: Mechanical.normalizeHabitat(p),
   });
   game.runId = P.uid();
   if (mode === "bonus") p.pendingBonus = null;
@@ -649,6 +701,7 @@ function virtualToolbar() {
       btn(t("fishCollection"), fishPage),
       btn(t("choosePets"), () => choosePets({ mode: "virtual", level: 0 })),
       btn(t("tankOptions"), tankOptions),
+      btn(t("habitat"), habitatPage),
       btn(t("screenSaver"), screenSaverOptions),
       btn(t("showcase"), () => {
         showcase = true;
@@ -816,6 +869,17 @@ function hud() {
   $("overlay").hidden = game.status === "playing";
   if (game.status !== "playing" && !settlement) settleGame();
 }
+function nextAdventureIndex() {
+  const chapter = game.stage.chapter;
+  for (let i = game.level + 1; i < config.levels.length; i++)
+    if (
+      chapter === "mechanical"
+        ? config.levels[i].chapter === "mechanical"
+        : config.levels[i].chapter !== "mechanical"
+    )
+      return i;
+  return -1;
+}
 function settleGame() {
   if (!settlement) {
     settlement = P.settle(profile(), config, game, PETS);
@@ -875,7 +939,7 @@ function settleGame() {
     ? t("retry")
     : settlement.bonus
       ? t("playBonus")
-      : game.mode === "adventure" && game.level < config.levels.length - 1
+      : game.mode === "adventure" && nextAdventureIndex() >= 0
         ? t("nextLevel")
         : t("home");
   $("continue").onclick = () => {
@@ -901,8 +965,8 @@ function settleGame() {
       }
       return;
     }
-    if (game.mode === "adventure" && game.level < config.levels.length - 1) {
-      const next = game.level + 1;
+    if (game.mode === "adventure" && nextAdventureIndex() >= 0) {
+      const next = nextAdventureIndex();
       if (config.levels[next].id === "final_boss") startGame("adventure", next);
       else choosePets({ mode: "adventure", level: next });
     } else home();
@@ -991,7 +1055,7 @@ function fishIcon(fish) {
   if (
     !FishAppearance.draw(
       c.getContext("2d"),
-      { ...fish, grown: fish.grown || 1, dir: -1 },
+      { ...fish, grown: fish.grown ?? 0, dir: -1 },
       images,
       60,
       48,
@@ -1000,7 +1064,15 @@ function fishIcon(fish) {
       0,
     )
   )
-    sprite(c.getContext("2d"), spec.asset, 60, 48, 90, 90, spec.row || 0);
+    sprite(
+      c.getContext("2d"),
+      spec.asset,
+      60,
+      48,
+      90,
+      90,
+      spec.mechanical ? Mechanical.growthStage(fish) : spec.row || 0,
+    );
   return c;
 }
 function playFish(fish) {
@@ -1290,6 +1362,11 @@ function fishPage() {
       const spec = FISH_TYPES[fish.type] || FISH_TYPES.guppy,
         card = el("div", undefined, "card");
       card.append(fishIcon(fish), el("h3", fish.name));
+      if (spec.mechanical)
+        paragraph(
+          card,
+          spec[lang === "zh" ? "descriptionZh" : "descriptionEn"],
+        );
       paragraph(
         card,
         spec[lang] + " · " + (fish.active ? t("showFish") : t("hideFish")),
@@ -1698,6 +1775,7 @@ function profiles() {
         localStorage.setItem("aqua.config", JSON.stringify(backup.config));
         game = null;
         config = backup.config;
+        Mechanical.migrate(config);
         db = backup.db;
         if (backup.prefs) prefs = { ...prefs, ...backup.prefs };
         await loadAssets();
@@ -1787,6 +1865,16 @@ function checkBackup(backup) {
       !Array.isArray(p.upgrades)
     )
       throw Error("profile");
+    if (
+      p.habitat &&
+      ["capacity", "filter", "reactor"].some(
+        (k) =>
+          !Number.isInteger(p.habitat[k]) ||
+          p.habitat[k] < 0 ||
+          p.habitat[k] > 3,
+      )
+    )
+      throw Error("habitat");
     ids.add(p.id);
     for (const f of p.inventory)
       if (
@@ -1882,8 +1970,16 @@ function draw() {
         ? f.king
           ? 3
           : Math.min(2, Math.floor(f.grown))
-        : def.row || 0;
-    const size = f.type === "ultravore" ? 125 : f.type === "breeder" ? 100 : 75;
+        : def.mechanical
+          ? Mechanical.growthStage(f)
+          : def.row || 0;
+    const size = def.mechanical
+      ? 68 + Math.min(3, f.grown) * 6
+      : f.type === "ultravore"
+        ? 125
+        : f.type === "breeder"
+          ? 100
+          : 75;
     let key = def.asset;
     if (key === "smallswim" && ["eat", "turn"].includes(f.animation))
       key = f.animation === "eat" ? "smalleat" : "smallturn";
@@ -1970,7 +2066,11 @@ function draw() {
     ctx.globalAlpha = Math.min(1, c.life / 2);
     sprite(
       ctx,
-      c.kind === "shell" ? "shells" : "money",
+      c.kind === "shell"
+        ? "shells"
+        : c.currencyAsset === "mech_currency"
+          ? "mech_currency"
+          : "money",
       c.x,
       c.y,
       45,
@@ -2239,6 +2339,16 @@ function fishDetails(fish) {
       ],
       [t("diet"), t(fish.customDiet || spec.diet)],
     ];
+    if (spec.mechanical) {
+      data.push([t("growthStage"), t("growth" + Mechanical.growthStage(fish))]);
+      data.push([
+        t("growthProgress"),
+        Mechanical.growthStage(fish) < 2
+          ? Math.round(((fish.grown || 0) % 1) * 100) + "%"
+          : t("mature"),
+      ]);
+      body.append(growthGallery(fish.type, Mechanical.growthStage(fish)));
+    }
     for (const [key, value] of data)
       grid.append(el("dt", key), el("dd", value));
     body.append(grid);
@@ -2283,6 +2393,7 @@ function screenSaverSnapshot() {
     pets: [...p.selectedPets.slice(0, petLimit("virtual"))],
     background: p.background,
     backgrounds: [...p.backgrounds],
+    habitat: clone(Mechanical.normalizeHabitat(p)),
     options: {
       ...p.virtualOptions,
       showBubbulator:
@@ -2341,3 +2452,119 @@ $("enterAquarium").onclick = () => {
   $("loadingScreen").hidden = true;
   music();
 };
+
+function habitatPage() {
+  page(t("habitat"), (body) => {
+    const p = profile(),
+      h = Mechanical.normalizeHabitat(p);
+    const bar = el("div", undefined, "toolbar");
+    bar.append(
+      btn(t("virtual"), openVirtual),
+      btn(t("store"), storePage),
+      btn(t("mechanical"), () => modePage("adventure", "mechanical")),
+    );
+    body.append(bar);
+    paragraph(body, t("habitatInfo"), "notice");
+    const grid = el("div", undefined, "grid habitatgrid");
+    body.append(grid);
+    for (const [key, asset] of [
+      ["capacity", "mech_harbor"],
+      ["filter", "lumen"],
+      ["reactor", "mech_reactor"],
+    ]) {
+      const card = el("section", undefined, "card"),
+        cost = Mechanical.habitatCost(p, key);
+      card.append(
+        key === "filter" ? icon(asset) : preview(asset),
+        el("h3", t("habitat_" + key) + " · " + h[key] + "/3"),
+      );
+      paragraph(
+        card,
+        key === "capacity"
+          ? t("fishCapacity") + ": " + P.displayCapacity(p)
+          : key === "filter"
+            ? t("hungerRate") +
+              ": " +
+              Math.round(100 / (1 + 0.2 * h.filter)) +
+              "%"
+            : t("productionRate") +
+              ": " +
+              Math.round(100 * (1 + 0.15 * h.reactor)) +
+              "%",
+      );
+      const buy = btn(
+        Number.isFinite(cost)
+          ? t("upgradeHabitat") + " · " + cost + " ◈"
+          : t("maxUpgrade"),
+        () => {
+          if (Mechanical.upgrade(p, key)) {
+            persist();
+            header();
+            habitatPage();
+          } else toast(t("noMoney"));
+        },
+      );
+      buy.disabled = !Number.isFinite(cost) || p.shells < cost;
+      buy.dataset.habitat = key;
+      card.append(buy);
+      grid.append(card);
+    }
+    body.append(el("h2", t("currencyTiers")));
+    paragraph(body, t("currencyTierInfo"));
+    const tiers = el("div", undefined, "toolbar");
+    config.mechanical.currencyValues.forEach((value, i) => {
+      const card = el("div", undefined, "currencyTier");
+      card.append(
+        icon("mech_currency", i),
+        el("strong", t("currency" + i) + " · " + value),
+      );
+      tiers.append(card);
+    });
+    body.append(tiers);
+    body.append(el("h2", t("mechanicalFish")));
+    const fishgrid = el("div", undefined, "grid");
+    body.append(fishgrid);
+    for (const [id, spec] of Object.entries(FISH_TYPES).filter(
+      ([, f]) => f.mechanical,
+    )) {
+      const card = el("section", undefined, "card");
+      card.append(el("h3", spec[lang]), growthGallery(id));
+      const tuning = config.mechanical.fish[id];
+      paragraph(
+        card,
+        t("growthRate") +
+          ": " +
+          tuning.growth +
+          " · " +
+          t("productionRate") +
+          ": " +
+          Math.round(tuning.production * 100) +
+          "% · " +
+          t("hungerRate") +
+          ": " +
+          Math.round(tuning.metabolism * 100) +
+          "%",
+      );
+      paragraph(card, t("mechanicalDiet"));
+      card.append(btn(t("store"), storePage));
+      fishgrid.append(card);
+    }
+  });
+}
+
+function growthGallery(type, current = -1) {
+  const group = el("div", undefined, "growthGallery");
+  for (let stage = 0; stage < 3; stage++) {
+    const part = el(
+      "div",
+      undefined,
+      "growthPhase" + (stage === current ? " active" : ""),
+    );
+    part.append(
+      icon(FISH_TYPES[type].asset, stage),
+      el("small", t("growth" + stage)),
+    );
+    group.append(part);
+  }
+  return group;
+}

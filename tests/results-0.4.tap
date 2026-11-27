@@ -1,0 +1,942 @@
+
+> coral-workshop@0.4.0 test
+> node --test tests/*.cjs
+
+TAP version 13
+# Subtest: all 233 image assets exist, are PNG, and match their sprite grids
+ok 1 - all 233 image assets exist, are PNG, and match their sprite grids
+  ---
+  duration_ms: 110.176584
+  type: 'test'
+  ...
+# Subtest: 11 original MO3 subsongs exist, retain source hashes, have finite exact render duration and non-silent PCM
+ok 2 - 11 original MO3 subsongs exist, retain source hashes, have finite exact render duration and non-silent PCM
+  ---
+  duration_ms: 38.987709
+  type: 'test'
+  ...
+# Subtest: autoplay locked until gesture; volume and pause are actual audio state
+ok 3 - autoplay locked until gesture; volume and pause are actual audio state
+  ---
+  duration_ms: 0.333959
+  type: 'test'
+  ...
+# Subtest: invasion switches original source then resumes original tank position
+ok 4 - invasion switches original source then resumes original tank position
+  ---
+  duration_ms: 0.1905
+  type: 'test'
+  ...
+# Subtest: repeat HUD calls do not restart playing music
+ok 5 - repeat HUD calls do not restart playing music
+  ---
+  duration_ms: 0.363167
+  type: 'test'
+  ...
+# Subtest: loop resumes module restart instead of replaying intro
+ok 6 - loop resumes module restart instead of replaying intro
+  ---
+  duration_ms: 0.391416
+  type: 'test'
+  ...
+# Subtest: static routes use original menu/bonus orders; virtual is silent and interlude uses lullaby
+ok 7 - static routes use original menu/bonus orders; virtual is silent and interlude uses lullaby
+  ---
+  duration_ms: 0.192084
+  type: 'test'
+  ...
+# Subtest: 72 original musical-fish scores preserve source metadata and playable note events
+ok 8 - 72 original musical-fish scores preserve source metadata and playable note events
+  ---
+  duration_ms: 33.289375
+  type: 'test'
+  ...
+# Subtest: campaign has 20 stages and a real boss
+ok 9 - campaign has 20 stages and a real boss
+  ---
+  duration_ms: 1.50575
+  type: 'test'
+  ...
+# Subtest: time trial tank durations are 300 then 600 seconds
+ok 10 - time trial tank durations are 300 then 600 seconds
+  ---
+  duration_ms: 4.093917
+  type: 'test'
+  ...
+# Subtest: time trial has no eggs, awards five percent and ends once
+ok 11 - time trial has no eggs, awards five percent and ends once
+  ---
+  duration_ms: 1.966417
+  type: 'test'
+  ...
+# Subtest: time trial buys only previously unlocked helper pets
+ok 12 - time trial buys only previously unlocked helper pets
+  ---
+  duration_ms: 0.381875
+  type: 'test'
+  ...
+# Subtest: challenge prices inflate and egg resets non-egg price clock
+ok 13 - challenge prices inflate and egg resets non-egg price clock
+  ---
+  duration_ms: 0.153959
+  type: 'test'
+  ...
+# Subtest: challenge completion awards correct shell tiers
+ok 14 - challenge completion awards correct shell tiers
+  ---
+  duration_ms: 0.602125
+  type: 'test'
+  ...
+# Subtest: bonus has falling shells and same-type combo
+ok 15 - bonus has falling shells and same-type combo
+  ---
+  duration_ms: 1.33125
+  type: 'test'
+  ...
+# Subtest: virtual does not grant fish, food is free, fish never starve to death
+ok 16 - virtual does not grant fish, food is free, fish never starve to death
+  ---
+  duration_ms: 0.28775
+  type: 'test'
+  ...
+# Subtest: virtual hungry fish stop shells and fed fish drop persistent shells
+ok 17 - virtual hungry fish stop shells and fed fish drop persistent shells
+  ---
+  duration_ms: 0.387333
+  type: 'test'
+  ...
+# Subtest: virtual shell toggle is honored
+ok 18 - virtual shell toggle is honored
+  ---
+  duration_ms: 2.027708
+  type: 'test'
+  ...
+# Subtest: food monster resists laser and loses HP by consuming pellets
+ok 19 - food monster resists laser and loses HP by consuming pellets
+  ---
+  duration_ms: 0.3875
+  type: 'test'
+  ...
+# Subtest: armored monster takes reduced frontal damage
+ok 20 - armored monster takes reduced frontal damage
+  ---
+  duration_ms: 0.130042
+  type: 'test'
+  ...
+# Subtest: split monster creates two weaker children
+ok 21 - split monster creates two weaker children
+  ---
+  duration_ms: 0.1325
+  type: 'test'
+  ...
+# Subtest: missile monster emits destructible projectile
+ok 22 - missile monster emits destructible projectile
+  ---
+  duration_ms: 0.182125
+  type: 'test'
+  ...
+# Subtest: fish food chains consume prey and produce higher-value currency
+ok 23 - fish food chains consume prey and produce higher-value currency
+  ---
+  duration_ms: 3.803708
+  type: 'test'
+  ...
+# Subtest: breeder gives birth and advanced guppies generate stars
+ok 24 - breeder gives birth and advanced guppies generate stars
+  ---
+  duration_ms: 0.371375
+  type: 'test'
+  ...
+# Subtest: zorf feeds and prego breeds on real timers
+ok 25 - zorf feeds and prego breeds on real timers
+  ---
+  duration_ms: 0.713875
+  type: 'test'
+  ...
+# Subtest: collecting pets actually collect currency
+ok 26 - collecting pets actually collect currency
+  ---
+  duration_ms: 0.1495
+  type: 'test'
+  ...
+# Subtest: attack pets damage aliens
+ok 27 - attack pets damage aliens
+  ---
+  duration_ms: 0.1335
+  type: 'test'
+  ...
+# Subtest: angie revives dead fish
+ok 28 - angie revives dead fish
+  ---
+  duration_ms: 0.108042
+  type: 'test'
+  ...
+# Subtest: wadsworth protects young guppies from bites
+ok 29 - wadsworth protects young guppies from bites
+  ---
+  duration_ms: 0.421333
+  type: 'test'
+  ...
+# Subtest: amp discharge creates diamonds and preserves last fish
+ok 30 - amp discharge creates diamonds and preserves last fish
+  ---
+  duration_ms: 0.384292
+  type: 'test'
+  ...
+# Subtest: walter triggers nearby pet timers
+ok 31 - walter triggers nearby pet timers
+  ---
+  duration_ms: 0.763833
+  type: 'test'
+  ...
+# Subtest: all 24 pet entries expose actual documented abilities
+ok 32 - all 24 pet entries expose actual documented abilities
+  ---
+  duration_ms: 0.079084
+  type: 'test'
+  ...
+# Subtest: all modes restore exact clock and shell balances
+ok 33 - all modes restore exact clock and shell balances
+  ---
+  duration_ms: 4.636958
+  type: 'test'
+  ...
+# Subtest: psychosquid heals from shots during blue phase
+ok 34 - psychosquid heals from shots during blue phase
+  ---
+  duration_ms: 0.139583
+  type: 'test'
+  ...
+# Subtest: presto accepts only unlocked transformations and uses selected ability
+ok 35 - presto accepts only unlocked transformations and uses selected ability
+  ---
+  duration_ms: 0.250042
+  type: 'test'
+  ...
+# Subtest: virtual three daily feeds remove hunger for that day
+ok 36 - virtual three daily feeds remove hunger for that day
+  ---
+  duration_ms: 1.248583
+  type: 'test'
+  ...
+# Subtest: star potion changes adults, is lethal for juveniles
+ok 37 - star potion changes adults, is lethal for juveniles
+  ---
+  duration_ms: 0.287083
+  type: 'test'
+  ...
+# Subtest: blip reveals imminent invasion
+ok 38 - blip reveals imminent invasion
+  ---
+  duration_ms: 0.2145
+  type: 'test'
+  ...
+# Subtest: shrapnel bombs are collected safely but detonate on fish contact
+ok 39 - shrapnel bombs are collected safely but detonate on fish contact
+  ---
+  duration_ms: 0.173458
+  type: 'test'
+  ...
+# Subtest: nimbus bounces both food and currency
+ok 40 - nimbus bounces both food and currency
+  ---
+  duration_ms: 0.129666
+  type: 'test'
+  ...
+# Subtest: virtual special diets require their feed and never eat purchased tankmates
+ok 41 - virtual special diets require their feed and never eat purchased tankmates
+  ---
+  duration_ms: 0.713583
+  type: 'test'
+  ...
+# Subtest: virtual wrong food remains uneaten by special fish
+ok 42 - virtual wrong food remains uneaten by special fish
+  ---
+  duration_ms: 0.110208
+  type: 'test'
+  ...
+# Subtest: virtual food selection and daily feed metadata survive save/restore
+ok 43 - virtual food selection and daily feed metadata survive save/restore
+  ---
+  duration_ms: 0.466375
+  type: 'test'
+  ...
+# Subtest: presto forms inherit interactive electric abilities
+ok 44 - presto forms inherit interactive electric abilities
+  ---
+  duration_ms: 0.13275
+  type: 'test'
+  ...
+# Subtest: timed mode final partial frame consumes no more time than remains and settles once
+ok 45 - timed mode final partial frame consumes no more time than remains and settles once
+  ---
+  duration_ms: 0.259917
+  type: 'test'
+  ...
+# Subtest: final boss fires hostile projectiles with real pet impact
+ok 46 - final boss fires hostile projectiles with real pet impact
+  ---
+  duration_ms: 0.728916
+  type: 'test'
+  ...
+# Subtest: authored default campaign actually includes every configured alien
+ok 47 - authored default campaign actually includes every configured alien
+  ---
+  duration_ms: 0.089792
+  type: 'test'
+  ...
+# Subtest: restore rejects broken monster health and numeric state
+ok 48 - restore rejects broken monster health and numeric state
+  ---
+  duration_ms: 2.244334
+  type: 'test'
+  ...
+# Subtest: restore ignores unknown keys, protects methods and normalizes legacy fish
+ok 49 - restore ignores unknown keys, protects methods and normalizes legacy fish
+  ---
+  duration_ms: 0.356875
+  type: 'test'
+  ...
+# Subtest: restored monster uses configured reward instead of forged entity amount
+ok 50 - restored monster uses configured reward instead of forged entity amount
+  ---
+  duration_ms: 0.237125
+  type: 'test'
+  ...
+# Subtest: original readme silver and adult gold values
+ok 51 - original readme silver and adult gold values
+  ---
+  duration_ms: 5.963583
+  type: 'test'
+  ...
+# Subtest: readme adjacent laser click repels vertically without feeding
+ok 52 - readme adjacent laser click repels vertically without feeding
+  ---
+  duration_ms: 0.66125
+  type: 'test'
+  ...
+# Subtest: Ulysses launches reflectable missile which returns damage
+ok 53 - Ulysses launches reflectable missile which returns damage
+  ---
+  duration_ms: 0.870125
+  type: 'test'
+  ...
+# Subtest: Cyrax summons real MiniSylvester with independent hit points
+ok 54 - Cyrax summons real MiniSylvester with independent hit points
+  ---
+  duration_ms: 1.884958
+  type: 'test'
+  ...
+# Subtest: Bilaterus has two attackable head target positions
+ok 55 - Bilaterus has two attackable head target positions
+  ---
+  duration_ms: 0.210125
+  type: 'test'
+  ...
+# Subtest: star potion drops and only transforms after being eaten
+ok 56 - star potion drops and only transforms after being eaten
+  ---
+  duration_ms: 2.565417
+  type: 'test'
+  ...
+# Subtest: death, growth and hatch expose timed visual state
+ok 57 - death, growth and hatch expose timed visual state
+  ---
+  duration_ms: 0.647833
+  type: 'test'
+  ...
+# Subtest: virtual fish supports supplied exotic diet and keeps metadata on restore
+ok 58 - virtual fish supports supplied exotic diet and keeps metadata on restore
+  ---
+  duration_ms: 1.227542
+  type: 'test'
+  ...
+# Subtest: right click scare changes virtual fish state, not mortality
+ok 59 - right click scare changes virtual fish state, not mortality
+  ---
+  duration_ms: 0.967417
+  type: 'test'
+  ...
+# Subtest: virtual fast and voracious traits affect motion and hunger
+ok 60 - virtual fast and voracious traits affect motion and hunger
+  ---
+  duration_ms: 0.542041
+  type: 'test'
+  ...
+# Subtest: Cookie feeds exotic fish using their actual custom diet
+ok 61 - Cookie feeds exotic fish using their actual custom diet
+  ---
+  duration_ms: 0.291166
+  type: 'test'
+  ...
+# Subtest: guppy king is reachable through configured adult age and real meals
+ok 62 - guppy king is reachable through configured adult age and real meals
+  ---
+  duration_ms: 0.798041
+  type: 'test'
+  ...
+# Subtest: king eligibility does not convert juveniles, star fish, or fish without sufficient meals
+ok 63 - king eligibility does not convert juveniles, star fish, or fish without sufficient meals
+  ---
+  duration_ms: 0.341209
+  type: 'test'
+  ...
+# Subtest: king age and meal counters survive save restore
+ok 64 - king age and meal counters survive save restore
+  ---
+  duration_ms: 6.783042
+  type: 'test'
+  ...
+# Subtest: combined traits and Rocky ultravore diet survive engine roundtrip
+ok 65 - combined traits and Rocky ultravore diet survive engine roundtrip
+  ---
+  duration_ms: 1.057417
+  type: 'test'
+  ...
+# Subtest: default final battle is pet survival and explicitly excludes Angie
+ok 66 - default final battle is pet survival and explicitly excludes Angie
+  ---
+  duration_ms: 0.228791
+  type: 'test'
+  ...
+# Subtest: boss bite kills pets and final pet death loses the battle
+ok 67 - boss bite kills pets and final pet death loses the battle
+  ---
+  duration_ms: 0.299666
+  type: 'test'
+  ...
+# Subtest: custom boss levels keep their original fish-survival rules
+ok 68 - custom boss levels keep their original fish-survival rules
+  ---
+  duration_ms: 0.184917
+  type: 'test'
+  ...
+# Subtest: boss survivors and dead pets survive save restore and do not resurrect
+ok 69 - boss survivors and dead pets survive save restore and do not resurrect
+  ---
+  duration_ms: 1.094958
+  type: 'test'
+  ...
+# Subtest: default configuration is valid
+ok 70 - default configuration is valid
+  ---
+  duration_ms: 1.9525
+  type: 'test'
+  ...
+# Subtest: invalid reference rejected
+ok 71 - invalid reference rejected
+  ---
+  duration_ms: 0.308167
+  type: 'test'
+  ...
+# Subtest: invalid numeric values rejected
+ok 72 - invalid numeric values rejected
+  ---
+  duration_ms: 0.178542
+  type: 'test'
+  ...
+# Subtest: duplicate IDs rejected
+ok 73 - duplicate IDs rejected
+  ---
+  duration_ms: 0.119042
+  type: 'test'
+  ...
+# Subtest: shop purchase costs coins and adds fish
+ok 74 - shop purchase costs coins and adds fish
+  ---
+  duration_ms: 1.085208
+  type: 'test'
+  ...
+# Subtest: poor player cannot buy
+ok 75 - poor player cannot buy
+  ---
+  duration_ms: 0.127458
+  type: 'test'
+  ...
+# Subtest: feeding costs money and is eaten
+ok 76 - feeding costs money and is eaten
+  ---
+  duration_ms: 6.943292
+  type: 'test'
+  ...
+# Subtest: coins generated and collected
+ok 77 - coins generated and collected
+  ---
+  duration_ms: 0.305333
+  type: 'test'
+  ...
+# Subtest: waves spawn configured monsters and weapons kill them
+ok 78 - waves spawn configured monsters and weapons kill them
+  ---
+  duration_ms: 0.589042
+  type: 'test'
+  ...
+# Subtest: starvation causes loss
+ok 79 - starvation causes loss
+  ---
+  duration_ms: 3.402625
+  type: 'test'
+  ...
+# Subtest: egg pieces win the level
+ok 80 - egg pieces win the level
+  ---
+  duration_ms: 0.635458
+  type: 'test'
+  ...
+# Subtest: restock is paid, replenishes, and resets timer
+ok 81 - restock is paid, replenishes, and resets timer
+  ---
+  duration_ms: 0.254791
+  type: 'test'
+  ...
+# Subtest: save restore preserves gameplay
+ok 82 - save restore preserves gameplay
+  ---
+  duration_ms: 1.02575
+  type: 'test'
+  ...
+# Subtest: custom level and monster feed real runtime
+ok 83 - custom level and monster feed real runtime
+  ---
+  duration_ms: 0.584125
+  type: 'test'
+  ...
+# Subtest: auto restock runs on simulation time
+ok 84 - auto restock runs on simulation time
+  ---
+  duration_ms: 0.109209
+  type: 'test'
+  ...
+# Subtest: guppy layer compositor preserves alpha and eyes while coloring separate masks
+ok 85 - guppy layer compositor preserves alpha and eyes while coloring separate masks
+  ---
+  duration_ms: 1.086709
+  type: 'test'
+  ...
+# Subtest: palette stable across sessions and validated
+ok 86 - palette stable across sessions and validated
+  ---
+  duration_ms: 0.256291
+  type: 'test'
+  ...
+# Subtest: metadata retains existing custom user fish data
+ok 87 - metadata retains existing custom user fish data
+  ---
+  duration_ms: 0.111042
+  type: 'test'
+  ...
+# Subtest: Canvas pixel-read layers embed exact original PNG bytes rather than a replacement palette art
+ok 88 - Canvas pixel-read layers embed exact original PNG bytes rather than a replacement palette art
+  ---
+  duration_ms: 48.339917
+  type: 'test'
+  ...
+# Subtest: expansion adds six valid independent levels, three fish and two pets
+ok 89 - expansion adds six valid independent levels, three fish and two pets
+  ---
+  duration_ms: 28.379708
+  type: 'test'
+  ...
+# Subtest: append-only migration preserves custom level indexes and existing settings
+ok 90 - append-only migration preserves custom level indexes and existing settings
+  ---
+  duration_ms: 1.698917
+  type: 'test'
+  ...
+# Subtest: first-clear rewards grant pets and backgrounds once, no bonus crossover
+ok 91 - first-clear rewards grant pets and backgrounds once, no bonus crossover
+  ---
+  duration_ms: 4.210209
+  type: 'test'
+  ...
+# Subtest: all generated PNGs have declared grids and nonempty frame bytes
+ok 92 - all generated PNGs have declared grids and nonempty frame bytes
+  ---
+  duration_ms: 5.997833
+  type: 'test'
+  ...
+# Subtest: all four mechanical currencies are actual collectible in-run money
+ok 93 - all four mechanical currencies are actual collectible in-run money
+  ---
+  duration_ms: 7.563791
+  type: 'test'
+  ...
+# Subtest: fish stats affect metabolism, growth and production; editor price reaches shop
+ok 94 - fish stats affect metabolism, growth and production; editor price reaches shop
+  ---
+  duration_ms: 4.922792
+  type: 'test'
+  ...
+# Subtest: Rivet collects and Lumen actually repairs fish and intercepts hostile shots
+ok 95 - Rivet collects and Lumen actually repairs fish and intercepts hostile shots
+  ---
+  duration_ms: 2.341125
+  type: 'test'
+  ...
+# Subtest: habitat upgrades debit once, cap at three and apply only to virtual economy
+ok 96 - habitat upgrades debit once, cap at three and apply only to virtual economy
+  ---
+  duration_ms: 2.899416
+  type: 'test'
+  ...
+# Subtest: mechanical fish stay available in shop and inventory through serialized profile
+ok 97 - mechanical fish stay available in shop and inventory through serialized profile
+  ---
+  duration_ms: 3.637417
+  type: 'test'
+  ...
+# Subtest: invalid tuning, rewards and habitat save inputs are rejected
+ok 98 - invalid tuning, rewards and habitat save inputs are rejected
+  ---
+  duration_ms: 3.563625
+  type: 'test'
+  ...
+# Subtest: six expansion levels can settle by buying objectives through the actual shop
+ok 99 - six expansion levels can settle by buying objectives through the actual shop
+  ---
+  duration_ms: 3.034083
+  type: 'test'
+  ...
+# Subtest: normal-difficulty expansion clears using only feed, collect, attack and shop inputs
+ok 100 - normal-difficulty expansion clears using only feed, collect, attack and shop inputs
+  ---
+  duration_ms: 239.063416
+  type: 'test'
+  ...
+# Subtest: feeding crosses two visually distinct growth rows and survives save restoration
+ok 101 - feeding crosses two visually distinct growth rows and survives save restoration
+  ---
+  duration_ms: 2.65525
+  type: 'test'
+  ...
+# Subtest: new player starts with 200 shells, no unlocks
+ok 102 - new player starts with 200 shells, no unlocks
+  ---
+  duration_ms: 1.361291
+  type: 'test'
+  ...
+# Subtest: adventure win unlocks pet, next level; settlement is idempotent
+ok 103 - adventure win unlocks pet, next level; settlement is idempotent
+  ---
+  duration_ms: 0.622
+  type: 'test'
+  ...
+# Subtest: time trial unlocked by completing five tank levels
+ok 104 - time trial unlocked by completing five tank levels
+  ---
+  duration_ms: 0.087541
+  type: 'test'
+  ...
+# Subtest: time trial transfers exactly 5% and records score
+ok 105 - time trial transfers exactly 5% and records score
+  ---
+  duration_ms: 0.227708
+  type: 'test'
+  ...
+# Subtest: challenge reward uses tank and saves fastest time
+ok 106 - challenge reward uses tank and saves fastest time
+  ---
+  duration_ms: 0.138333
+  type: 'test'
+  ...
+# Subtest: final boss grants 5000 shells without free bonus pet
+ok 107 - final boss grants 5000 shells without free bonus pet
+  ---
+  duration_ms: 0.780291
+  type: 'test'
+  ...
+# Subtest: fish purchase uses shells, persistent inventory and sold stock
+ok 108 - fish purchase uses shells, persistent inventory and sold stock
+  ---
+  duration_ms: 3.767875
+  type: 'test'
+  ...
+# Subtest: same-day fish sale refunds entire price
+ok 109 - same-day fish sale refunds entire price
+  ---
+  duration_ms: 0.6095
+  type: 'test'
+  ...
+# Subtest: paid reroll deducted once; deterministic daily stock
+ok 110 - paid reroll deducted once; deterministic daily stock
+  ---
+  duration_ms: 1.833625
+  type: 'test'
+  ...
+# Subtest: background and slot upgrades are usable ownership
+ok 111 - background and slot upgrades are usable ownership
+  ---
+  duration_ms: 0.617209
+  type: 'test'
+  ...
+# Subtest: complete unlock enables four challenge tanks
+ok 112 - complete unlock enables four challenge tanks
+  ---
+  duration_ms: 0.48725
+  type: 'test'
+  ...
+# Subtest: old run remains settled beyond 500 subsequent runs
+ok 113 - old run remains settled beyond 500 subsequent runs
+  ---
+  duration_ms: 0.707125
+  type: 'test'
+  ...
+# Subtest: store rejects negative, nonfinite prices and stale ownership
+ok 114 - store rejects negative, nonfinite prices and stale ownership
+  ---
+  duration_ms: 0.254167
+  type: 'test'
+  ...
+# Subtest: settlement rejects malformed winning balances
+ok 115 - settlement rejects malformed winning balances
+  ---
+  duration_ms: 0.268583
+  type: 'test'
+  ...
+# Subtest: new purchased fish uses engine-compatible daily feeding fields
+ok 116 - new purchased fish uses engine-compatible daily feeding fields
+  ---
+  duration_ms: 0.250958
+  type: 'test'
+  ...
+# Subtest: bubbulator increases real tank display capacity and show/hide all enforces it
+ok 117 - bubbulator increases real tank display capacity and show/hide all enforces it
+  ---
+  duration_ms: 0.381875
+  type: 'test'
+  ...
+# Subtest: backdrop sale keeps one backdrop and selects an owned fallback
+ok 118 - backdrop sale keeps one backdrop and selects an owned fallback
+  ---
+  duration_ms: 0.090917
+  type: 'test'
+  ...
+# Subtest: screensaver cumulative earnings settle only positive differences across active and archived profiles
+ok 119 - screensaver cumulative earnings settle only positive differences across active and archived profiles
+  ---
+  duration_ms: 0.260625
+  type: 'test'
+  ...
+# Subtest: all five original named special fish are reachable across refreshes with recovered classes
+ok 120 - all five original named special fish are reachable across refreshes with recovered classes
+  ---
+  duration_ms: 0.167541
+  type: 'test'
+  ...
+# Subtest: all original shop slots stay inside the 640x480 scene and never overlap
+ok 121 - all original shop slots stay inside the 640x480 scene and never overlap
+  ---
+  duration_ms: 0.919625
+  type: 'test'
+  ...
+# Subtest: scene scales in one uniform ratio at 900,1240,1692 and narrow widths
+ok 122 - scene scales in one uniform ratio at 900,1240,1692 and narrow widths
+  ---
+  duration_ms: 0.201667
+  type: 'test'
+  ...
+# Subtest: category paging reaches every sale item with no duplicate visible offer IDs
+ok 123 - category paging reaches every sale item with no duplicate visible offer IDs
+  ---
+  duration_ms: 1.924708
+  type: 'test'
+  ...
+# Warning! Happy DOM has JavaScript evaluation enabled and is running in an insecure environment.
+# A VM Context is not an isolated environment, and if you run untrusted code you are at risk of RCE (Remote Code Execution) attacks. The attacker can escape the VM and run code at process level.
+# It is recommended to disable code generation and freeze all builtins at process level by running node with the flags "--disallow-code-generation-from-strings" and "--frozen-intrinsics". You can suppress this warning by setting "suppressInsecureJavaScriptEnvironmentWarning" to "true" at your own risk.
+# For more information, see https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning
+# Warning! Happy DOM has JavaScript evaluation enabled and is running in an insecure environment.
+# A VM Context is not an isolated environment, and if you run untrusted code you are at risk of RCE (Remote Code Execution) attacks. The attacker can escape the VM and run code at process level.
+# It is recommended to disable code generation and freeze all builtins at process level by running node with the flags "--disallow-code-generation-from-strings" and "--frozen-intrinsics". You can suppress this warning by setting "suppressInsecureJavaScriptEnvironmentWarning" to "true" at your own risk.
+# For more information, see https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning
+# Subtest: menu exposes four modes; adventure chooser and pet selection launch actual game
+ok 124 - menu exposes four modes; adventure chooser and pet selection launch actual game
+  ---
+  duration_ms: 467.926542
+  type: 'test'
+  ...
+# Warning! Happy DOM has JavaScript evaluation enabled and is running in an insecure environment.
+# A VM Context is not an isolated environment, and if you run untrusted code you are at risk of RCE (Remote Code Execution) attacks. The attacker can escape the VM and run code at process level.
+# It is recommended to disable code generation and freeze all builtins at process level by running node with the flags "--disallow-code-generation-from-strings" and "--frozen-intrinsics". You can suppress this warning by setting "suppressInsecureJavaScriptEnvironmentWarning" to "true" at your own risk.
+# For more information, see https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning
+# Subtest: language updates home, mode and editor
+ok 125 - language updates home, mode and editor
+  ---
+  duration_ms: 61.065459
+  type: 'test'
+  ...
+# Warning! Happy DOM has JavaScript evaluation enabled and is running in an insecure environment.
+# A VM Context is not an isolated environment, and if you run untrusted code you are at risk of RCE (Remote Code Execution) attacks. The attacker can escape the VM and run code at process level.
+# It is recommended to disable code generation and freeze all builtins at process level by running node with the flags "--disallow-code-generation-from-strings" and "--frozen-intrinsics". You can suppress this warning by setting "suppressInsecureJavaScriptEnvironmentWarning" to "true" at your own risk.
+# For more information, see https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning
+# Subtest: all four modes and bonus render distinct runtime and settle rewards
+ok 126 - all four modes and bonus render distinct runtime and settle rewards
+  ---
+  duration_ms: 72.988833
+  type: 'test'
+  ...
+# Warning! Happy DOM has JavaScript evaluation enabled and is running in an insecure environment.
+# A VM Context is not an isolated environment, and if you run untrusted code you are at risk of RCE (Remote Code Execution) attacks. The attacker can escape the VM and run code at process level.
+# It is recommended to disable code generation and freeze all builtins at process level by running node with the flags "--disallow-code-generation-from-strings" and "--frozen-intrinsics". You can suppress this warning by setting "suppressInsecureJavaScriptEnvironmentWarning" to "true" at your own risk.
+# For more information, see https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning
+# Subtest: shop purchase and fish ownership feed virtual tank
+ok 127 - shop purchase and fish ownership feed virtual tank
+  ---
+  duration_ms: 65.674333
+  type: 'test'
+  ...
+# Warning! Happy DOM has JavaScript evaluation enabled and is running in an insecure environment.
+# A VM Context is not an isolated environment, and if you run untrusted code you are at risk of RCE (Remote Code Execution) attacks. The attacker can escape the VM and run code at process level.
+# It is recommended to disable code generation and freeze all builtins at process level by running node with the flags "--disallow-code-generation-from-strings" and "--frozen-intrinsics". You can suppress this warning by setting "suppressInsecureJavaScriptEnvironmentWarning" to "true" at your own risk.
+# For more information, see https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning
+# Subtest: editor modes fields and monster behavior are bound
+ok 128 - editor modes fields and monster behavior are bound
+  ---
+  duration_ms: 203.094584
+  type: 'test'
+  ...
+# Warning! Happy DOM has JavaScript evaluation enabled and is running in an insecure environment.
+# A VM Context is not an isolated environment, and if you run untrusted code you are at risk of RCE (Remote Code Execution) attacks. The attacker can escape the VM and run code at process level.
+# It is recommended to disable code generation and freeze all builtins at process level by running node with the flags "--disallow-code-generation-from-strings" and "--frozen-intrinsics". You can suppress this warning by setting "suppressInsecureJavaScriptEnvironmentWarning" to "true" at your own risk.
+# For more information, see https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning
+# Subtest: profile backups roundtrip and corrupted schema rejected
+ok 129 - profile backups roundtrip and corrupted schema rejected
+  ---
+  duration_ms: 60.625333
+  type: 'test'
+  ...
+# Warning! Happy DOM has JavaScript evaluation enabled and is running in an insecure environment.
+# A VM Context is not an isolated environment, and if you run untrusted code you are at risk of RCE (Remote Code Execution) attacks. The attacker can escape the VM and run code at process level.
+# It is recommended to disable code generation and freeze all builtins at process level by running node with the flags "--disallow-code-generation-from-strings" and "--frozen-intrinsics". You can suppress this warning by setting "suppressInsecureJavaScriptEnvironmentWarning" to "true" at your own risk.
+# For more information, see https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning
+# Subtest: v0.1 config with extra custom level upgrades to full campaign without losing custom content
+ok 130 - v0.1 config with extra custom level upgrades to full campaign without losing custom content
+  ---
+  duration_ms: 59.848958
+  type: 'test'
+  ...
+# Warning! Happy DOM has JavaScript evaluation enabled and is running in an insecure environment.
+# A VM Context is not an isolated environment, and if you run untrusted code you are at risk of RCE (Remote Code Execution) attacks. The attacker can escape the VM and run code at process level.
+# It is recommended to disable code generation and freeze all builtins at process level by running node with the flags "--disallow-code-generation-from-strings" and "--frozen-intrinsics". You can suppress this warning by setting "suppressInsecureJavaScriptEnvironmentWarning" to "true" at your own risk.
+# For more information, see https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning
+# Subtest: language switch translates virtual toolbar and settled result without double reward
+ok 131 - language switch translates virtual toolbar and settled result without double reward
+  ---
+  duration_ms: 61.158667
+  type: 'test'
+  ...
+# Warning! Happy DOM has JavaScript evaluation enabled and is running in an insecure environment.
+# A VM Context is not an isolated environment, and if you run untrusted code you are at risk of RCE (Remote Code Execution) attacks. The attacker can escape the VM and run code at process level.
+# It is recommended to disable code generation and freeze all builtins at process level by running node with the flags "--disallow-code-generation-from-strings" and "--frozen-intrinsics". You can suppress this warning by setting "suppressInsecureJavaScriptEnvironmentWarning" to "true" at your own risk.
+# For more information, see https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning
+# Subtest: bonus invitation survives menu and final boss bonus returns to first adventure level
+ok 132 - bonus invitation survives menu and final boss bonus returns to first adventure level
+  ---
+  duration_ms: 67.281208
+  type: 'test'
+  ...
+# Warning! Happy DOM has JavaScript evaluation enabled and is running in an insecure environment.
+# A VM Context is not an isolated environment, and if you run untrusted code you are at risk of RCE (Remote Code Execution) attacks. The attacker can escape the VM and run code at process level.
+# It is recommended to disable code generation and freeze all builtins at process level by running node with the flags "--disallow-code-generation-from-strings" and "--frozen-intrinsics". You can suppress this warning by setting "suppressInsecureJavaScriptEnvironmentWarning" to "true" at your own risk.
+# For more information, see https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning
+# Subtest: two-player menu opens during live virtual session
+ok 133 - two-player menu opens during live virtual session
+  ---
+  duration_ms: 61.956583
+  type: 'test'
+  ...
+# Warning! Happy DOM has JavaScript evaluation enabled and is running in an insecure environment.
+# A VM Context is not an isolated environment, and if you run untrusted code you are at risk of RCE (Remote Code Execution) attacks. The attacker can escape the VM and run code at process level.
+# It is recommended to disable code generation and freeze all builtins at process level by running node with the flags "--disallow-code-generation-from-strings" and "--frozen-intrinsics". You can suppress this warning by setting "suppressInsecureJavaScriptEnvironmentWarning" to "true" at your own risk.
+# For more information, see https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning
+# Subtest: fish details expose original metadata fields and 72 musical scores
+ok 134 - fish details expose original metadata fields and 72 musical scores
+  ---
+  duration_ms: 62.717666
+  type: 'test'
+  ...
+# Warning! Happy DOM has JavaScript evaluation enabled and is running in an insecure environment.
+# A VM Context is not an isolated environment, and if you run untrusted code you are at risk of RCE (Remote Code Execution) attacks. The attacker can escape the VM and run code at process level.
+# It is recommended to disable code generation and freeze all builtins at process level by running node with the flags "--disallow-code-generation-from-strings" and "--frozen-intrinsics". You can suppress this warning by setting "suppressInsecureJavaScriptEnvironmentWarning" to "true" at your own risk.
+# For more information, see https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning
+# Subtest: screensaver snapshot includes active owner, fish palette and purchase-gated devices
+ok 135 - screensaver snapshot includes active owner, fish palette and purchase-gated devices
+  ---
+  duration_ms: 54.374834
+  type: 'test'
+  ...
+# Warning! Happy DOM has JavaScript evaluation enabled and is running in an insecure environment.
+# A VM Context is not an isolated environment, and if you run untrusted code you are at risk of RCE (Remote Code Execution) attacks. The attacker can escape the VM and run code at process level.
+# It is recommended to disable code generation and freeze all builtins at process level by running node with the flags "--disallow-code-generation-from-strings" and "--frozen-intrinsics". You can suppress this warning by setting "suppressInsecureJavaScriptEnvironmentWarning" to "true" at your own risk.
+# For more information, see https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning
+# Subtest: shop has one scene only; each visible offer is its own real purchase target
+ok 136 - shop has one scene only; each visible offer is its own real purchase target
+  ---
+  duration_ms: 126.338792
+  type: 'test'
+  ...
+# Warning! Happy DOM has JavaScript evaluation enabled and is running in an insecure environment.
+# A VM Context is not an isolated environment, and if you run untrusted code you are at risk of RCE (Remote Code Execution) attacks. The attacker can escape the VM and run code at process level.
+# It is recommended to disable code generation and freeze all builtins at process level by running node with the flags "--disallow-code-generation-from-strings" and "--frozen-intrinsics". You can suppress this warning by setting "suppressInsecureJavaScriptEnvironmentWarning" to "true" at your own risk.
+# For more information, see https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning
+# Subtest: unaffordable shop slots remain readable and clicking them never opens a buy dialog
+ok 137 - unaffordable shop slots remain readable and clicking them never opens a buy dialog
+  ---
+  duration_ms: 185.962333
+  type: 'test'
+  ...
+# Warning! Happy DOM has JavaScript evaluation enabled and is running in an insecure environment.
+# A VM Context is not an isolated environment, and if you run untrusted code you are at risk of RCE (Remote Code Execution) attacks. The attacker can escape the VM and run code at process level.
+# It is recommended to disable code generation and freeze all builtins at process level by running node with the flags "--disallow-code-generation-from-strings" and "--frozen-intrinsics". You can suppress this warning by setting "suppressInsecureJavaScriptEnvironmentWarning" to "true" at your own risk.
+# For more information, see https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning
+# Subtest: mechanical chapter UI launches its real map and expansion supply slots
+ok 138 - mechanical chapter UI launches its real map and expansion supply slots
+  ---
+  duration_ms: 80.644958
+  type: 'test'
+  ...
+# Warning! Happy DOM has JavaScript evaluation enabled and is running in an insecure environment.
+# A VM Context is not an isolated environment, and if you run untrusted code you are at risk of RCE (Remote Code Execution) attacks. The attacker can escape the VM and run code at process level.
+# It is recommended to disable code generation and freeze all builtins at process level by running node with the flags "--disallow-code-generation-from-strings" and "--frozen-intrinsics". You can suppress this warning by setting "suppressInsecureJavaScriptEnvironmentWarning" to "true" at your own risk.
+# For more information, see https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning
+# Subtest: habitat UI upgrades persist, debit shared shells and reflect capacity in virtual tank
+ok 139 - habitat UI upgrades persist, debit shared shells and reflect capacity in virtual tank
+  ---
+  duration_ms: 130.013916
+  type: 'test'
+  ...
+# Warning! Happy DOM has JavaScript evaluation enabled and is running in an insecure environment.
+# A VM Context is not an isolated environment, and if you run untrusted code you are at risk of RCE (Remote Code Execution) attacks. The attacker can escape the VM and run code at process level.
+# It is recommended to disable code generation and freeze all builtins at process level by running node with the flags "--disallow-code-generation-from-strings" and "--frozen-intrinsics". You can suppress this warning by setting "suppressInsecureJavaScriptEnvironmentWarning" to "true" at your own risk.
+# For more information, see https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning
+# Subtest: mechanical workshop values save and affect next game; English paths localize
+ok 140 - mechanical workshop values save and affect next game; English paths localize
+  ---
+  duration_ms: 143.663625
+  type: 'test'
+  ...
+# Warning! Happy DOM has JavaScript evaluation enabled and is running in an insecure environment.
+# A VM Context is not an isolated environment, and if you run untrusted code you are at risk of RCE (Remote Code Execution) attacks. The attacker can escape the VM and run code at process level.
+# It is recommended to disable code generation and freeze all builtins at process level by running node with the flags "--disallow-code-generation-from-strings" and "--frozen-intrinsics". You can suppress this warning by setting "suppressInsecureJavaScriptEnvironmentWarning" to "true" at your own risk.
+# For more information, see https://github.com/capricorn86/happy-dom/wiki/JavaScript-Evaluation-Warning
+# Subtest: v0.3 migration appends expansion without moving a custom level or its saved index
+ok 141 - v0.3 migration appends expansion without moving a custom level or its saved index
+  ---
+  duration_ms: 76.924791
+  type: 'test'
+  ...
+# Subtest: mechanical fish details and catalog expose three actual growth stages
+ok 142 - mechanical fish details and catalog expose three actual growth stages
+  ---
+  duration_ms: 71.456541
+  type: 'test'
+  ...
+1..142
+# tests 142
+# suites 0
+# pass 142
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2312.6805

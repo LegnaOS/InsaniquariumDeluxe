@@ -25,5 +25,13 @@ try bitmap.representation(using:.png,properties:[:])!.write(to:URL(fileURLWithPa
 view.stopAnimation()
 let rendered=diagnostics()
 let renderedValue=try JSONSerialization.jsonObject(with:Data(rendered.utf8)) as! [String:Any]
-assert((renderedValue["paletteAtlases"] as? Int ?? 0)>=3,"Palette atlases should be composed during drawing")
+if CommandLine.arguments.count > 3 && CommandLine.arguments[3] == "mechanical" {
+ let fish=renderedValue["fish"] as? [[String:Any]] ?? []
+ assert(Set(fish.compactMap{$0["type"] as? String}) == Set(["copperfin","voltfin","vaultfin"]))
+ let pets=renderedValue["pets"] as? [[String:Any]] ?? []
+ assert(Set(pets.compactMap{$0["id"] as? String}) == Set(["rivet","lumen"]))
+ assert((renderedValue["assetCount"] as? Int ?? 0)>=241)
+} else {
+ assert((renderedValue["paletteAtlases"] as? Int ?? 0)>=3,"Palette atlases should be composed during drawing")
+}
 print(rendered)

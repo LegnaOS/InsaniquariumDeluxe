@@ -1,0 +1,167 @@
+{
+  "note": "Automated high-frequency input controller; not human playtime or difficulty evidence",
+  "runs": [
+    {
+      "level": "mech_1",
+      "seed": 17,
+      "difficulty": 1,
+      "time": 66,
+      "money": 65,
+      "survivors": 3,
+      "status": "won"
+    },
+    {
+      "level": "mech_2",
+      "seed": 17,
+      "difficulty": 1,
+      "time": 63,
+      "money": 65,
+      "survivors": 3,
+      "status": "won"
+    },
+    {
+      "level": "mech_3",
+      "seed": 17,
+      "difficulty": 1,
+      "time": 72,
+      "money": 5,
+      "survivors": 3,
+      "status": "won"
+    },
+    {
+      "level": "mech_4",
+      "seed": 17,
+      "difficulty": 1,
+      "time": 80,
+      "money": 70,
+      "survivors": 3,
+      "status": "won"
+    },
+    {
+      "level": "mech_5",
+      "seed": 17,
+      "difficulty": 1,
+      "time": 80,
+      "money": 45,
+      "survivors": 3,
+      "status": "won"
+    },
+    {
+      "level": "mech_6",
+      "seed": 17,
+      "difficulty": 1,
+      "time": 83,
+      "money": 140,
+      "survivors": 3,
+      "status": "won"
+    },
+    {
+      "level": "mech_1",
+      "seed": 2026,
+      "difficulty": 1,
+      "time": 63,
+      "money": 15,
+      "survivors": 3,
+      "status": "won"
+    },
+    {
+      "level": "mech_2",
+      "seed": 2026,
+      "difficulty": 1,
+      "time": 62,
+      "money": 90,
+      "survivors": 3,
+      "status": "won"
+    },
+    {
+      "level": "mech_3",
+      "seed": 2026,
+      "difficulty": 1,
+      "time": 73,
+      "money": 105,
+      "survivors": 3,
+      "status": "won"
+    },
+    {
+      "level": "mech_4",
+      "seed": 2026,
+      "difficulty": 1,
+      "time": 80,
+      "money": 45,
+      "survivors": 3,
+      "status": "won"
+    },
+    {
+      "level": "mech_5",
+      "seed": 2026,
+      "difficulty": 1,
+      "time": 80,
+      "money": 45,
+      "survivors": 3,
+      "status": "won"
+    },
+    {
+      "level": "mech_6",
+      "seed": 2026,
+      "difficulty": 1,
+      "time": 83,
+      "money": 140,
+      "survivors": 3,
+      "status": "won"
+    },
+    {
+      "level": "mech_1",
+      "seed": 731,
+      "difficulty": 1,
+      "time": 62,
+      "money": 15,
+      "survivors": 3,
+      "status": "won"
+    },
+    {
+      "level": "mech_2",
+      "seed": 731,
+      "difficulty": 1,
+      "time": 62,
+      "money": 40,
+      "survivors": 3,
+      "status": "won"
+    },
+    {
+      "level": "mech_3",
+      "seed": 731,
+      "difficulty": 1,
+      "time": 78,
+      "money": 105,
+      "survivors": 3,
+      "status": "won"
+    },
+    {
+      "level": "mech_4",
+      "seed": 731,
+      "difficulty": 1,
+      "time": 80,
+      "money": 70,
+      "survivors": 3,
+      "status": "won"
+    },
+    {
+      "level": "mech_5",
+      "seed": 731,
+      "difficulty": 1,
+      "time": 79,
+      "money": 45,
+      "survivors": 3,
+      "status": "won"
+    },
+    {
+      "level": "mech_6",
+      "seed": 731,
+      "difficulty": 1,
+      "time": 83,
+      "money": 190,
+      "survivors": 3,
+      "status": "won"
+    }
+  ]
+}

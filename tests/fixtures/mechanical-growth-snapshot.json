@@ -1,0 +1,116 @@
+{
+  "version": 1,
+  "demo": true,
+  "fish": [
+    {
+      "type": "copperfin",
+      "name": "copperfin Juvenile",
+      "grown": 0,
+      "hunger": 0,
+      "coin": 0,
+      "x": 80,
+      "y": 120,
+      "dir": 1
+    },
+    {
+      "type": "copperfin",
+      "name": "copperfin Adolescent",
+      "grown": 1,
+      "hunger": 0,
+      "coin": 0,
+      "x": 360,
+      "y": 120,
+      "dir": 1
+    },
+    {
+      "type": "copperfin",
+      "name": "copperfin Adult",
+      "grown": 2,
+      "hunger": 0,
+      "coin": 0,
+      "x": 640,
+      "y": 120,
+      "dir": 1
+    },
+    {
+      "type": "voltfin",
+      "name": "voltfin Juvenile",
+      "grown": 0,
+      "hunger": 0,
+      "coin": 0,
+      "x": 80,
+      "y": 275,
+      "dir": 1
+    },
+    {
+      "type": "voltfin",
+      "name": "voltfin Adolescent",
+      "grown": 1,
+      "hunger": 0,
+      "coin": 0,
+      "x": 360,
+      "y": 275,
+      "dir": 1
+    },
+    {
+      "type": "voltfin",
+      "name": "voltfin Adult",
+      "grown": 2,
+      "hunger": 0,
+      "coin": 0,
+      "x": 640,
+      "y": 275,
+      "dir": 1
+    },
+    {
+      "type": "vaultfin",
+      "name": "vaultfin Juvenile",
+      "grown": 0,
+      "hunger": 0,
+      "coin": 0,
+      "x": 80,
+      "y": 430,
+      "dir": 1
+    },
+    {
+      "type": "vaultfin",
+      "name": "vaultfin Adolescent",
+      "grown": 1,
+      "hunger": 0,
+      "coin": 0,
+      "x": 360,
+      "y": 430,
+      "dir": 1
+    },
+    {
+      "type": "vaultfin",
+      "name": "vaultfin Adult",
+      "grown": 2,
+      "hunger": 0,
+      "coin": 0,
+      "x": 640,
+      "y": 430,
+      "dir": 1
+    }
+  ],
+  "pets": [
+    "rivet",
+    "lumen"
+  ],
+  "background": "mech_reactor",
+  "backgrounds": [
+    "mech_harbor",
+    "mech_reactor"
+  ],
+  "habitat": {
+    "capacity": 1,
+    "filter": 2,
+    "reactor": 3
+  },
+  "options": {
+    "showNames": true,
+    "dropShells": true,
+    "rotateBackdrops": false,
+    "showCollected": true
+  }
+}

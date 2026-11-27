@@ -200,6 +200,7 @@
     }
     if (JSON.stringify(c).length > 3500000)
       throw Error("Configuration exceeds 3.5 MB");
+    root.Mechanical?.validate(c);
     return true;
   }
   // Reconstructed mechanics; timing/balance values are local tuning, not binary-exact claims.
@@ -589,6 +590,7 @@
       this.lastShell = -1;
       this.bonusSpawn = 0;
       this.virtualOptions = { dropShells: true, ...options.virtualOptions };
+      this.habitat = { capacity: 0, filter: 0, reactor: 0, ...options.habitat };
       this.unlockedPets = options.unlockedPets || [];
       this.refreshIn = config.settings.refreshSeconds;
       this.stock = {};
@@ -609,7 +611,13 @@
           this.addFish(f.type || "guppy", f);
       } else if (this.mode !== "bonus" && !this.bossSurvival) {
         for (let i = 0; i < this.stage.startFish; i++)
-          this.addFish(this.stage.tank === 4 ? "breeder" : "guppy");
+          this.addFish(
+            FISH_TYPES[this.stage.initialFish]
+              ? this.stage.initialFish
+              : this.stage.tank === 4
+                ? "breeder"
+                : "guppy",
+          );
       }
       if (this.stage.boss && this.mode === "adventure") this.spawnAlien("boss");
     }
@@ -750,6 +758,12 @@
       if (this.bossSurvival) return ["weapon"];
       if (this.mode === "bonus" || this.mode === "virtual") return [];
       const keys = ["fish", "food", "weapon"];
+      if (this.stage.chapter === "mechanical") {
+        keys.push("copperfin", "voltfin", "vaultfin");
+        if (this.mode === "timeTrial") keys.push("pet");
+        else keys.push("egg");
+        return keys;
+      }
       const tank = this.stage.tank || 1;
       if (tank === 1) keys.push("carnivore");
       if (tank === 2) keys.push("starPotion", "starcatcher");
@@ -769,6 +783,7 @@
           starPotion: 250,
           pet: 500 * Math.pow(2, this.pets.length),
         }[k] ??
+        this.config.mechanical?.fish?.[k]?.price ??
         FISH_TYPES[k]?.price ??
         Infinity;
       if (this.mode === "challenge")
@@ -1063,7 +1078,31 @@
         let ability = PETS.find((v) => v.id === p.id).ability;
         if (ability === "transform")
           ability = PETS.find((v) => v.id === p.form)?.ability || "none";
-        if (ability === "collect") {
+        if (ability === "magnet") {
+          const target = nearest(p, this.coins);
+          if (
+            target &&
+            this.moveTo(
+              p,
+              target,
+              this.config.mechanical?.magnetSpeed || 130,
+              dt,
+            ) < 55
+          )
+            this.collect(target);
+        } else if (
+          ability === "repair" &&
+          p.timer >= (this.config.mechanical?.repairSeconds || 12)
+        ) {
+          p.timer = 0;
+          const f = [...this.fish].sort((a, b) => b.hunger - a.hunger)[0];
+          if (f) {
+            f.hunger = Math.max(0, f.hunger - 22);
+            this.visual("growth", f.x, f.y, { asset: "sparkle" });
+          }
+          const shot = this.projectiles.find((v) => v.hostile);
+          if (shot) this.projectiles.splice(this.projectiles.indexOf(shot), 1);
+        } else if (ability === "collect") {
           const target = nearest(p, this.coins);
           if (target) {
             const d = this.moveTo(
@@ -1246,8 +1285,11 @@
         if (this.mode === "virtual" && f.feedCount >= 3) f.hunger = 0;
         else
           f.hunger +=
-            dt *
-            this.difficulty *
+            ((dt *
+              this.difficulty *
+              (this.config.mechanical?.fish?.[f.type]?.metabolism || 1) *
+              (this.stage.metabolism || 1)) /
+              (this.mode === "virtual" ? 1 + 0.2 * this.habitat.filter : 1)) *
             (this.mode === "virtual" && this.hasFishTrait(f, "voracious")
               ? 2
               : 1);
@@ -1274,7 +1316,10 @@
             }
           }
         }
-        const def = FISH_TYPES[f.type] || FISH_TYPES.guppy;
+        const def = {
+          ...(FISH_TYPES[f.type] || FISH_TYPES.guppy),
+          ...this.config.mechanical?.fish?.[f.type],
+        };
         let diet =
           this.mode === "virtual" && f.customDiet ? f.customDiet : def.diet;
         let targets = this.food.filter(
@@ -1321,7 +1366,7 @@
                 continue;
               }
             }
-            f.grown = Math.min(3, f.grown + 0.22);
+            f.grown = Math.min(3, f.grown + (def.growth || 0.22));
             if (Math.floor(f.grown) > oldGrowth) {
               this.visual("growth", f.x, f.y, { asset: "sparkle" });
               this.emit("grow");
@@ -1354,6 +1399,7 @@
             this.moveTo(f, { x: a.x < 480 ? 850 : 100, y: 180 }, 40, dt);
         }
         if (this.hasPet("rhubarb") && f.y > 450) f.y -= 40 * dt;
+        if (this.mode !== "virtual") f.x += (this.stage.flow || 0) * dt;
         f.x = Math.max(35, Math.min(925, f.x));
         f.y = Math.max(40, Math.min(545, f.y));
         if (f.animUntil < this.time) f.animation = "swim";
@@ -1363,7 +1409,13 @@
           this.mode === "virtual"
             ? this.modeSettings.virtualShellInterval
             : this.settings.coinInterval;
-        if (f.coin > interval && f.hunger < this.settings.hungerSeconds * 0.7) {
+        const rate =
+          (def.production || 1) *
+          (this.mode === "virtual" ? 1 + 0.15 * this.habitat.reactor : 1);
+        if (
+          f.coin > interval / rate &&
+          f.hunger < this.settings.hungerSeconds * 0.7
+        ) {
           f.coin = 0;
           if (this.mode === "virtual") {
             if (this.virtualOptions.dropShells)
@@ -1374,6 +1426,17 @@
                 Math.floor(f.grown),
                 { kind: "shell" },
               );
+          } else if (def.mechanical) {
+            const tier = Math.min(3, def.baseTier + Math.floor(f.grown));
+            this.drop(
+              f.x,
+              f.y,
+              (this.config.mechanical?.currencyValues || [25, 75, 200, 500])[
+                tier
+              ],
+              tier,
+              { currencyAsset: "mech_currency" },
+            );
           } else if (f.type === "breeder") {
             if (this.fish.length < 100) this.addFish();
           } else {
@@ -1571,6 +1634,17 @@
         "bonusSpawn",
       ])
         if (s[key] !== undefined && !number(s[key])) fail();
+      if (
+        s.habitat !== undefined &&
+        (!s.habitat ||
+          ["capacity", "filter", "reactor"].some(
+            (k) =>
+              !Number.isInteger(s.habitat[k]) ||
+              s.habitat[k] < 0 ||
+              s.habitat[k] > 3,
+          ))
+      )
+        fail();
       if (s.weapon !== undefined && !number(s.weapon, 1, 1e6)) fail();
       if (s.refreshIn !== undefined && !number(s.refreshIn, 0, 1e6)) fail();
       if (

@@ -982,3 +982,67 @@ dialog p {
   font-size: 11px;
   color: #c5deeb;
 }
+
+.habitatgrid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.currencyTier {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  border: 1px solid #c8a54f;
+  border-radius: 14px;
+}
+.currencyTier canvas {
+  width: 70px;
+  height: 56px;
+}
+@media (max-width: 720px) {
+  .habitatgrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.habitatgrid > .card {
+  display: flex;
+  flex-direction: column;
+}
+.habitatgrid > .card > button {
+  margin-top: auto;
+}
+.habitatgrid > .card > canvas {
+  height: 106px;
+  align-self: center;
+}
+.habitatgrid > .card > .bgpreview {
+  height: 106px;
+}
+
+.growthGallery {
+  display: flex;
+  gap: 6px;
+  justify-content: center;
+  align-items: end;
+  margin: 10px 0;
+}
+.growthPhase {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+  border: 1px solid transparent;
+  border-radius: 10px;
+  padding: 5px;
+}
+.growthPhase.active {
+  border-color: #e4c05d;
+  background: #224d68;
+}
+.growthPhase canvas {
+  width: 100%;
+  max-width: 100px;
+  height: auto;
+}
+.growthPhase small {
+  display: block;
+}

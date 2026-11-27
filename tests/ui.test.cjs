@@ -57,6 +57,7 @@ async function boot(seed = {}) {
     "music/fishsongs",
     "audio",
     "engine",
+    "mechanical",
     "fish-layers",
     "fish-appearance",
     "progression",
@@ -162,8 +163,8 @@ test("v0.1 config with extra custom level upgrades to full campaign without losi
   }));
   c.monsters.push({ ...c.monsters[0], id: "my_alien" });
   const w = await boot({ "aqua.config": c });
-  assert.equal(run(w, "config.levels.length"), 22);
-  assert.equal(run(w, "config.levels[21].id"), "custom_user");
+  assert.equal(run(w, "config.levels.length"), 28);
+  assert.equal(run(w, "config.levels[27].id"), "custom_user");
   assert(run(w, "config.monsters.some(m=>m.id==='my_alien')"));
   w.happyDOM.abort();
 });
@@ -281,4 +282,66 @@ test("unaffordable shop slots remain readable and clicking them never opens a bu
   assert.equal(w.document.querySelector("#modal").open, false);
   assert.equal(run(w, "profile().inventory.length"), 0);
   w.happyDOM.abort();
+});
+
+test("mechanical chapter UI launches its real map and expansion supply slots", async () => {
+  const w = await boot();
+  run(w, "modePage('adventure','mechanical')");
+  assert.equal(w.document.querySelectorAll("#pageContent .card").length, 6);
+  const b = w.document.querySelector("#pageContent .card button");
+  assert.equal(b.disabled, false);
+  b.click();
+  w.document.querySelector("#pageContent .toolbar button").click();
+  assert.equal(run(w, "game.stage.id"), "mech_1");
+  assert.equal(run(w, "game.fish[0].type"), "copperfin");
+  assert(w.document.querySelector("#shop").textContent.includes("电鳍鱼"));
+  w.happyDOM.abort();
+});
+test("habitat UI upgrades persist, debit shared shells and reflect capacity in virtual tank", async () => {
+  const w = await boot();
+  run(w, "habitatPage()");
+  w.document.querySelector('[data-habitat="capacity"]').click();
+  assert.equal(run(w, "profile().shells"), 0);
+  assert.equal(run(w, "profile().habitat.capacity"), 1);
+  assert(w.document.querySelector("#pageContent").textContent.includes("14"));
+  run(w, "openVirtual()");
+  assert.equal(run(w, "game.habitat.capacity"), 1);
+  const data = JSON.parse(w.localStorage.getItem("aqua.library.v2"));
+  assert.equal(data.profiles[0].habitat.capacity, 1);
+  w.happyDOM.abort();
+});
+test("mechanical workshop values save and affect next game; English paths localize", async () => {
+  const w = await boot();
+  w.document.querySelector("#manage").click();
+  run(w, "tab='mechanical';renderEditor()");
+  const input = w.document.querySelector('[data-field="magnetSpeed"]');
+  input.value = "210";
+  input.dispatchEvent(new w.Event("input"));
+  w.document.querySelector("#saveConfig").click();
+  await new Promise((r) => setTimeout(r, 30));
+  assert.equal(run(w, "config.mechanical.magnetSpeed"), 210);
+  run(w, "lang='en';habitatPage()");
+  assert(
+    w.document
+      .querySelector("#pageTitle")
+      .textContent.includes("Aquarium development"),
+  );
+  assert(
+    !w.document.querySelector("#pageContent").textContent.includes("贝壳"),
+  );
+  w.happyDOM.abort();
+});
+test("v0.3 migration appends expansion without moving a custom level or its saved index", async () => {
+  const { defaults, clone } = require("../web/engine");
+  const c = clone(defaults);
+  c.levels.push({ ...c.levels[0], id: "custom_v03" });
+  c.contentRevision = 3;
+  const w = await boot({ "aqua.config": c });
+  assert.equal(run(w, "config.levels[21].id"), "custom_v03");
+  assert.equal(run(w, "config.levels[22].id"), "mech_1");
+  assert(w.localStorage.getItem("aqua.config.v03"));
+  w.happyDOM.abort();
+});
+test('mechanical fish details and catalog expose three actual growth stages',async()=>{
+ const w=await boot();run(w,"fishDetails({type:'voltfin',name:'Growth QA',grown:1.4,price:450,trait:'normal'})");assert(w.document.querySelector('#modal').textContent.includes('成长期'));assert.equal(w.document.querySelectorAll('#modal .growthPhase').length,3);assert.equal(w.document.querySelector('#modal .growthPhase.active small').textContent,'成长期');run(w,"$('modal').close();habitatPage()");assert.equal(w.document.querySelectorAll('#pageContent .growthGallery').length,3);w.happyDOM.abort();
 });
