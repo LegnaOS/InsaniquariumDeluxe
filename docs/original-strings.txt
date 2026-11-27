@@ -1,0 +1,9637 @@
+!This program cannot be run in DOS mode.
+!Rich
+.text
+`.rdata
+@.data
+.rsrc
+][M
+53O%
+_[^]
+%8dT
+%(dT
+% dT
+%8dT
+% dT
+%8dT
+%(dT
+% dT
+%8dT
+% dT
+MPQ
+ESRP
+_[^]
+EVW
+W_^
+%8dT
+%(dT
+% dT
+%`dT
+%XdT
+% dT
+%8dT
+yll}
+ESW
+_[^]
+_^[]
+Rh^]
+Fxt(
+Al;E
+Ap~
+gfff
+SVWj
+A`@V
+E=h
+@V+M
+%8dT
+%(dT
+% dT
+%8dT
+% dT
+[_^]
+=8eT
+_^[]
+%pdT
+%pdT
+%@eT
+%@eT
+%xeT
+%(dT
+%peT
+%XdT
+%xeT
+% dT
+F^]
+MPQR
+EPj
+MQj
+URj
+EPjZh
+MQj#h
+URh
+EPh
+MQj
+URh
+EPh
+EPjd
+MQj
+URjd
+QjFh
+CSPj
+=8dT
+=8dT
+=8dT
+=8dT
+Ah^;
+%8dT
+%(dT
+% dT
+%8dT
+% dT
+%pdT
+%pdT
+F^]
+ESVW3
+%xeT
+%(dT
+%peT
+%XdT
+%xeT
+% dT
+_^[]
+Ah^;
+,SVW
+gfff
+h@5\
+%8eT
+SVW3
+h@5\
+h@5\
+SVW3
+h@5\
+MWPj
+ESVW3
+h@5\
+%8eT
+h@5\
+gfff
+_^[]
+gfff
+gfff
+gfff
+gfff
+gfff
+gfff
+gfff
+_^[]
+%8eT
+gfff
+#h@5\
+gfff
+ESVW
+h@5\
+ SVW
+ESVW
+ESVW
+ SVW
+9^h_t
+%8fT
+%xeT
+%8fT
+%8fT
+%xeT
+% fT
+% fT
+%8dT
+%(dT
+% dT
+%(dT
+%`dT
+%XdT
+%8dT
+%(dT
+% dT
+%`dT
+%XdT
+tch)
+gfff
+gfff
+]VW
+_^[]
+ESVW3
+h@5\
+gfff
+ESVW3
+h@5\
+jdjd
+jdjd
+)h@5\
+gfff
+ESVW
+h@5\
+ESV
+jKjKh
+h@5\
+gfff
+ESVW3
+h@5\
+%8eT
+h@5\
+%8eT
+SVW3
+h@5\
+tj(j(W
+gfff
+Rj_h
+tj(j(W
+QSVW
+VXPQ
+%XeT
+%XeT
+%XeT
+%XeT
+VXPQ
+%XeT
+%XeT
+%XeT
+%XeT
+%@eT
+~L|s
+VXPQ
+FPQ
+ApVW
+9Q\u;;
+EPQ
+9V\ug;
+EPR
+3333
+% fT
+% fT
+9A~W
+9Q~
+9Q~O
+9Q~
+9Q~O
+9Q~
+9Q~O
+9Q~
+Au2Q
+3333
+@THy
+gfff
+3333
+%(dT
+%(dT
+%(dT
+%(dT
+QVWh
+%PqT
+%PqT
+%pdT
+%@eT
+%(dT
+%(dT
+% fT
+%8dT
+AuDW
+Au!W
+ESVW
+_^[d
+%`dT
+%xeT
+%peT
+ESV
+QSVW
+%8dT
+%8dT
+%8dT
+%PpT
+%PpT
+%8dT
+%8fT
+%h|T
+_^[]
+_^[]
+_^[]
+_^[]
+ESVW
+MQj
+MQ+
+_^[]
+MQ+
+_^[]
+%8dT
+%(dT
+% dT
+%`dT
+%XdT
+% dT
+%8dT
+%(dT
+%(dT
+%PqT
+%PqT
+%pdT
+hTwW
+tWHtAHt+
+ SVW
+u9=x
+t$j!j
+t$j j
+VXPQ
+_^[d
+tFj'S
+tBj&S
+_^[]
+~(}6
+9^||
+_^[d
+_^[]
+%(dT
+%(dT
+%XdT
+%(dT
+=8dT
+W8_^[
+MQV
+URV
+EPV
+]VW
+_^[]
+t$j$j
+t$j#j
+EPV
+QSVW
+_^[d
+%`eT
+%0dT
+%0dT
+% dT
+%8dT
+% fT
+%8dT
+% fT
+%8dT
+%8dT
+%8dT
+%8dT
+%8dT
+%(dT
+=8dT
+W8_^[
+%8dT
+W8_[^
+%8dT
+%xeT
+%8fT
+%PqT
+tTSjK
+Wjdj
+W8_^[
+%PqT
+VXPQ
+% dT
+W8_^[
+%`eT
+%0dT
+%0dT
+% dT
+%8dT
+% fT
+%8dT
+% fT
+%8dT
+%8dT
+%8dT
+%8dT
+%8dT
+%8dT
+%(dT
+=8dT
+W8_^
+% fT
+%8dT
+% fT
+%8dT
+%8dT
+%8dT
+%8dT
+%8dT
+%(dT
+=8dT
+W8_[^
+Ut>
+[_^]
+%8dT
+%xeT
+%8fT
+~(}
+% dT
+At#9
+W8_^
+%(dT
+%(dT
+=8dT
+W8_^[
+%(dT
+%(dT
+=8dT
+W8_^[
+PVQj
+WRQV
+_^[d
+%8dT
+%0dT
+E9E
+Eu"
+?S@j
+Au\h 
+]VW
+_^[]
+_^[d
+%@eT
+%@eT
+%@eT
+3333
+%(dT
+%(dT
+VXSWj
+%peT
+VXWP
+VXWP
+VXWP
+WQRV
+SQRV
+%8dT
+%0dT
+AzCj
+9GL~
+%@eT
+%(dT
+}WP
+333@
+K[]
+UVW
+}+;q
+E,SVW
+P;Qu
+SVWt
+(|xP
+gfff
+gfff
+MSPQ
+MSPQ
+WSh@
+WSh@
+_^[]
+Rh^]
+;Eu
+}WV
+^X^[
+H^]
+H^]
+_^[]
+PVQS
+]VW
+VUUU
+_^[]
+_^[]
+j$j$j
+>jdh
+SVW3
+_^[]
+_^[]
+9F$r
+9F$r
+;uu
+_^[]
+_^[]
+0;qPtYW
+6;qPu
+;APt
+;APu
+8;~Dt
+?;~Du
+8;~Pt
+?;~Pu
+_^[d
+QPh4
+8SVW
+_^[d
+9^8u
+Q +V
+[_^]
+9P8t
+9ps
+;Br
+UPQ
+UPQ
+_^[]
+uWV
+EtA
+uWV
+EtA
+QSVW
+QSVW
+_^[]
+_^[]
+DSVW
+hTwW
+RPVP
+_^[]
+hTwW
+hTwW
+hTwW
+hTwW
+hTwW
+LSVW
+PSVW
+_^[]
+_^[]
+$SVWh
+_^[d
+h`QT
+<SV3
+<SV3
+<SV3
+uWV
+0_^d
+VUUU
+?+u"
+QSV3
+t5;2u&
+URVj
+t5;2u&
+URVj
+8_[]
+_^[]
+;0u8;
+0^[]
+;0u8;
+0^[]
+EPV
+;0u8;
+0^[]
+SVW
+SVW
+SVW
+RWQPV
+SVW
+MRPQP
+VWub
+tBVW
+Hh;Nhs
+EVW
+DSVW
+hTwW
+RPVP
+;0u8;
+0^[]
+;0u8;
+0^[]
+DSVW
+hTwW
+RPVP
+DSVW
+hTwW
+RPVP
+MVW
+__[^
+8;~DtQS
+?;~Du
+FH;F$}
+;V(}
+8;~P
+?;~P
+FT;F0}
+;V4}
+F0t_;
+;F t
+t4Jt
+Ju<_
+F;F
+V;V
+RVPj
+_^[]
+_^[]
+PVQj
+;8u&
+MQWj
+9F$r
+]t3
+;0u!WVj
+;8u&
+MQWj
+9F$r
+SVW
+_^[d
+_^[d
+F(^[d
+F(^d
+QSVW
+8_^[]
+UPQRS
+[_^]
+[_^]
+VWPR
+tu8]
+tA@P
+ts9}
+uBh8
+8_[]
+[_^]
+wXPQ
+FDWP
+P<QR
+_^[d
+9A$u
+Q$9A u
+Q 9A(u
+_^[]
+9G8u3
+^_[]
+;}tB
+UPQ
+RVQQ
+]VW
+0^[]
+RVPj
+_^[]
+_^[]
+9BH|s
+gfff
+R(_^
+Sj6j
+_^[d
+A _^]
+N$VP
+N$VP
+N|VQ
+N$VR
+N$VP
+NpVQ
+N$VR
+N$VP
+NdVQ
+N$VR
+Wj<h
+RSPS
+QSRS
+Rjwh
+MPQ
+ALVW
+UWQR
+ALVW
+RWPQV
+Ft9Fxt'
+j(Qj
+MPQR
+PQRS
+_^[d
+_^[]
+_^[]
+VXRWQ
+)jZP
+SjS-v
+SjS-
+SjS-
+_^[]
+_^[]
+_^[d
+gfff
+_^[]
+_^[]
+_^[]
+_^[]
+t(Jt
+QSVWh
+KlPW
+KpPV
+_^[d
+QSVWh
+OxPS
+O|PV
+_^[d
+_^[]
+_^[]
+_^[d
+_^[]
+USVW
+PQRW
+S4_^[]
+9Fd}L
+D8<PV
+|-=6
+QSRP
+N\hMb
+hMb`?h
+;Ut
+.[u ;
+_^[]
+_^[]
+_^[d
+<SVW
+W#Rj
+E,WjxP
+_^[r
+_^r
+O|u$
+OxPQ
+_^r
+9p}
+;B|
+DSVW
+?rS3
+hTwW
+RPVP
+DSVW
+hTwW
+RPVP
+LSVW
+LSVW
+ESV3
+US3
+V\PQ
+_^[d
+_^[d
+_^[r
+_^[d
+}CFV
+Pjdj
+j!PS
+j!PR
+Pjdj
+_^[r
+PPBR
+9P u
+I`hp
+PTQR
+VXRh
+Ajd
+SjZja
+FXPjc
+x,Sh
+FXPjd
+PjPj
+N\Sj6j
+Ph8"U
+jPjPu
+h,"U
+Phx!U
+PhX!U
+Ph8!U
+hl U
+hT U
+u,h4 U
+u,hD
+u,hh
+u,hp
+u,h 
+u,h
+u,h0
+u,h|
+u,h0
+u,h|
+~dXu
+PhH"U
+FXPS
+NdPS
+FXPj
+PjPj
+Phx"U
+FXPj
+Pjxh
+Php"U
+FXPj
+NpSSSj
+8]t8
+Pj}j
+Ph`"U
+_^[d
+}WP
+_^[r
+]VWS
+VUUU
+PQWR
+_^[r
+uWVS
+PhP#U
+_^[r
+Pj(j!jxQV
+j(j!h
+jxPV
+Pj5jiR
+@SV3
+Ph@%U
+PhT$U
+Ph\#U
+VUUU
+@+B
+@SV3
+PhL'U
+Phd&U
+Ph0&U
+VUUU
+VUUU
+VUUU
+VUUUj
+VUUU
+DSV3
+Ph@*U
+PhL)U
+Ph`(U
+Pht,U
+Ph@,U
+Phh+U
+Ph0+U
+%jdQ
+Ph(/U
+PhH.U
+Phd-U
+Ph,-U
+PSVQ
+Ph|1U
+Ph81U
+PhL0U
+Ph`/U
+PSAVQ
+QSVh
+PSVh
+Ph\/U
+Phl3U
+Ph(3U
+PhT2U
+jdWj
+O\Sh
+hp5U
+h\5U
+h@5U
+h85U
+h(5U
+^[r
+PjPj
+NlSSSj(Ph
+NlSSSj(Q
+NtSSSj(Rh
+Ph6U
+Wh@
+Ph6U
+_^[r
+O\Sh
+GLPj<V
+Ph,6U
+^[r
+~XjX
+Ph@6U
+N`j!h
+P4j\
+,SVWh
+Phd<U
+Ph8<U
+Ph`;U
+Ph,;U
+-(;U
+-(;U
+QRPV
+QRPV
+QRPV
+Ph|:U
+Ph`:U
+PhH:U
+Ph0:U
+Phh9U
+PhX9U
+Ph(9U
+Pht8U
+Phh8U
+QjxR
+Ph`8U
+Ph\8U
+QjxR
+PhP8U
+PhH8U
+QjxR
+Ph<8U
+Ph08U
+PQjiR
+UPjKQ
+ZPj-Q
+Ph(8U
+Ph 8U
+Ph8U
+KQjxR
+KQjxR
+Ph,"U
+Ph\/U
+Ph\/U
+Ph\/U
+Ph\/U
+Phx7U
+Phh7U
+PhX7U
+PhX4U
+PhP4U
+PhH7U
+Ph 4U
+h4U
+h<7U
+h,7U
+h7U
+hh6U
+hd6U
+hT6U
+GtPS
+FXPjc
+FXPjd
+PjPj
+R4jH
+jSjZW
+hx!U
+hX!U
+h8!U
+hl U
+hT U
+h4 U
+WQRP
+Ph|=U
+Phh=U
+gfff
+PhP=U
+Ph4=U
+h =U
+Ph=U
+T7x:
+_^[d
+jZh@
+PjPS
+PjdS
+PjPS
+hxdT
+PhxdT
+Ph|>U
+Php>U
+Ph`>U
+PhP>U
+Ph(?U
+hX?U
+h4?U
+_[^]
+N`SSj
+Php"U
+NxSSSjAPh
+NtSSSj
+N|Sj
+SSRh
+NpPS
+~\PWj
+<j-j.h
+SSSSPh
+SSSSQ
+SSSSRh
+SSSSPh
+jih6
+(jsj!R
+jshK
+Ph$DU
+Ph8CU
+8X t%
+8Y t%
+8Z t
+h0BU
+8X t
+8X uA8X
+G|8X u-8X
+Gt8X u
+Gx8X u8X
+h @U
+B@Iu
+h|DU
+h0DU
+u{h(
+Ph@EU
+FXPjc
+Rjqh
+NXQW
+N\SSj
+TSVW
+hlEU
+hdEU
+h\EU
+hPEU
+hHEU
+_^[d
+9XH}
+F\AQ
+hhGU
+hpFU
+hHFU
+h FU
+$VWh
+~t u`
+PhHU
+Ph(HU
+PjPV
+QjnV
+QRSS
+Ph(HU
+PjPV
+PjnV
+PQRS
+j(Qj
+Gt@P
+FXPjc
+RjPj
+Ph8HU
+FXPj
+NtPS
+9Y|t
+FXPS
+Qj<S
+Pj<S
+hxHU
+h@HU
+_^[d
+Ph`IU
+h8IU
+RPSQ
+t5;2u&
+URVj
+;0u8;
+0^[]
+;0u8;
+0^[]
+FXPj
+PjPj
+FXPS
+N|PS
+FXPj
+tWj
+j0he
+tWj
+NXQj
+NXQj
+FXPj
+Pj\h
+FXPj
+PjYh
+FXPj
+FXPj
+Pj]h
+R4j\
+u Sj
+N\SSj
+tSj
+tSj
+EjX
+@lWS
+Nth N
+NthP
+Nth N
+NtPW
+_^[d
+N\SSj
+QWji
+Rjdj
+Ph(?U
+QWjj
+Rjdj
+RWjd
+RWje
+PjPj
+RWjf
+Pj:h
+PWjg
+NpSSSjHRh
+RWjh
+NlSSSj
+NtSj
+SSRh
+NdPS
+8SVW3
+QSVWj
+C\Pj
+_^[]
+_^[]
+USVWP
+P4_^[]
+UVP
+R4^]
+PQWR
+P4_^]
+MPQR
+(QRj(j
+_^[d
+NxQW
+U VP
+MRPQ
+_^[]
+UVWP
+R4_^]
+FX4MU
+USVWP
+R4_^[
+t6HuF
+VLRQPW
+UVP
+Pjdj
+R4^]
+MSQW
+T2(RW
+P4_^[]
+UVP
+dj.P
+j(j(R
+j2j2j2
+ ;5|
+SVWh
+JRHPj
+FX@RU
+USVWP
+_^[]
+FXDSU
+UVWP
+W4_^]
+FXDTU
+MPQ
+FXXUU
+AX\VU
+_^[]
+}WS
+}WS
+_^[]
+MPQ
+}WS
+_^[]
+}WS
+_^[]
+ESVW
+J[]
+tSVW3
+Ph [U
+FXDTU
+FXPS
+FXPj
+PhtZU
+FXPS
+PhhZU
+FXPj
+h|[U
+hl[U
+Phd[U
+h4[U
+h([U
+PhhZU
+LSVW3
+FXXUU
+j$j$j
+@Sh
+,SVW
+_^[d
+SVW3
+Ph\U
+Sj PQR
+FX\VU
+<SVW
+IQJRj
+_^[d
+h$\U
+Ph(\U
+PjKj
+hSVW3
+PhD\U
+j$j$j
+_^[d
+SVW3
+SPWj
+Pht\U
+Ph`\U
+8SVW
+PhP4U
+jNj0
+jnj0
+H+N
+_^[d
+]VW
+hl^U
+_^[d
+h_U
+hSVW3
+Ph [U
+Ph$_U
+@SVW
+jFjF
+Ph$_U
+_^[d
+tSVW3
+Phx_U
+Ph`_U
+PhX_U
+Ph4_U
+FXPS
+8SVW
+H+N
+_^[d
+XSVW
+j%PQS
+Ph|bU
+PhlbU
+PhXbU
+Ph<bU
+Ph$bU
+8Y t"
+8Z t%
+Ph8aU
+8X t
+8Y t
+8Z t
+_^[r
+SVWj
+FPQ
+S4_^[]
+tSVW3
+FX@RU
+FXPS
+FXPj
+EtX
+E;A
+8SVW
+Q+V
+_^[d
+hSVW3
+j'PQR
+FXDSU
+PhHdU
+PhPcU
+PhDcU
+Ph<cU
+Ph4cU
+#RjD
+_^[r
+PhtdU
+MPQ3
+;Uu
+j)j0jB
+8jojMh
+*j|j'j/
+j:jIj
+jHjSjn
+^t/h333
+MPQR
+QLVW
+;u_^|
+;}|H
+_[^]
+xH2}K
+ESV
+UPQ
+RjXV
+%(;U
+%(;U
+%(;U
+_^[]
+Rl_^
+_^[]
+0^[_]
+_^[]
+QSVW
+HSW
+=XFX
+p9^|t
+Rh^[_
+@9x|t
+_^[]
+RVPQ
+gfff
+QRPW
+]WSP
+^_[]
+^_[]
+091t
+8Fdti
+EPQ
+MPR
+DSVW
+?rS3
+hTwW
+RPVP
+LSVW
+hTwW
+Ph<gU
+FXPj
+j<j:
+PhDcU
+Ph,gU
+FXPj
+j<j:
+Ph$gU
+Ph|=U
+FXPjR
+j<j:
+FXPj
+j<j:
+Ph4cU
+FXPj
+j<j:
+Ph`\U
+FXPj
+j<j:
+_^r
+_^[]
+gfff
+gfff
+gfff
+QjZh
+PhhgU
+PhhgU
+WjKW
+%8eT
+gfff
+hHgU
+_^[r
+j'h!
+jFj(P
+j_jA
+jFjnR
+jFjdP
+j_j}
+jPh
+hHgU
+(RPQ
+Ph8hU
+h$hU
+_^[]
+_^[]
+u/VW3
+_^[]
+8SVW
+h\/U
+N$PSQ
+j<j:
+EPS
+thhxjU
+t5;2u&
+URVj
+;0u8;
+0^[]
+EPV
+IXPR
+=XFX
+9yu
+Q9Y
+OpVQ
+WtVR
+GlVP
+OhVQ
+W|VR
+PVQj
+NXQj{
+jZh
+hlU
+QVWhX
+VVQR
+QVWh
+QSVWh$
+s`Wh$
+}PWS
+_^[]
+_^[]
+_^[]
+_^[]
+TSVW
+Ph@lU
+QSVWhp
+_^[d
+QVWh`
+QVWh`
+(s^Wh(
+QVWh
+QVWh
+QVWh0
+QSVWh
+QSVWh
+_^[d
+]VW
+t+h 
+RSWV
+QSWV
+_^[d
+QVWh
+_^[d
+QVWh
+QSVW
+_^[d
+QVWh
+QVWhh
+QVWhh
+QVWhh
+QVWhh
+QVWh
+ESRPj
+SQRj
+MSPQj
+SRPj
+USQRj
+SPQj
+ESRPj
+SQRj
+uPh,
+UQR
+UWQR
+UWQR
+SVWj
+hhlU
+;P t
+hXFX
+|4t8
+_^[d
+QVWh
+QVWh
+QSVW
+_^[d
+QVWh
+QVWh
+_^[d
+iRWQ
+=XFX
+j7jn
+uAj,j
+Ph qU
+Ajd
+PhxjU
+Ph|pU
+hxjU
+h(pU
+hxjU
+Ph|oU
+Ph\oU
+Ph<oU
+BP@P
+Ajd
+hpnU
+PhxjU
+PhxjU
+PhxjU
+PhpmU
+Ph<mU
+u5j5S
+u9j3S
+u=j0S
+@SVW
+=XFX
+=XFX
+h|qU
+hXqU
+}Hj
+^[r
+QSVWh
+tA9yP
+PhtrU
+Ph@rU
+u6j2R
+Ph$rU
+u>j/R
+SVW
+_^[d
+t Vh
+@PVj
+;Mu
+QSVWh$
+Gh-|
+_^[d
+QSVW
+_^[d
+QSVW
+_^[d
+QSVW
+_^[d
+QSVW
+_^[d
+QSVWh
+VUUU
+NhQj
+NhQj
+NhQj
+NhQj
+NhQj
+NhQj
+NhQj
+NhQj
+Mb`?t
+QRj j
+PQj-j
+hMb`?h
+NhQj
+FL^d
+QSVW
+_^[d
+QSVWh0
+_^[d
+USVW
+VWvq
+NPQR
+_^[]
+h(sU
+ESV3
+_^[]
+PhLsU
+Ph8sU
+SVWj
+hTsU
+hPsU
+trSSV
+PhxsU
+PhhsU
+_^[d
+h<uU
+h,uU
+h uU
+QPRj
+QPRj
+8SVW
+hLuU
+hDuU
+h<uU
+h,uU
+h uU
+XSVW3
+PhhuU
+Ph\uU
+PhTuU
+Ph [U
+_^[d
+XSVW3
+_^[d
+TSVW
+Ph|vU
+hdvU
+XSVW3
+PhlwU
+Ph\wU
+XSVW
+t~8XYu
+tsh<
+Ph|DU
+_^[d
+uih(
+hPxU
+h@xU
+TSVW
+PhPyU
+urh(
+hPxU
+h@xU
+8SV3
+Ph`yU
+_^[d
+8SV3
+PhtyU
+PhpyU
+_^[d
+QSVW
+j(jn
+_^[d
+QPRj
+58cT
+h4zU
+Ph,zU
+hLsU
+h zU
+h zU
+NhQj
+h4zU
+RjQP
+SjPQ
+j(j(
+_^[d
+hPzU
+Ph@zU
+^[r
+TSV3
+_^[d
+_^[r
+TSVW
+_^[d
+NhQj
+hLuU
+hDuU
+NhQj
+NhQj
+_^[d
+ph<|U
+Hu"j
+(t1=
+Q|tQ
+OhQj
+$SVW
+USV
+jdRP
+jdQR
+8]t
+SVW3
+ SVWj
+tNHt8-
+;F u 
+=@`T
+MRPQS
+<0|f<9
+uL<0|
+<a|8<f
+<)_^u
+QSVW
+Ws9+
+S@QP
+SVwh
+8_^[]
+_^[]
+t*SVW
+_^[]
+<0|<9
+<A|<F
+<a|"<f
+=`T
+PHt<
+u*VW
+u*VW
+_^[]
+9F$r
+t.SVW
+_^[]
+] V3
+<0|b<9
+uI<0|
+<a|5<f
+<Xu@
+MSW
+M$@;
+.uf@;
+M$@;
+SVW
+]V3
+_^[]
+tSSV
+Et%
+9]W
+9^(u
+_^[d
+VPRQ
+9P$r
+8_^[]
+_^[]
+_^[]
+_^[]
+_^[]
+9P$r
+9P$r
+ESVW3
+D0%
+UPQ
+Ms>
+UQR
+u9s
+F(;F
+^(WtM
+FdRP
+F0;F S
+^0WtM
+FdRP
+;F u
+_^[]
+_^[]
+7_^]
+ESVW
+MQj
+t*S3
+[_^]
+HHRQ
+8_^[]
+Et6
+NHPj
+t4Ht
+Et6
+EPQ
+8_Ltw
+t.Ht/
+O\Qj
+ES3
+ESV3
+PhLsU
+SVW3
+FL^_]
+O\QVj
+V\QWR
+DSVW
+hTwW
+RPVP
+hTwW
+MQR
+SVW
+hTwW
+hTwW
+SVW
+hTwW
+LSVW
+LSVW
+_^[]
+_^[]
+QVWj4
+_^[]
+W+M
+ERP
+RVPQ
+MQVPRW
+UQR
+8_^[]
+;}tV
+F@uKW
+uWj
+tjPj
+|d@Pj
+E=L
+|tp=
+Ct7=
+2t&=
+////////////
+/////////
+/////////
+/////////
+////
+////
+/////////
+/////////
+//////////////////
+/////////
+///////////////////
+/////////
+///////////////
+///////////////////
+ !"#$%/&'()*+,-.
+,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,
+,,,,,,,,,,,,
+ !"#$%&'(,,)*+
+MA;
+:uoj
+U~0
+t_PS
+^[r
+uWj
+HPGW
+uWj
+MSVW
+ERPWV
+MGW
+Pj@j@h
+SQSRj
+Qj0P
+Rj0P
+Rj0P
+jHj h
+PhX_U
+Rj0P
+F W3
+xSV3
+R~1
+9F8r
+<SVW
+9H8r
+^,WtK
+_ SP
+K\VQ
+F0^]
+;8u&
+MQWj
+_^[]
+;3t]j
+[t;j
+FH_^
+DSVW
+hTwW
+RPVP
+_^[]
+PSVW
+SVW
+EPV
+;0u8;
+0^[]
+SVW
+SVW
+SVW
+_^[]
+EPQSV
+URP
+SQRSS
+P0uF
+]VW
+O<9w4r
+G QP
+_^[d
+_^[]
+_^[]
+QVRP
+RVQPW
+;8u&
+MQWj
+9F$r
+URPQ
+;0u8;
+0^[]
+DSVW
+hTwW
+RPVP
+uVPQ
+DSVW
+hTwW
+RPVP
+RVQPW
+MRPQP
+;0u8;
+0^[]
+DSVW
+hTwW
+RPVP
+DSVW
+hTwW
+RPVP
+;0u8;
+0^[]
+;0u8;
+0^[]
+UPQ
+QSVW
+QVRP
+]t3
+;0u!WVj
+PVQj
+]t3
+;0u!WVj
+RWQPV
+]VW
+Ut<;7u-SVj
+]VW
+Ut<;7u-SVj
+RVQQ
+QVRP
+;0u8;
+0^[]
+WQRP
+_^[d
+_^[]
+Qh~f
+SVW3
+ESV3
+EBC;
+_^[]
+]V3
+_^[]
+~<PQ
+^$9~
+_^[d
+(SVW
+t1SW
+t1SW
+wLt*
+t$j0
+]VW
+0^[]
+hPdH
+_^[]
+wHt>
+<"uy
+</u<
+<?u<
+/uUHPj
+~XPQ
+^@9~8r
+^$9~
+_^[d
+QSVW
+_^r
+QSRP
+_^[d
+RVPj
+_^[]
+_^[]
+hPdH
+SVW
+RVQP
+9!uEj
+x SV
+pSVW
+9^@r
+9^@r
+;X\t
+DSVWh
+DSVW
+hTwW
+RPVP
+8_[]
+SVW
+;0u8;
+0^[]
+SVW
+LSVW
+_^[]
+NV@P
+tX9xuS
+8SVW
+_^[d
+SVWP
+_^[d
+_^[r
+VPVV+
+Rj@j@h
+VRVPj
+VQj0P
+j`j$jHh
+VQj0P
+tAj0h
+j@hP
+DSVWj`
+,Sh 
+9~@r
+Ph<uU
+t(h8
+SVWjt
+]t3
+;0u!WVj
+DSVW
+hTwW
+RPVP
+QRPQ
+SVjt
+QRPQ
+tuPS
+]t3
+;0u!WVj
+VVh 
+ERWPS
+8SVW3
+SPSS+
+Rj@j@h
+SPSVj
+SQj0P
+SRSVj
+j`j$jHh
+SQj0P
+SPWV
+SPWV
+DSVW3
+RjPjPh
+VQVPjTh
+jHj`j
+5<`T
+Pj0W
+jHj`j
+Qj0R
+Rj0P
+Qj0P
+u\9u
+Ht]H
+Huh9}
+Hu!j
+4SVW
+_^[d
+=L`T
+G_^[
+j0hl
+u9;=p
+WPVS
+_[^]
+WPVS
+_[^]
+=<`T
+SSSSSSh
+jHj`j
+SSSSSSSSh
+Pj@j@h
+SQSPjTh
+jHj`j
+SSSSSSSSh
+SPj0R
+SQSRh
+jHj`j
+SSSSSSSSh
+Ej0P
+QSWj
+SRj0P
+SPSWj
+SQj0P
+5L`T
+_^[d
+jHj`j
+SSSSSSSSh
+jHj`j
+SSSSSSSh
+SSSP
+jHj`j
+SSSSSSSSh
+GPQ
+FPQW
+tBSW
+QWSP
+QSVW3
+VhPHI
+@;Au
+@;Au
+UW3
+x u+
+u-9Pu(
+@u+9Pu&
+=LcT
+Q4_^
+SVWuR
+7_^[]
+7_^[]
+^tQ
+QP_[
+RP^]
+PP^]
+_[^]
+IL;Hdu
+~,_^
+:FQt
+PL^]
+@;B
+@;B
+@;B
+@;B
+h@5\
+h@5\
+Qd_^[
+E@;
+S@;
+S@;
+h@5\
+K@;
+K@;
+h@5\
+K@;
+K@;
+h@5\
+S@;
+K@;
+h@5\
+K@;
+K@;
+h@5\
+Q@;
+Q@;
+h@5\
+Q@;
+Q@;
+h@5\
+Q@;
+Q@;
+h@5\
+Q@;
+Q@;
+A+A
+uVP
+R(^]
+xDWR
+V _^]
+Y2Hu
+C8_^[
+C8_^[
+C8^[
+G<^_[
+G<_[
+PP_^[]
+PL^]
+N@;
+PL_^[
+^A;
+PL_^[
+PL_[
+h@5\
+WA;
+RL[_^
+RL[_^
+WA;
+RL[_^
+WA;
+RL[_^
+h@5\
+WA;
+RL[_^
+RL[_^
+WA;
+RL[_^
+WA;
+RL[_^
+h@5\
+r@;
+RL^_[
+h@5\
+N@;
+RL^_[
+RL^_[
+h@5\
+r@;
+RL^_[
+h@5\
+RL^_[
+Q@;
+RL^_[
+t Hu6
+FPQ
+%8dT
+-8dT
+%8dT
+-8dT
+%8dT
+-8dT
+%8dT
+-8dT
+Q@B;
+PL_^[
+h@5\
+Q@;
+RL_[
+B;P
+B;P
+0@;
+~_^[]
+u4VW
+9^Lu
+8^Pu
+PSV
+h@5\
+h@5\
+h@5\
+h@5\
+h@5\
+h@5\
+h@5\
+h@5\
+ZVW
+R_[^
+ESV
+EVW
+W,_^[
+R(_^[
+VUUU
+VUUU
+NQP
+9E|
+E~k
+_^[d
+|QSV
+MPQ
+MBS
+MBS
+MJS
+MJS
+8Vt
+E+M
+A_^[u
+E0VW
+PQRW
+h@5\
+%8dT
+E,+}0
+U0}%
+h@5\
+%8dT
+U0}%
+%8dT
+U0}%
+h@5\
+%8dT
+E,+}0
+U}&
+;E0~
+;E0~
+h@5\
+%8dT
+U}#
+;E0~
+;E0~
+%8dT
+U}&
+;E0~
+;E0~
+PL[_^
+USV
+tC8] t#
+Rd9~
+~(_2
+_^[]
+_^[]
+t$SVW
+_^[]
+t$SVW
+t(SVW
+_^[]
+_^[d
+EPQ
+=`T
+V Rj
+NDPQ
+URP
+R0_[^
+URP
+URP
+99~B
+9-t2
+9+t"
+jHPQ
+E$PW
+RQPV
+Ph_^
+_^[]
+SVW
+~>S3
+P RP
+EPQ
+~>S3
+P RP
+EPQ
+0^[]
+_^[]
+uD;F,|?
+ESVWP
+H[]
+;ps
+9Ps
+5|E\
+uEh|E\
+5|E\
+UPQ
+UPQ
+UPQRW
+0SVW
+8_[]
+8_^[]
+SVW3
+8't1
+8"t!
+0Qj
+LSVW
+DSVW
+?rS3
+hTwW
+RPVP
+vPV
+t_3
+uXVj
+RSh|
+AGNu
+_^[r
+t/Ot
+:8u-
+:8|
+vPV
+vPV
+vPV
+vPV
+vPV
+vPV
+SVWP
+;0u8;
+0^[]
+hTwW
+hTwW
+hTwW
+hTwW
+hTwW
+_^[]
+8_^[]
+MPQ
+_^[d
+8^8t/9
+FdSP
+FdSP
+Q,h\
+^ SQht
+RhpRI
+UW3
+_}2P
+WQRP
+QSV3
+tjS3
+_^|%
+_^[d
+EVW
+MF@;
+;Cxu
+;S|u
+SVWhP
+}19u
+I0RP
+t!Hu-
+I0RP
+U(QR
+E,PQ
+t@Huk
+QVj$
+t5;2u&
+URVj
+;0u8;
+0^[]
+EPV
+SVW
+EPV
+_^[]
+_^[]
+~_^d
+QSVW
+;CDu
+SVWh
+SVWh
+U~l
+CW3
+Qj@j@WVRQ
+QWh?
+=0`T
+;C|s2h
+QPhh
+VQht
+EPh@ZI
+RPhl
+j@j@
+j@j@S
+SSPQ
+j@j@SS
+SSRP
+QPhd
+RPhl
+j@j@
+h@@@
+j@j@S
+SSPQ
+h@@@
+j@j@SS
+SSRP
+QPhd
+RPhl
+j@j@
+h@@@
+j@j@S
+SSPQ
+j@j@SS
+SSRP
+RPhl
+j@j@
+j@j@SS
+SSRP
+j@j@SS
+SSQR
+RPhl
+j@j@
+SSj>j>
+QSVW
+QVRP
+QVRP
+^^[
+RVQP
+_^[d
+UVW
+8_^]
+uVR
+EP+
+_^[]
+_^[]
+DSVW
+hTwW
+RPVP
+;0u8;
+0^[]
+QSVW
+_^[d
+QSVW
+w@PQ
+_^[d
+_^[]
+Wt>
+t)j0
+_^[d
+S^[d
+hSVW
+h(5\
+6;r4
+h(5\
+_^[d
+PVQj
+]t3
+;0u!WVj
+PVQj
+_^[d
+;0u8;
+0^[]
+;0u8;
+0^[]
+_^[d
+V@Rj
+F$QP
+N@Qj
+V@Rj
+^8^[
+;W<u
+;G@t
+EQRP
+0SRQ
+O<_^[
+;Q,u
+P$;Q@t
+URP
+s RPS
+w t2j
+O RPQ
+QSVW
+tSj0
+NtN
+t8j$
+URP
+HSV3
+<'u^
+(<"u
+t=hL
+t=h8
+;G~
+KD9~
+9~(u
+9~(t#h
+{(9~,t4
+{,9~4tb9~(u:
+{49~8t4
+{89~<t/
+uWW3
+UQR
+WRPj
+MPQ
+ERP
+t-HuH
+Bh@5\
+%8dT
+U0}.
+;E0}K
+} ;E~
+;E0}
+} ;E~
+%8dT
+U0}.
+;E0}K
+} ;E~
+;E0}
+} ;E~
+h@5\
+%8dT
+E,+}0
+U0}.
+;E0}K
+} ;E~
+;E0}
+} ;E~
+%8dT
+E,+}0
+U0}.
+;E0}K
+} ;E~
+;E0}
+U09U
++UB
+U0GA
+} ;E~
+Bh@5\
+%8dT
+U}4
+;E}T
+} ;E0~
+;E}
+U9U0
++U0B
+} ;E0~
+%8dT
+U}4
+;E}T
+} ;E0~
+;E}
+U9U0
++U0B
+U0GA
+} ;E0~
+h@5\
+%8dT
+U0}4
+;E0}T
+} ;E
+;E0}
+} ;E
+%8dT
+} ;E0~
+} ;E0~
+%8dT
+U0}&
+;E0}
+;E~
+;E~
+;E0} 
+U09U
++UB
+%8dT
+U0}&
+;E0}
+;E~
+;E~
+;E0} 
+U09U
++UB
+%8dT
+;E~
+;E~
+9E0|
+%8dT
+;E~
+;E~
+9E0|
+I0RPW
+h@5\
+h@5\
+h@5\
+h@5\
+h@5\
+UPQRW
+_^[d
+I0RPV
+h@5\
+h@5\
+h@5\
+h@5\
+tBSW
+QWSP
+SVW
+~XWj
+^TSh
+^TSj
+~tWP
+EPj
+VhRP
+Q0hP
+MQj
+N(Iy
+O RPQ
+t-HuH
+@SVW
+R$_^[
+RVQP
+RVQP
+QSVW
+QVjP
+8_[]
+t-hh
+hN!T
+t#< 
+u{<\u
+tK8]
+b<'u
+u78]
+u78]
+><"u
+%<;u
+tJ8]
+G<Z~
+A<z~
+hj"T
+FSP
+8^-u5
+8X-u
+8X-u$
+8X-t
+8X-u
+8X-t
+8^-u5
+8X-u
+8X-u$
+8X-t
+8X-u
+8X-t
+KTVP+O
+_^[]
+9N t
+N\QP
+RL9~Lu
+^L_^[]
+PVW
+HT^]
+R4^]
+Rp_^[]
+Rp_^[]
+Rp_^[]
+EVW
+gfff
+gfff
+MQVW
+R4_^[
+~x_^[
+SVWh
+PQSS
+JRHPj
+hP5\
+PIQj
+hP5\
+MRQ
+WWRS
+P4_^[]
+;QR
+WWSR
+P4_^[]
+SVWh
+MWSPQ
+hP5\
+MWj
+EQ@P
+MRj
+j0j0j0
+j0j0j0
+j0j0j0
+WPSj
+j0j0j0
+%8dT
+%8dT
+HtmH
+}PWS
+MPQR
+A`u(
+MPQR
+F|^]
+EVW
+8^ t
+ub8^ ub
+8^ ta
+_^[]
+V8_^[
+V8_^[
+QSVW
+]VW
+P[]
+P^]
+ SVW
+VUUU
+GlRP
+_^[d
+t*SVW
+NLQW
+V\RW
+FLPW
+^@_^[]
+RH_^]
+8;{4t>V
+?;{4u
+;A4t
+;A4u
+hQ#T
+_^[d
+Flt1
+Vl;V4u
+_^[]
+]VW
+;qLu
+~HtJ
+;Ut
+t09]
+E9E
+R8_^[
+NTPQ
+;FDt&
+NTPQ
+]t3
+;NDt
++QR
+P|SW
+R8_^
+E9Fu
+_^[]
+ATRP
+hh#T
+Mu2
+EF<
+<0 u>F;
+UVP
+QSVW
+_[^]
+QSVW3
+UVP
+USVWP
+R4_^[]
+W4_^[]
+UPQ
+G8;wlu
+[_^]
+N\QP
+~Dt-
+Rl_^
+QSVW
+~4_^
+QRSj
+JRHPj
+^|9~t_r
+wxwj
+}SWP
+~:9_
+}<9_
+_^[]
+hO$T
+hh$T
+hTwW
+hh$T
+hTwW
+hh$T
+hTwW
+_^[]
+]$tq
+t1Huf
+]$tD
+E(G;
+h@%T
+hr%T
+_^[d
+IQJRj
+_^[d
+GpHPS
+GpHPj
+h['T
+NpI;
+}!QP
+t/9Fp~*Pj
+RHPj
+PIQj
+B@RP
+h$(T
+DSV3
+FhPWS
+_^[d
+hR(T
+8SV3
+9~|uj9~pvej
+_^[d
+h`(T
+h{(T
+BRHIPQ
+_^[d
+QVPWS
+UVW
+URPQ
+P^[]
+Y0VWt
+P_^[]
+^0Wt
+P_^[]
+^0Wt
+P_^[]
+QWRP
+QWRP
+SVW
+N$VP
+N$VP
+PVQj
+QSVW
+QVRP
+RVQPW
+PVQS
+^lj\
+F(9E
+_~1
+_~5
+s(Wu
+}WS
+_^[]
+_^[]
+h()T
+MPQ
+h^)T
+tWj
+h()T
+SVW3
+h;*T
+h`*T
+RVPj
+E_^d
+F\^]
+EQPW
+PSja
+hsU
+SVWj
+t7j 
+SVWj
+\VWh
+P|t?
+_^[]
+_^[]
+MSW
+W@Ph
+WPQRj
+_^[]
+0^[]
+_^[]
+_^[]
+_^[]
+h(+T
+EWRj
+twHu^
+QSRP
+O$QPh
+4Fj2f
+hH+T
+QSVW
+_^[d
+9p}
+;B|
+9ps
+;Br
+9ps
+;Br
+hp+T
+D1%
+}u&
+5LcT
+=cT
+$SVW
+QSVW3
+_^[d
+=x`T
+_[uV
+Et6
+EPV
+ESV
+MQ3
+LSVW
+DSVW
+hTwW
+RPVP
+FQP
+MRV
+#BSVW
+h@,T
+<+VWt&<-t"<0u
+E AH
+FQP
+MRV
+FRP
+UPV
+FRP
+UPV
+MRPQV
+hX,T
+<-u2
+E,PjeV
+MRPQV
+EQRPV
+;0u8;
+0^[]
+hTwW
+hTwW
+hTwW
+DSVW
+rS3
+hTwW
+RPVP
+DSVW
+hTwW
+RPVP
+LSVW
+LSVW
+_^r
+t<9x
+<0 u
+Rp_2
+VWu>
+URh
+MQh
+hLsU
+RSh?
+UQRSP
+EPj
+URj
+hx-T
+hLsU
+u 9u
+FTW3
+hLsU
+UWSRj
+t9]
+t9]
+t9]
+t9]
+hT0T
+SSSSj
+h0F\
+SSSSj
+hPF\
+SSSSj
+htF\
+PTQR
+s+M
+URh
+MQj
+4Fj2f
+h<|U
+hX_U
+ho1T
+EhL
+uB8]
+ESV
+MQ3
+@j"P
+tej P
+4< u
+(<=u
+h(2T
+_^[d
+t5;2u&
+URVj
+t5;2u&
+URVj
+t5;2u&
+URVj
+hQ2T
+SVW
+hq2T
+SVW
+SVW
+;0u8;
+0^[]
+;0u8;
+0^[]
+;0u8;
+0^[]
+_^[]
+_^[]
+hH+T
+DSVW
+hTwW
+RPVP
+DSVW
+hTwW
+RPVP
+MQRP
+EPS
+E_[
+RPSW
+]t3
+;0u!WVj
+]t3
+;0u!WVj
+;0u8;
+0^[]
+;0u8;
+0^[]
+hN3T
+hh3T
+_^[d
+SVW3
+~I8]tD
+yVP
+9uuD
+PVWR
+h`7T
+9~ r
+SSPh
+SQSSSSSSSPh$
+=,cT
+j j j
+j j j
+NhPQ
+=(cT
+9Fh}
+9Fl|
+;Vlu
+F|PQ
+h@8T
+URj
+F(SP
+8XEu
+8XEu$
+8XEt
+8XEu
+8XEt
+tahl
+wuzj
+Wt&Sj
+VlSh
+NlSR
+VhSSQRSSh
+SRjdP
+_^[d
+LSVW
+_^[]
+;0u8;
+0^[]
+tKj$h
+u3h$
+=4cT
+9~Xr
+^D9~<r
+^(9~ r
+^_^[d
+=|cT
+3333
+Ph [U
+%8dT
+h(>T
+W<_^
+WD_^]
+WD_^]
+F$u"
+uEjd
+V,^]
+V ^]
+hH>T
+j@hD
+hH>T
+UVW
+h(>T
+7t(=
+uTSh4
+@Sh4
+3Sh4
+F0PW
+P ^[2
+URVj
+URP
+R ^[
+ESVW
+VWSj
+PL_^2
+@VQj
+hv>T
+u$j8
+_^[]
+_^[]
+t]S3
+P08^Au6
+8XAu
+8XAu%
+8XAt
+8XAu
+8XAt
+z%8^8
+8^Au7
+8XAu
+8XAu&
+8XAt
+8XAu
+8XAt
+tmS3
+R@8^Au:
+8XAu
+8XAu)
+8XAt
+8XAu
+8XAt
+_^[]
+z38^8
+^,t"
+8^Au5
+8XAu
+8XAu$
+8XAt
+8XAu
+8XAt
+VT[_^
+VT[_^
+R@[_^
+}t`
+PP[_^
+VT[_^
+VT[_^
+R@[_^
+F,tY
+Qp[_^
+PD[_^
+^t,3
+F,tm
+Qp[_^
+PD[_^
+G$t"
+Qx[_^
+PD[_^
+DSVW
+hTwW
+RPVP
+LSVW
+VWSj
+u{Sj
+h1?T
+t[ht
+t#ht
+tBhh
+SVW3
+t5;2u&
+URVj
+;0u8;
+0^[]
+;0u8;
+0^[]
+SSVS
+SSVS
+SSSVS
+ESVW
+QWVS
+h#@T
+hC@T
+hc@T
+UVQj
+SVWr
+x_^
+@< ui
+(ucWj
+tESj
+twHt
+HtLHt(Ht
+SVWr
+uhht
+u_hl
+uhhd
+u]h\
+uLhX
+;A|
+N;N
+|';F
+F@_
+F^]
+z_^]
+SVW
+;wu)3
+8f;<
+48f;
+@vT2
+QZ^&
+N@;
+;{|O;{
+;{~
+xB;
+hHAT
+hpAT
+_^[]
+_^[]
+<0|<9
+W<A|
+h1BT
+hXBT
+UQR
+RQPV
+<01u!
+<00tC
+<0ot2
+<0Ot!
+ta;} 
+M(AQ
+PQRV
+uL_^
+M$_^
+4VW3
+C`RP
+F4RP
+V`QR
+V`QR
+tS~=
+u<RR
+N0QW
+4SVW3
+|}9}
+^TuC
+t(9}
+}r9~
+FTt|
+UQRP
+~8S3
+}4V3
+FDPQ
+9^@|&
+9^@}W
+N`PQ
+VDRW
+9^@u
+FhWP
+VSW
+RQWSj
+}WP
+UQR
+ _^]
+EQRPV
+C QP
+WSVu
+Fh^[]
+Fl@u
+FxPRV
+RAQ@PWV
+BRPQV
+QR@PW
+_^[]
+_^[]
+_^[]
+WSVu
+_^[]
+SVW3
+F8PW
+S8RW
+_^[]
+A@Nu
+A@Nu
+A@Nu
+A@Nu
+_^[]
+Evr
+HHIHI
+Ey4
+EyR
+_^[]
+HIJu
+HIJu
+HIJu
+HIJu
+[_^]
+Et/
+Et`
+Eu/
+Eu2
+Eu!
+HIJu
+HIJu
+ts8P
+tv8P
+=8dT
+=8dT
+=8dT
+=8dT
+=8dT
+=8dT
+HtbHt9Ht
+=8dT
+=8dT
+=8dT
+=8dT
+%8dT
+?tRHt)Huc
+=8dT
+=8dT
+=8dT
+=8dT
+=8dT
+RPAQ
+PQBR
+Fp@t=
+PQBR
+Fp t
+RPAQ
+_^[]
+ESV
+;N s
+;N r
+_^[]
+dVWt
+}VWh
+(_^[]
+MPQ
+_^[]
+_^[]
+Fl^]
+9Fh|
+MPRQ
+(_^]
+_^]
+QRPS
+N,QS
+FDPS
+NPQRS
+NZQS
+F|RPS
+FdQRPS
+RPQS
+NpRPQS
+V<RS
+}~e
+QRPS
+_^[]
+F<PS
+F0W3
+QRPS
+EPAQV
+R@PW
+_^]
+CtWP
+u'SV
+_^[]
+EQRPV
+[_^]
+F8PW
+N_^]
+M @;
+@h33
+@h33
+^W3
+F$HW
+tjHt
+Fx;F`s
+It,Iu.
+;F`sD
+Nx;N`r
+Nx^]
+N Ph
+~(;w
+_^[]
+Wj(j
+_^[]
+;H}
+tRSV
+FD;F0
+ND;N0|
+N0t$
+t*9^4uR
+Fu!
+^49^<u9^8u
+ND;N0}-
+FH^]
+t#WV
+]VWS
+RjOS
+N^[
+W_^3
+9~Hu
+N^]
+|'9G
+Wj S
+}.9H
+@;C}!
+t_^
+F t*j
+F09M
+UW3
+BL_]
+NP^]
+_\_^[]
+Q(VW
+;WDt
+}C;
+Q0u?
+A8+G8t
+V~H;A
+URQ
+GTPVj
+t h 
+N(PQ
+F p#P
+~(9~$u
+R9x
+_^[]
+t$VP
+URQ
+}VWS
+_^[]
+<)rE<zwA<Zv
+<ar9
+<)r2<zw.<Zv
+<ar&
+<)r<zw
+VWu+
+ABNu
+FAHu
+VUUU
+@t@f
+Fl^[]
+MSRWQV
+$_^[
+VUUU
+Vl~2
+}SPWV
+Au%hL
+uHh|
+tzh`
+UPRV
+_^[
+u3h|
+ t}h
+(_^[
+H_^[
+}u1h|
+tsh`
+[_^]
+[_^]
+Au&hL
+[_^]
+u6hD
+uqh(
+VlWP
+EQRPV
+u8hp
+?QV
+Nl~,
+ERPV
+_^]
+uBh@
+t)h
+t^SW
+w>@;
+MRPVQW
+4^[_
+u;hH
+tLh,
+RSVf
+_^[]
+ _^[]
+ _^[
+FxPRV
+Fh_[^
+2sj
+>QS
+;vj
+ERPV
+ERPV
+jxSV
+GD_^[]
+jxSV
+GH_^[]
+PSVQ
+V(RP
+V(RP
+F(PQ
+V(RP
+F(PQ
+;Fw
+s];E
+;Fw
+sg;}
+G(PS
+O(QS
+_^[]
+jTPW
+QSVW
+F,^[
+F,_^[
+QVWh
+FDW3
+_^[]
+[^_]
+[Phd
+Gh_[]
+?Qh
+^_[]
+< |<~~
+> u#
+< u
+NK< t
+> u 
+FK< t
+t"< u
+MQPV
+]SV
+_^[]
+EGWPS
+E RPW
+_^[
+9} t
+E$hL
+PQhT
+Fh^]
+Fh^]
+EPh
+<wm<
+_[^]
+_[^]
+uA;F
+EAFGH
+UABFGH
+E;E
+uv#
+Uv9
+@@A@
+@ANu
+@ANu
+@ANu
+@ANu
+Fp t
+URQ
+GTPVj
+~ uu
+V(PR
+N(PQ
+V(QR
+V0SQR
+B<SV3
+N0SW
+Vl9U
+C$VW
+Klr 
+QRPS
+_^[H
+Fdf+Fh
+NlJ3
+NlwS
+_^[H
+~XtT
+Vp;VxsL
+Fd+Fh=
+Fdf+F\
+Ndw<
+NlBI
+FlAH
+_^[H
+tZ9H tU9H$tP
+E S3
+G p#P
+W(9W$u
+W(SR
+G(RP
+O(PQ
+F RP
+HtOH
+[_^]
+[_^]
+[_^]
+@9M
+t_HtA
+:_^2
+]VW
+Kt0Kt
+u[9B$uV
+uP9BduK
+%9A`u 9
+9Q$u
+9Qxu
+_[w"
+8^@u
+t\8^At
+8^Xt
+8^Zu
+8^Yt
+8^AuC8_
+$9^tt
+8^Pt
+NZQV
+tM8^@uH
+G_[
+F^]
+]B;
+]B;
+EC;
+EF;
+FPQSW
+M~2
+~(~x
+:9N(}
+N$B+
+uW3
+=BCV
+3333
+%UUUU
+G(QV
+USR
+EKSP
+MPQ
+USR
+MG@
+MG@
+KV3
+E }f
+;} |
+} 9}
+;u}+
+G(RP
+G0_^]
+G(j@j
+W(VR
+W(QR
+G(VP
+_^[
+S,9U
+S$WR
+G(RP
+C,+E
+_^[
+_^[
+G(RP
+_^[
+W(QR
+K4PWS
+_^[
+N(PQ
+F(RP
+N(WQ
+MPQ
+~-SV
+_^[]
+ERPW
+[_^]
+[_^]
+~;SW
+_[^]
+;NH|P
+x_^
+N@;
+URP
+t;Ht
+^_[]
+u|Z
+__^
+ESV
+H$_^
+_^[~
+XQRV
+hRPV
+,PWj
+<QPj
+}|e
+_^[]
+C8VP
+_^[]
+V<_^[]
+OD_^
+OD_^
+f9Bj
+ESV
+LQWRV
+{H_^
+p@^]
+=8dT
+=8dT
+=8dT
+=8dT
+=8dT
+=8dT
+=8dT
+=8dT
+Wj0j
+t2Ht&Ht
+F<^]
+VWRW
+O0u[;
+;M r
+;U W
+G4;G<}L
+G4;G<u]
+G8RP
+9G4|
+~LSW
+_[^]
+EV3
+~8SW
+EF;
+BA;
+$_^]
+Wj4j
+xmSW
+Wjj
+)9^$t'
+_^[]
+_^[]
+_^[]
+_^[]
+_^[]
+9^<t
+9^(t~
+_^[]
+9^<t
+_^[]
+_^[]
+;F(u
+V<;V$t
+_^[]
+FDW~`
+;^<|
+F<tB
+F<G;
+t7Ht"HuE
+Wj j
+8]t
+_^[]
+_^[]
+SVW
+VW~d
+_^[]
+~3f9
+~jSV
+U[j
+WSPV
+@PAQBR
+C$W3
+MQP
+[_^]
+StUHt~H
+^4SRW
+^4SQW
+[_^]
+URj
+^4^[]
+_^[]
+WQRVP
+V8@;
+G$S3
+WPSVQ
+Ks!
+-_^3
+Wjtj
+}~g
+\_^2
+}$SP
+EPW
+G~#
+QVPR
+QSPR
+QSPR
+G$H[
+(RQj
+8PSj
+O$_^[
+QVPR
+B(_H^
+0SVW
+C(_H
+}"SP
+C(_H
+G(H[
+4AtS
+} VW
+B(_H[
+u%9;}!
+,QPj
+,WPj
+F$C;
+_^[]
+t6Ht#Ht
+UPRV
+ORQV
+MRQW
+_^[]
+C`+F
+_^[]
+tUIt"
+tT8M
+G_^]
+QSVW
+K\PQ
+CPW
+QPSP
+^_[]
+B\Pj
+QSVS
+_^[]
+u(;M
+HxJS
+^[_]
+Fh^]
+UQRP
+N,^[u
+URP
+@\SV
+_^[]
+~!SW
+u)@;
+u)@;
+u#A;
+u#A;
+MSVW
+t2Kt
+8@A;
+PSWQ
+@F@f
+0F@f
+0F@f
+0F@Kf
+<{Ff
+W SR
+Wj,j
+NL9NLu%
+_^[]
+G PV
+IWV3
+QSVWh
+FdW3
+HteHt
+_^[]
+_^[]
+_^[]
+_^[]
+_^[]
+VWj j
+SVWh
+QRPW
+SVWh
+SVWj$j
+tg;]
+PA;
+Eh@
+RVQP
+N@;
+SVWhH
+SVWh
+hpQ
+V+]
+}$u7+E
+}$;}
+SVWjX
+|O9N
+|J9N
+ESV
+M;Y
+M;A
+MA;
+MA;
+MA;
+MA;
+BAH;N,
+_^[
+_^[
+_^[
+u29\
+y_^
+MG;
+G(SP
+G(SP
+C(Wj
+C(WP
+K(WQ
+K(WQ
+K(WQ
+S(WR
+S(WR
+K<VRQ
+K<WRQ
+X +}
+]+}
+]+E
+Z +E
+Z@+E
+RPSV
+uWf9y uQf9y0uKf9y@uEf9yPu?f9y`u9f9ypu3
+}u:
+u29u
+}u7
+u/9u
+}u7
+u/9u
+}uA
+XSVW
+Q+E
+Q+E
+AvPW
+AvRS
+AvRS
+AvRP
+AvRS
+AFOu
+hTwW
+f9X
+]@j
+EPW
+=<aT
+5<aT
+Ef=
+SUVW
+-<aT
+5<aT
+hPK\
+=`K\
+;Qs
+;Ps
+=LK\
+F@Pj
+QSVW
+uXj4
+5TK\
+8]t
+f9X
+]@j
+EPh
+5<aT
+QSVW
+9^wA
+F9~r
+_^[d
+ESV
+[tL9]
+tJ9]
+tZ9]
+tL9]
+;=TK\
+u2hT
+SVj?P
+WA;L$
+QQSVW
++M;
+v>;u
+YY#D$
+GG;}u
+P(^]
+;uWt8
+;uu
+;ut3SW
+FF;uu
+u"j 
+t$W
+FF;t$
+t$W
+FF;t$
+P(^]
+GG;}u
+u"j 
+AA;L$
+r AA@@;Mu
+DhL\
+Dh L\
+Dh$L\
+Dh(L\
+Dh,L\
+PSh|
+8^(
+8^(YYf
+Dh0L\
+Dh4L\
+Dh8L\
+Dh<L\
+Dh@L\
+DhDL\
+DhHL\
+DhLL\
+DhPL\
+DhTL\
+E$WP
+E$WP
+u"j,
+u"j,
+u"j,
+u"j,
+DhXL\
+Dh\L\
+Dh`L\
+DhdL\
+vPV
+}9{
+SVW
+|$;
+SVWj0
+uT8F
+u[8F
+t5Ot
+SVWj0
+uQ8F
+YYt&
+u08F
+YYt#
+uK8F
+YYt!
+<+t"<-t
+;E v
+Et*
+j$Y;
+d9u,v>
+<-u1
+u,je
+E Ou
+j$Y;
+QjLP
+vPV
+}9{
+{f;A
+0F;u
+SVWj0
+uT8F
+u[8F
+t5Ot
+SVWj0
+uQ8F
+YYt&
+u08F
+YYt#
+uK8F
+YYt!
+#ASVW
+<+t"<-t
+;E v
+Et*
+j$Y;
+d9u,v>
+<-u1
+u,je
+E Ou
+j$Y;
+QjLP
+~;E
+FFKu
+_^[]
+;Es
+[_^]
+H9D$
+uPQ
+~;E
+FFKu
+[_^]
+QSVWj:
+u:8]
+Pj;S
+u78]
+Wj;S
+(SVW
+]$u$
+Wjj
+CPj
+CPj
+Wjj
+Wjj
+uO8F
+|%<9
+|9}
+tHKt
+tC9}}$
+!9}}
++}j0
+u!8F
+;Ew
+E QQ
+u8+u
+< t<<$t0<+t'<vu2;}
+FFOu
++u8j0
+FFOu
+FFOu
+FFOu
+FFOu
+FFOu
+tHKt
+tC9}}$
+!9}}
++}j0
+u!8F
+;Ew
+E QQ
+u8+u
+< t<<$t0<+t'<vu2;}
+FFOu
++u8j0
+FFOu
+FFOu
+FFOu
+FFOu
+FFOu
+DhhL\
+DhlL\
+ESV
+[tM9]
+u+j 
+tK9]
+t[9]
+tM9]
+E tK9]
+tK9]
+u9j,
+t[9]
+u9j,
+t[9]
+_tM9]
+tM9]
+ESV
+[tM9]
+u+j 
+tK9]
+t[9]
+tM9]
+E tK9]
+tK9]
+u9j,
+t[9]
+u9j,
+t[9]
+_tM9]
+tM9]
+A;L$
+8^(
+8^(
+u"j
+u"j,
+u"j,
+uPQ
+E PV
+9u t
+tNKt
+tE9}
+E QQ
+u8+u
+< t<<$t0<+t'<vu2
+9u8w
++E8@
+E8;E
+wyj0
+u(+E
+SVW
+u68]
+Pj;S
+u38]
+Wj;S
+u98F
+|#<9
+|9}
+]$u$
+Wjj
+CPj
+CPj
+Wjj
+Wjj
+QQSV3
+WtW9]
+E tJ9]
+tJ9]
+u9j,
+tZ9]
+u9j,
+t[9]
+tM9]
+u+j
+_^[d
+u+u
+uE9]t
+u-9}t
+9}t
+_^[]
+SUVW
+-<aT
+<0_u
+E+E
+u+u
+ug9]t
+u&@@AAJ
+u-9}t
+9}t
+_^[]
+}+}
+Eu89E
+PSSV
+B@;
+_^[]
+QQSV
+}+}
+Eu6;
+u29]
+uSSV
+QQSVWd
+;Gw
+PtYY
+SVWUj
+]_^[
+t.;t$$t(
+_^[
+R9Q
+kY[
+jhx
+F@t
+tA)E
+YYt%
+Sj<Y
+5le\
+5le\
+9~(~
+^jh
+|$3
+YYtCV
+xd;=T
+-_^u
+8csm
+^_[3
+Mt2
+SUVW
+t;j
+.;1s(N
+tDHt,
+StjHHt@HHt+H
+atrHt`Ht$Ht
+uSWVt
+uSWVj
+tXHt3Ht H
+uSWVt
+It#It
+<'t6
+It#It
+t_<%t2
+D$S
+=4M\
+=4M\
+5`M\
+5`M\
+=0aT
+8MZu
+=4T\
+50T\
+L$u
+WVS3
+~'WP
+;5`e\
+tVPV
+t/9U
+USV3
+@BB;
+uPSj
+H_^[
+t$P
+u%;E
+jh(
+=4T\
+;5 T\
+wLVWP
+uVS
+50T\
+uVWS
+50T\
+FVWS
+50T\
+=T\
+|%=2
+=T\
+|!=2
+pWv5
+YYuW
+xv5
+YYuA
+YYuv
+j4h(
+l$W
+vZSV
+^[_]
+_^][
+QSVW
+pd;5T
+u,9u
+(SVW
+pd;5T
+9Et
+u>9u
+SVW
+jh8
+PPPPPPPP
+L$W
+QSUVW
+D$A
+^][Y
+=T\
+=T\
+=$M\
+=$M\
+D$%
+C =02CVu
+B 02CV
+B$Iu
+jh`
+=4T\
+u.;5 T\
+=4T\
+50T\
+=4T\
+u:Vj
+50T\
+u%9=
+5`e\
+=de\
+5|M\
+5|M\
+<8=u
+D$d
+l$P
+u8SS3
+FVh<eT
+9] u
+E SS
+t-9]
+t!SS9]
+9] u
+VWu#
+h0Q\
+50Q\
+~,8]
+@@8X
+~68]
+8ABB;
+@@8X
+=HU\
+YYtF
+Yu&h
+Y@_^]
+F<W3
+F,98uX
+OYYu
+.tgPV
+_tPP
+,u3P
+[_^]
+t$V
+_^[u
+3EhV
+>Cu4
+YYthV
+YYtV
+h O\
+h O\
+h(O\
+M`3Mh^
+3ExV
+EDQ\
+5 Q\
+uhPj
+Mp3Mx
+3E|SV
+ElPW
+9ElYt
+;;u_
+9upt
+Mt3M|_^[
+9}lt
+9]u
+YYu"
+8csm
+8csm
+;Qs$
+~=;F
+>csm
+sXS;7|D;w
+;csm
+uo9{
+>csm
+;csm
+YY_^[
+8csm
+u,9x
+@_^]
+F9=,O\
+PVPWW
+5,O\
+9} u
+M 9}
+~+9]
+~>9]
+j$h 
+G950O\
+PWh<eT
+=0O\
+VVVV
+j$h8
+C954O\
+PSPVV
+9u u
+Y9E t
+E VVVVW
+=@aT
+VVVV
+j$hP
+u5SSWh<eT
+=8O\
+9] u
+Y9E t
+E SSSS
+t;9u
+EYY
+EYY
+80t.
+;Eu
+9u|
+Wj0S
+_^[]
+_^[
+;D$v
+8csm
+5<O\
+YYt-V
+YYt0V
+t&:a
+Y_^[
+]VW
+(;]u
+Fu"
+E9}_t
++E3
+QQSVW3
+=0Q\
+t*PV
+>:u>FV
+$@O\
+5@aT
+PSj?
+hDO\
+PSj?
+QQSVW
+jd_Fj
+PWWRW
+$f9=
+WWWWWSRSSj
+WWWWWj
+=4T\
+50T\
+QQSV
+btFHt+
+;5`e\
+tPV
+QSVW
+uQ!]
+?]uo
+iG<-uK
+]t@G:
+YYj0[
+ptAS
+pt(S
+SVW3
+VVVV
+uMSW
+A@t
+G@SV
+HHtZHHtV
+RPWS
+WVj0
+HSVWj
+<Yv)
+=pe\
+5te\
+<"u(F
+<"t1
+5,M\
+0<=t
+=|M\
+5,M\
+>=Yt
+t7VP
+5,M\
+Y]_^[
+5|M\
+]t2
+8"u&
+QQSVW3
+9=pe\
+%Q\
+=tM\
+SUVW
+tyf9
+=@aT
+SSS+
+@PVSS
+t#SSUP
+t$$VSS
+_^][YY
+9=8T\
+9=8T\
+=8T\
+YYt.
+58T\
+_^][
+jh(
+=\M\
+=hM\
+50T\
+50T\
+]ut
+uK^;
+5bT
+uiSj
+50T\
+=,T\
+50T\
+50T\
+50T\
+])u
+@_^[
+j?^;
+jh8
+u";U
+jhX
+t]HtN
+t:Ht+
+t5Ht&Ht
+t5Ht&-=
+t6Ht*Ht
+HtHus
+jh 
+%T\
+QQSV
+YY~-
+$jj
+$jj
+QQSV
+YY~-
+D$3
+;T$w
+N+D$
+= $W
+L$f
+YT$
+L$f
+L$f
+L$f
+L$f
+L$f
+L$f
+T$f
+=(M\
+YYuN
+5 fT
+u>9U
+u:9U
+9Eu?9U
+l9Mui9U
+;=`e\
+QSUV
+-@aT
+WWWWj
+t-WWSPj
+_^][Y
+6PWS
+t WW
+WWWWVSW
+tCVj
+t2WWVPVSW
+958Q\
+GWh<eT
+=8Q\
+=0Q\
+uPW
+zu^SSS
+Yt:SVW
+,0GG
+h %W
+=\M\
+t$h%W
+Qj13
+FPj3
+F Pj*
+F$Pj+
+F(Pj,
+F,Pj-
+F0Pj.
+F4Pj/
+F8PjD
+F<PjE
+F@PjF
+FDPjG
+FHPjH
+FLPjI
+FPPjJ
+FTPjK
+FXPjL
+F\PjM
+F`PjN
+FdPjO
+FhPj8
+FlPj9
+FpPj:
+FtPj;
+FxPj<
+F|Pj=
+=,Q\
+Vt@h
+5lQ\
+%lQ\
+QQSV3
+95(Q\
+WuO95$Q\
+t"90u
+;A,t
+5pQ\
+5pQ\
+YYt%
+095(Q\
+5^Q\
+;A,t
+5pQ\
+;At
+;A t
+;p$t
+QSV3
+95$Q\
+Wu)95(Q\
+5pQ\
+795$Q\
+5XQ\
+CPj
+C PjPVj
+C$PjQVj
+C(Pj
+C)Pj
+C*PjTVj
+C+PjUVj
+C,PjVVj
+C-PjWVj
+C.PjRVj
+C/PjSVj
+@9]|FVW
+;]~
+t,h03W
+h,3W
+YYu(j
+5|Q\
+SVWj
+_^[]
+MIt[IItM
+5|Q\
+5xQ\
+%tQ\
+5xQ\
+5|Q\
+5xQ\
+5|Q\
+uU9=
+Yu9j
+u"WV
+9=xQ\
+5xQ\
+YYu9
+u PV
+5|Q\
+5xQ\
+@homS
+%tQ\
+%xQ\
+%tQ\
+%tQ\
+=\M\
+t$;
+h`+W
+5xQ\
+h43W
+j@Vh
+t2j@
+F@Ph
+5|Q\
+PPPPPPPP
+t$3
+t$F
+t$3
+t$F
+j hH3W
+HHtjHHtF
+VWj Y
+}Oj 
+ESVWj ^
+F@P
+v|!3
+Y+N
+PPPP
+PPPP
+@PWV
+_^[]
+_^]t
+tHt
+Wj@3
+ t6S
+    
+hX3W
+hh3W
+=pe\
+VWsU
+VWsX
+YYuj
+D8P
+@_^[
+QQUj
+SVWj
+YYtm
+Y_^[
+VC20XC00U
+SVWU
+tEVU
+t3x<
+]_^[
+hx3W
+HtHu-
+/t(;
+=\M\
+_^[]
+~"9E
+uPWj
+;F(r(8_
+t$P
+VWumht
+=\M\
+=hM\
++t"HHt
+9~DO
+HHu&
+MV3
+URV
+uQj
+9ut
+t1It
+_^[]
+;Mtd@
+EYY]
+L$|3M
+D$%
+D$%
+D$%
+D$%
+D$.%
+D$ %
+D$.%
+D$ %
+L$t+Ht$Ht
+Hutj
+L$PW
+D$$P
+HYYt
+5|M\
+tXj=
+tC9u
+uU9]t
+YYt8
+YYt9
+u+WWSW
+u.VV3
+t!VV9u
+EYY]
+H}Fj
+`9M
+9Mt@VW
+9Mu
+9Uu
+9ut
+9t$u
+%PaT
+hPRT
+hPST
+h@TT
+hPTT
+hpTT
+h`TT
+Ph [U
+h@UT
+hpUT
+ffffff
+?333333
+?333333
+D@Unknown
+Fish-tastic!
+Totally Stoked
+High on Life
+Lovin' It!
+Super Pumped
+Chipper
+Happy
+Contented
+Quite Hungry
+Feeling Neglected
+Horribly Depressed
+L?%I
+ B333?%I
+?333333
+ffffff
+@ffffff
+?fff?
+UUUUUU
+?`7W
+V@D8W
+?(9W
+0v@,<W
+333333
+invalid vector<T> subscript
+vector<T> too long
+Click on coins for extra money!
+Fish are about to die of hunger! Click on aquarium!
+Fish are REALLY hungry! Click to feed!
+Fish are hungry! Click to drop food!
+Upgrade Food Quality to make food more nourishing!
+Buy 3 egg pieces to complete level!
+Your fish has grown! Good work!
+Warning! Use star potions carefully!
+Hint: Only certain fish can handle star potions!
+Hint: Star potions are for big guppies only!
+Hint: Feed star potions to BIG guppies!
+YUK!
+Presto
+Recharging...
+Warning! Your guppycruncher has died!
+Guppycrunchers and carnivores share the same diet!
+Try luring small guppies down to your guppycrunchers!
+t@I swear!
+This is my last pizza,
+Warning! Your carnivore has died!
+Hint: Carnivores won't eat fish food!
+Try feeding small guppies to your carnivores!
+w@Warning! Your starcatcher has died!
+Hint: Starcatchers need stars to stay alive!
+Hint: Star potions allow guppies to produce stars!
+The purple guys eat coins!
+ JR.
+r@ffffff
+@Stop shooting! Alien regains health!
+ r@333333
+ffffff
+?ffffff
+Wapping, U.K.
+The White House, D.C.
+Mars
+Bermuda Triangle
+Easter Island
+Tokyo, Japan
+Middle Wallop, U.K.
+Abu Dhabi
+Hopton Wafers, U.K.
+Weed, N.M.
+Trout, La.
+Moon, Ky.
+Protection, Kan.
+Hasty, Colo.
+Shiner, Texas
+Giggleswick, U.K.
+High Ham, U.K.
+Great Snoring, U.K.
+Crackpot, U.K.
+Yelling, U.K.
+Little Snoring, U.K.
+Puddledock, England
+Lake Titicaca, Peru
+Loch Ness, Scotland
+Watford, England
+Businessburg, Ohio
+Bird-in-Hand, Pa.
+Happy, Texas
+Bigfoot, Texas
+Humptulips, Wash.
+Hippo, Ky.
+Dwarf, Ky.
+Normal, Ill.
+Experiment, Ga.
+Lorida, Fla.
+Why, Ariz.
+North Pole, Alaska
+Tooting, England
+Omsk, Russia
+Staines, Westside
+Leeds, England
+Riga, Latvia
+Florence, Italy
+Naples, Italy
+Munich, Germany
+Barcelona, Spain
+Milan, Italy
+Kilburn, England
+Wembley Park, England
+Warsaw, Poland
+Hamburg, Germany
+Budapest, Hungary
+Paris, France
+Kiev, Ukraine
+Rome, Italy
+Madrid, Spain
+Berlin, Germany
+London, England
+Moscow, Russia
+Walnut Creek, Calif.
+Pasadena, Calif.
+Issaquah, Wash.
+McLean, Va.
+Muncie, Ind
+Yuma, Ariz.
+Youngstown, Ohio
+Yakima, Wash.
+Worcester, Mass.
+Winslow, Ariz.
+Winnemucca, Nev.
+Wilmington, N.C.
+Wilmington, Del.
+Scranton, Pa.
+Williston, N.D.
+Williamsport, Pa.
+Wichita Falls, Texas
+Wichita, Kan.
+Whidbey Island, Wash.
+West Palm Beach, Fla.
+Wendover, Utah
+Watertown, N.Y.
+Waterloo, Iowa
+Washington, D.C.
+Waco, Texas
+Walla Walla, Wash.
+Virginia Beach, Va.
+Victoria, Texas
+Vero Beach, Fla.
+Valentine, Neb.
+Valdosta, Ga.
+Tupelo, Miss.
+Tucson, Ariz.
+Topeka, Kan.
+Toledo, Ohio
+Taos, N.M.
+St. Petersburg, Fla.
+Tampa, Fla.
+Tallahassee, Fla.
+Syracuse, N.Y.
+Sun Valley, Idaho
+Sumter, S.C.
+Stockton, Calif.
+Stockbridge, Mass.
+Sterling, Va.
+Springfield, Mo.
+Springfield, Mass.
+Springfield, Ill.
+Spokane, Wash.
+South Bend, Ind.
+Sioux Falls, S.D.
+Sioux City, Iowa
+Shreveport, La.
+Sheridan, Wyo.
+Tacoma, Wash.
+Seattle, Wash.
+Scottsbluff, Neb.
+Savannah, Ga.
+Santa Maria, Calif.
+Santa Barbara, Calif.
+San Francisco, Calif.
+San Diego, Calif.
+San Antonio, Texas
+San Angelo, Texas
+Salem, Ore.
+Salt Lake City, Utah
+St. Robert, Mo.
+St. Louis, Mo.
+St. Joseph, Mo.
+St. George, Utah
+St. Cloud, Minn.
+Sacramento, Calif.
+Roswell, N.M.
+Utica, N.Y.
+Rockford, Ill.
+Rochester, N.Y.
+Rochester, Minn.
+Roanoke, Va.
+Ridgecrest, Calif.
+Richmond, Va.
+Redding, Calif.
+Red Bluff, Calif.
+Rapid City, S.D.
+Raleigh, N.C.
+Quillayute, Wash.
+Quantico, Va.
+Pueblo, Colo.
+Cape Cod, Mass.
+Providence, R.I.
+Portsmouth, N.H.
+Portland, Ore.
+Portland, Maine
+Port Angeles, Wash.
+Pocatello, Idaho
+Pittsburgh, Pa.
+Phoenix, Ariz.
+Peru, Ind.
+Peoria, Ill.
+Pensacola, Fla.
+Pendleton, Ore.
+Parkersburg, W.Va.
+Panama City, Fla.
+Palm Springs, Calif.
+Paducah, Ky.
+Oxnard, Calif.
+Ontario, Calif.
+Omaha, Neb.
+Olympia, Wash.
+Orlando, Fla.
+Oklahoma City, Okla.
+Ogden, Utah
+Oceanside, Calif.
+Ocean City, Md.
+Oakland, Calif.
+North Platte, Neb.
+Norfolk, Va.
+Norfolk, Neb.
+Nome, Alaska
+New York, N.Y.
+Newport, R.I.
+New Orleans, La.
+New Bern, N.C.
+Nashville, Tenn.
+Nantucket, Mass.
+Myrtle Beach, S.C.
+Muskegon, Mich.
+Moses Lake, Wash.
+Montgomery, Ala.
+Monterey, Calif.
+Moline, Ill.
+Mobile, Ala.
+Missoula, Mont.
+Minot, N.D.
+Minneapolis
+St. Paul, Minn.
+Milwaukee, Wis.
+Milford, Utah
+Miles City, Mont.
+Miami, Fla.
+Meridian, Miss.
+Memphis, Tenn.
+Melbourne, Fla.
+Medford, Ore.
+Mascoutah, Ill.
+Marquette, Mich.
+Mansfield, Ohio
+Madison, Wis.
+Macon, Ga.
+Lynchburg, Va.
+Lubbock, Texas
+Louisville, Ky.
+Long Beach, Calif.
+Little Rock, Ark.
+Lincoln, Neb.
+Lihue, Hawaii
+Lexington Park, Md.
+Lexington, Ky.
+Lewiston, Idaho
+Rehoboth Beach, Del.
+Lemoore, Calif.
+Lawton, Okla.
+Las Vegas, Nev.
+Lansing, Mich.
+Lander, Wyo.
+Lake Tahoe
+Lakehurst, N.J.
+Lake Havasu, Ariz.
+Lake Charles, La.
+La Crosse, Wis.
+Knoxville, Tenn.
+Klamath Falls, Ore.
+Kingsville, Texas
+Killeen, Texas
+Key West, Fla.
+Kansas City, Mo.
+Kansas City, Kan.
+Kalispell, Mont.
+Kahului, Hawaii
+Juneau, Alaska
+Jacksonville, N.C.
+Jacksonville, Fla.
+Jackson, Miss.
+Jackson, Ky.
+Long Island, N.Y.
+Indianapolis, Ind.
+Huron, S.D.
+Huntsville, Ala.
+Huntington, W.Va.
+Houston, Texas
+Houghton Lake, Mich.
+Honolulu, Hawaii
+Hondo, Texas
+Hilo, Hawaii
+Helena, Mont.
+Havre, Mont.
+Hartford, Conn.
+Harrisburg, Pa.
+Gulfport, Miss.
+Greenville, S.C.
+Greensboro, N.C.
+Green Bay, Wis.
+Great Falls, Mont.
+Grand Rapids, Mich.
+Grand Junction, Colo.
+Grand Island, Neb.
+Grand Forks, N.D.
+Goodland, Kan.
+Goldsboro, N.C.
+Glenview, Ill.
+Glasgow, Mont.
+Gila Bend, Ariz.
+Gatlinburg, Tenn.
+Galveston, Texas
+Gainesville, Fla.
+Fresno, Calif.
+Fort Wayne, Ind.
+Fort Smith, Ark.
+Fort Myers, Fla.
+Flint, Mich.
+Flagstaff, Ariz.
+Fayetteville, N.C.
+Fargo, N.D.
+Fallon, Nev.
+Fairbanks, Alaska
+Evansville, Ind.
+Eureka, Calif.
+Eugene, Ore.
+Erie, Pa.
+Enid, Okla.
+Ely, Nev.
+El Paso, Texas
+Elko, Nev.
+Elkins, W.Va.
+Duluth, Minn.
+Dubuque, Iowa
+Dover, Del.
+Dodge City, Kan.
+Detroit, Mich.
+Des Moines, Iowa
+Del Rio, Texas
+Denver, Colo.
+Daytona Beach, Fla.
+Dayton, Ohio
+Davenport, Iowa
+Dallas, Texas
+Daggett, Calif.
+Crested Butte, Colo.
+Covington, Ky.
+Corpus Christi, Texas
+Concordia, Kan.
+Concord, N.H.
+Columbus, Ohio
+Columbus, Miss.
+Columbus, Ga.
+Columbia, S.C.
+Columbia, Mo.
+Colorado Springs, Colo.
+Cocoa Beach, Fla.
+Clovis, N.M.
+Cleveland, Ohio
+Clayton, N.M.
+Cincinnati, Ohio
+Chicago, Ill.
+Cheyenne, Wyo.
+Chattanooga, Tenn.
+Charlotte, N.C.
+Charleston, W.Va.
+Charleston, S.C.
+Casper, Wyo.
+Caribou, Maine
+Cape Hatteras, N.C.
+Burlington, Vt.
+Buffalo, N.Y.
+Brunswick, Maine
+Brownsville, Texas
+Bridgeport, Conn.
+Boston, Mass.
+Bismarck, N.D.
+Bishop, Calif.
+Birmingham, Ala.
+Binghamton, N.Y.
+Billings, Mont.
+Beeville, Texas
+Beckley, W.Va.
+Baton Rouge, La.
+Barrow, Alaska
+Bar Harbor, Maine
+Baltimore, Md.
+Bakersfield, Calif.
+Austin, Texas
+Augusta, Ga.
+Atlanta, Ga.
+Athens, Ga.
+Astoria, Ore.
+Aspen, Colo.
+Asheville, N.C.
+Apalachicola, Fla.
+Anchorage, Alaska
+Amarillo, Texas
+Altus, Okla
+Alpena, Mich.
+Allentown, Pa.
+Alexandria, La.
+Albuquerque, N.M.
+Albany, N.Y.
+Alamosa, Colo.
+Alamogordo, N.M.
+Canton, Ohio
+Adak, Alaska
+Abilene, Texas
+Virtual Tank
+North Pole
+Los Angeles, Calif.
+Rensselaer, Ind.
+Biloxi, Miss.
+Vienna, Austria
+Philadelphia, Pa.
+Romance Novels
+Bling Bling
+Clicking Like Crazy
+Keeping it Real
+Combo Meals
+Value Menus
+Moonlit Walks
+Telemarketers
+Chimney Sweeping
+Woodburning Stoves
+Cancer Research
+Hiking Rainier
+GPS Games
+Public Transit
+Fixing Flats
+Haunted Houses
+Old 45s
+Daytime TV
+Truffle Hunting
+Hospital Corners
+Mandarin Cooking
+Sleight of Hand
+Four Square
+Tetherball
+Old Game Shows
+Stock Car Racing
+Glockenspiels
+Strategy Gaming
+Norse Mythology
+Shopping for shoes
+Yachting
+Renaissance Faires
+Picketing
+Bar Crawling
+Grilling Veggies
+Smoking Bacon
+Making Jerky
+Raking Gravel
+Port Hopping
+Greasy Spoon Fare
+Making Omelets
+Tooth Necklaces
+Hog Roasts
+Reggae
+Fighting Terrorism
+MMORPGs
+Chili Cook-offs
+Online Auctions
+Organ Music
+Community Theater
+Lumbar Support
+Haikus
+Reality TV
+Smoking Cigars
+Lip Balm
+Tai Chi
+Libertarians
+The GOP
+Asian Culture
+Moonlighting
+Dog Shows
+Breeding Pugs
+Bingo
+New Wave Music
+True Crime Novels
+80s Arcade Games
+Doomsday Cults
+Ichthyology
+Double Dipping
+Pickling Vegetables
+Quantum Physics
+Collecting Shells
+Beach Workouts
+Yogic Flying
+Spades
+Hearts
+Romantic Comedies
+TV Dinners
+Vegan Cuisine
+Buddhism
+Telecommuting
+The Stock Market
+Bejeweled 2
+Casual Fridays
+Ballet
+Heavy Metal
+Karaoke
+Chemistry
+Hacking
+Phone Phreaking
+Boxing
+Karate
+Kung Fu
+Chili Cheese Omelets
+Pillow Fights
+Counting to 10
+Making Toast
+Telling Jokes
+Wood
+Bits of String
+Cubicles
+Shampoo
+Cheese Sculpture
+Haggis
+Beekeeping
+Glubbing
+Skipping
+Fireworks
+Dental Visits
+Fencing
+Muffins
+Pork Chops
+Pancakes
+Hot Dogs
+Glitter Glue
+Stickers
+Stuffed Animals
+Body Massage
+Pumping Iron
+Lard
+Jujitsu
+Jigsaws
+Street Fighting
+Lizards
+Spelunking
+Sewing
+Crochet
+Violin
+Hockey
+Sports Books
+Horse Racing
+Travel
+World Music
+Wakeboarding
+Sun Tanning
+Macrame
+Oil Painting
+Whittling
+Working with Animals
+Horseback Riding
+Fireside Chats
+Fingerless Gloves
+MP3 Players
+Anime
+Vibraphones
+Ice Sculpting
+Welding
+Yakisoba
+Soccer Hooligans
+College Parties
+Practical Jokes
+Hippies
+Infomercials
+Ladies Nights
+Fondue Parties
+Beta Testing
+Recycling
+Monorails
+Thrift Stores
+The Pacific Northwest
+Working Out
+Power Washers
+Weed Whacking
+Entomology
+Lumberjacks
+Swashbuckling
+Clipping Coupons
+Foreign Languages
+Camping
+Candy
+Robots
+Ninjas
+Pirates
+Bubbles
+Soy Sauce
+Billiards
+Baking Cookies
+Meteorology
+Filling Out Forms
+Company Picnics
+Sushi
+Long Walks in the Park
+Paintball
+Skydiving
+Blenders
+Antique Car Restoration
+Seismology
+Underwater Cartography
+Finger Painting
+Antique Weapon Collecting
+General Insanity
+Local Politics
+Hide and Seek
+Hot-tubbing
+Train spotting
+Avoiding Hooks
+Bargain Hunting
+Debating
+Kung Fu Movies
+Basket Weaving
+Denver Omelets
+Vaudeville
+Tap Dancing
+Collecting Tea Bags
+Avoiding Sharks
+Skim Milk
+Number 2 Pencils
+Rubber Bands
+Garage Sales
+Car Repair
+The Lambada
+Broadway Show Tunes
+Low Carbin'
+Trampolines
+Knock-Knock Jokes
+Riddles
+Extreme Sports
+Beans
+Food Fights
+Combines
+Spelling Bees
+HDTV
+Digital Cable
+Hair Bands
+Indie Films
+Poll Volunteering
+Tricked Out Rides
+20 Inch Rims
+Fire Walking
+Aggressive Skating
+Jam Bands
+Gorgonzola
+Spooning
+Church Choir
+Pottery
+Glass Blowing
+Poppies
+Glass Etching
+Bobsledding
+Window Tinting
+Fire Eating
+Ham Radio
+Styling Hair
+Grunge
+Country Music
+Leather Pants
+Nanotechnology
+Spaceships
+Foreign Cinema
+Tearjerkers
+Journalism
+Particle Physics
+Bookworm
+Zuma
+Bejeweled
+Weekend Getaways
+Wine Tasting
+Musicals
+Improv Comedy
+Salsa Dancing
+Fresh Fruit
+Coffee
+Yoga
+Fundraising
+Online Chat
+WWII Memorabilia
+Pina Coladas
+Blogging
+High Explosives
+Power Walking
+Golf
+Algebra
+Skiing
+Staring
+Tennis
+Mountaineering
+Line Dancing
+Swimming
+Fashion
+Breakdancing
+Jogging
+Hoe-downs
+Euchre
+Drag Racing
+Wine Collecting
+Poetry
+Gangsta Rap
+Videogames
+The Occult
+Corporate Law
+Techno
+Backgammon
+Mancala
+Ornithology
+Mastiff Breeding
+Kitchen Remodeling
+Tie-dying
+Stargazing
+Whiffleball
+Flossing
+Mushroom Hunting
+Muscle Cars
+Samurai Swords
+Lottery Scratch-offs
+Digeridooing
+Flying Ultralites
+Hang Gliding
+Mountain Biking
+Live Action Role-playing
+Curling
+Bowling
+Baseball
+Photography
+Rafting
+Historical Reenactment
+Card Games
+Board Games
+Smooth Jazz
+Trading cards
+Collecting Stamps
+Records
+Dumpster Diving
+Comic books
+Antiques
+Woodworking
+Painting
+Knitting
+Pisces
+Aquarius
+Capricorn
+Sagittarius
+Scorpio
+Libra
+Virgo
+Cancer
+Gemini
+Taurus
+Aries
+Stanley
+Walter
+Nostradamus
+Brinkley
+Angie
+Gash
+Nimbus
+Rhubarb
+Blip
+Gumbo
+Shrapnel
+Seymour
+Wadsworth
+Meryl
+Rufus
+Vert
+Clyde
+Zorf
+Prego
+Itchy
+Niko
+Stinky
+being different
+eating guppies
+eating carnivores
+eating ultravores
+pizza
+ice cream
+chicken
+swimming backwards
+singing
+quickness
+eating
+stealth
+SOUND_ZZAM
+SOUND_ZAP
+SOUND_UNLEASH
+SOUND_TREASURE
+SOUND_TAPGLASS
+SOUND_SPLASHBIG
+SOUND_SPLASH3
+SOUND_SPLASH2
+SOUND_SPLASH
+SOUND_SONAR
+SOUND_SNEEZE
+SOUND_SLURP3
+SOUND_SLURP2
+SOUND_SLURP
+SOUND_SING
+SOUND_SFX
+SOUND_ROAR3
+SOUND_ROAR2
+SOUND_ROAR
+SOUND_RICOCHET
+SOUND_RATTLE
+SOUND_PUNCH
+SOUND_POINTS4
+SOUND_POINTS3
+SOUND_POINTS2
+SOUND_POINTS
+SOUND_PEARL
+SOUND_NIKOCLOSE
+SOUND_NIKOOPEN
+SOUND_MISSLE
+SOUND_INTERFER
+SOUND_HIT
+SOUND_HEAL
+SOUND_HATCH
+SOUND_GUFFAW
+SOUND_GROW
+SOUND_FART2
+SOUND_FART
+SOUND_EXPLOSION4
+SOUND_EXPLOSION1
+SOUND_EXPLODE
+SOUND_EVILLAFF
+SOUND_EEL3
+SOUND_EEL2
+SOUND_EEL1
+SOUND_DROPFOOD
+SOUND_DIE
+SOUND_DIAMOND
+SOUND_CROWNED
+SOUND_CHOMP2
+SOUND_CHOMP
+SOUND_BUZZER
+SOUND_BUY
+SOUND_BUBBLES
+SOUND_BONUSCOLLECT
+SOUND_PRIMALSCREAM
+SOUND_TONESUPERHI
+SOUND_TONEHI
+SOUND_TONELO
+SOUND_TONE
+SOUND_BONUSCOUNT
+SOUND_BABY
+SOUND_APPLAUSE
+SOUND_AWOOGA
+IMAGE_SCL_ULTRA
+IMAGE_SCL_BREEDER
+IMAGE_SCL_GEKKO
+IMAGE_SCL_STARCATCHER
+IMAGE_SCL_GRUBBER
+IMAGE_SCL_OSCAR
+IMAGE_SCL_WALTER
+IMAGE_SCL_STANLEY
+IMAGE_SCL_NOSTRADAMUS
+IMAGE_SCL_BRINKLEY
+IMAGE_SCL_PRESTO
+IMAGE_SCL_ANGIE
+IMAGE_SCL_GASH
+IMAGE_SCL_AMP
+IMAGE_SCL_NIMBUS
+IMAGE_SCL_RHUBARB
+IMAGE_SCL_BLIP
+IMAGE_SCL_GUMBO
+IMAGE_SCL_SHRAPNEL
+IMAGE_SCL_SEYMOUR
+IMAGE_SCL_WADSWORTH
+IMAGE_SCL_MERYL
+IMAGE_SCL_RUFUS
+IMAGE_SCL_VERT
+IMAGE_SCL_CLYDE
+IMAGE_SCL_ZORF
+IMAGE_SCL_PREGO
+IMAGE_SCL_ITCHY
+IMAGE_SCL_NIKO
+IMAGE_SCL_STINKY
+IMAGE_ULTRA
+IMAGE_BREEDER
+IMAGE_GEKKO
+IMAGE_STARCATCHER
+IMAGE_GRUBBER
+IMAGE_SMALLSWIM
+IMAGE_WALTER
+IMAGE_STANLEY
+IMAGE_NOSTRADAMUS
+IMAGE_BRINKLEY
+IMAGE_PRESTO
+IMAGE_ANGIE
+IMAGE_GASH
+IMAGE_AMP
+IMAGE_NIMBUS
+IMAGE_RHUBARB
+IMAGE_BLIP
+IMAGE_GUMBO
+IMAGE_SHRAPNEL
+IMAGE_SEYMOUR
+IMAGE_WADSWORTH
+IMAGE_MERYL
+IMAGE_RUFUS
+IMAGE_VERT
+IMAGE_CLYDE
+IMAGE_ZORF
+IMAGE_PREGO
+IMAGE_ITCHY
+IMAGE_NIKO
+IMAGE_STINKY
+IMAGE_NIKOTOWER
+IMAGE_AMPCHARGE
+IMAGE_GUMBOLIGHT
+IMAGE_HALO
+IMAGE_BOSS
+IMAGE_MINISYLV
+IMAGE_BILATERUS
+IMAGE_PSYCHOSQUID
+IMAGE_ULYSSES
+IMAGE_DESTRUCTOR
+IMAGE_GUS
+IMAGE_BALROG
+IMAGE_SYLV
+IMAGE_TANKLIGHTING
+IMAGE_SIMCARNIVORE
+IMAGE_SIMSWIM3
+IMAGE_SIMSWIM2
+IMAGE_SIMSWIM1
+IMAGE_SIMEAT3
+IMAGE_SIMEAT2
+IMAGE_SIMEAT1
+IMAGE_HUNGRYBREEDER
+IMAGE_HUNGRYSWIM
+IMAGE_SMALLDIE
+IMAGE_SMALLEAT
+IMAGE_SIMTURN3
+IMAGE_SIMTURN2
+IMAGE_SIMTURN1
+IMAGE_HUNGRYEAT
+IMAGE_HUNGRYTURN
+IMAGE_SMALLTURN
+IMAGE_TANKMASK6
+IMAGE_TANKMASK5
+IMAGE_TANKMASK4
+IMAGE_TANKMASK3
+IMAGE_TANKMASK2
+IMAGE_TANKMASK1
+IMAGE_AQUARIUM6
+IMAGE_AQUARIUM5
+IMAGE_AQUARIUM4
+IMAGE_AQUARIUM3
+IMAGE_AQUARIUM2
+IMAGE_AQUARIUM1
+IMAGE_MISSILE
+IMAGE_LASERUPGRADES
+IMAGE_WAVE
+IMAGE_WAVESIDE
+IMAGE_STOREBACKDROPS
+IMAGE_BUBBULATOR
+IMAGE_EGGCRACK2
+IMAGE_EGGCRACK1
+IMAGE_EGGSHARDS
+IMAGE_EGGPIECES
+IMAGE_WARPGLOW
+IMAGE_WARPHOLE
+IMAGE_SMOKEMISSILE
+IMAGE_SMOKESMALL
+IMAGE_SMOKETINY
+IMAGE_EXPLOSIONTINY
+IMAGE_EXPLOSIONSMALL
+IMAGE_EXPLOSION
+IMAGE_TROPHYBUTTONS
+IMAGE_HATCHANIMATION
+IMAGE_CROSSHAIR
+IMAGE_MERYLTAIL
+IMAGE_MERYLBLINK
+IMAGE_MERYLLIPS
+IMAGE_BALLS
+IMAGE_FOOD
+IMAGE_MONEYBAG
+IMAGE_SHELLS
+IMAGE_MISCITEMS
+IMAGE_PEANUT
+IMAGE_PEARL
+IMAGE_MONEY
+IMAGE_BUBBLES
+IMAGE_LASERS
+IMAGE_CHOMP
+IMAGE_ENERGYBALL
+IMAGE_SPARKS
+IMAGE_AA_BOTTOM
+IMAGE_AA_TOP2
+IMAGE_AA_TOP1
+IMAGE_AA_GLOW
+IMAGE_AA_BEAM
+IMAGE_BONUSAWARD2
+IMAGE_BONUSAWARD
+IMAGE_PETLIMITEGG
+IMAGE_EGGWALTER
+IMAGE_EGGSTANLEY
+IMAGE_EGGNOSTRADAMUS
+IMAGE_EGGBRINKLEY
+IMAGE_FATBUTTON
+IMAGE_BONUSBUTTONOVERLAY
+IMAGE_STORESHELL
+IMAGE_HELPSHELL
+IMAGE_HEALTHBARTUBE
+IMAGE_HEALTHBAR
+IMAGE_TANKBACKDROP6
+IMAGE_TANKBACKDROP5
+IMAGE_TANKBACKDROP4
+IMAGE_TANKBACKDROP3
+IMAGE_TANKBACKDROP2
+IMAGE_TANKBACKDROP1
+IMAGE_SPARKLE
+IMAGE_CHICKEN
+IMAGE_ICECREAM
+IMAGE_PIZZA
+IMAGE_WELCOMEBACK
+IMAGE_WELCOMETO
+IMAGE_BONUS3
+IMAGE_BONUS2
+IMAGE_BONUS1
+IMAGE_HELPSCREENSAVER
+IMAGE_HELPPETCHOOSE
+IMAGE_HELPALIEN
+IMAGE_BONUSBUCKET
+IMAGE_ZZZ
+IMAGE_AA_STORE
+IMAGE_BUBBULATOR_STORE
+IMAGE_VERTCREASE
+IMAGE_HORZCREASE
+IMAGE_BOLT
+IMAGE_TANKCHOOSER
+IMAGE_HELPARROW
+IMAGE_SELECTORSPEECHBUBBLE
+IMAGE_HATCHREFLECTION
+IMAGE_SHADOW
+IMAGE_SPEECHBUBBLE
+IMAGE_TROPHYBAR
+IMAGE_MENUBUTTONREFLECTION
+IMAGE_MONEYFLASH
+IMAGE_MENUBAR
+IMAGE_WAIT_BAR
+IMAGE_SLIDERTHUMB
+IMAGE_SLIDERTRACK
+IMAGE_CHECKED
+IMAGE_UNCHECKED
+IMAGE_PETBTNO
+IMAGE_PETBTNU
+IMAGE_MENUBTNO
+IMAGE_MENUBTNU
+IMAGE_MENUBTND2
+IMAGE_MENUBTND
+IMAGE_OPTIONSBUTTOND
+IMAGE_OPTIONSBUTTON
+IMAGE_MIDDLEBUTTOND
+IMAGE_MIDDLEBUTTON
+IMAGE_BATTLETANKBUTTOND
+IMAGE_BATTLETANKBUTTON
+IMAGE_STORERIGHTHILIGHT
+IMAGE_STORETOPHILIGHT
+IMAGE_STORELEFTHILIGHT
+IMAGE_STORERIGHTBUTTON
+IMAGE_STORETOPBUTTON
+IMAGE_STORELEFTBUTTON
+IMAGE_PETBUTTONHOLE
+IMAGE_PETBUTTONREFLECT
+IMAGE_PETBUTTONRING
+IMAGE_PETBUTTON
+IMAGE_FISHBOXBUTTON
+IMAGE_FISHBOX
+IMAGE_SCREENTITLEHOLE
+IMAGE_SCREENTITLE
+IMAGE_SCREENBACK
+IMAGE_CENTERBUTTON
+IMAGE_RIGHTBUTTON
+IMAGE_LEFTBUTTON
+IMAGE_MAINBUTTON
+IMAGE_HATCHSCREEN
+IMAGE_STORESCREEN
+IMAGE_SELECTORSCREEN
+IMAGE_EDITBOX
+IMAGE_DIALOGBUTTON
+IMAGE_DIALOG
+FONT_CONTINUUMBOLD14OUTLINE
+FONT_CONTINUUMBOLD14
+FONT_CONTINUUMBOLD12OUTLINE
+FONT_CONTINUUMBOLD12
+FONT_TINYBOLD
+FONT_TINY
+FONT_BLAMBOTPRO15
+FONT_BLAMBOTPRO8
+FONT_JUNGLEFEVER15OUTLINE
+FONT_JUNGLEFEVER12OUTLINE
+FONT_LIDDIE18
+FONT_LIDDIE15
+FONT_LIDDIE12
+SOUND_BUTTONCLICK
+FONT_JUNGLEFEVER17OUTLINE
+FONT_JUNGLEFEVER10OUTLINE
+IMAGE_LOADERPLAY
+IMAGE_LOADERBARLOADING
+IMAGE_LOADERBAROVER
+IMAGE_LOADERBAR
+IMAGE_TITLEPAGEMASK
+IMAGE_TITLEPAGE
+IMAGE_BLANK
+IMAGE_CURSOR_TEXT
+IMAGE_CURSOR_DRAGGING
+IMAGE_CURSOR_HAND
+IMAGE_CURSOR_POINTER
+%2d:%02d:%02d
+%d:%02d
+userdata\%s%d.dat
+userdata/scr%d.dat
+userdata/user%d.dat
+map/set<T> too long
+list<T> too long
+invalid map/set<T> iterator
+pA%d%s FINAL BOSS
+FINAL BOSS
+Likes %s, %s, and %s.
+Likes giving lots of toys to all the good girls and boys.
+Likes to intimidate other fish by playing the music of Wagner.
+Has been trying to stop eating fast food and pizza.
+A fishy philanthropist who likes to feed food to famished fish? That's Fish-tastic!
+Likes monster truck rallies, Thai kick-boxing, and Beethoven.
+By doctor's orders, is on a special low-carb high-Ultravore diet.
+Invalid note (missing comma?)
+Invalid duration
+ (missing comma?)
+Invalid note
+%s%s%s
+beethoven
+short
+Register
+LoadingThread
+Init
+images/nebula1
+bugsymcd24
+WendigoWolf
+Splam11
+Meatboy
+WoodRat
+firedog
+jebksb1977
+wuggies
+ClaireBear
+kane
+hermitcrab
+Illyria
+Bubgrl
+DaveDude
+baasi1
+samspade
+DixieWriter
+lala
+Zelda
+HomerJay
+Syrinx
+Lovedog
+HRACH
+lilith
+monkeyboy
+Dyne
+hottentots
+wolfpackmama
+Inkmei
+Kingdom
+Rambobear
+cheryl
+GrukX
+Lexi
+MrsDbolt
+jb63
+Tysen
+Sukhbir
+Shawn
+Nick
+Mark
+Katrina
+Kathy
+Juho
+Josh
+John
+Jeff
+Jason
+Hans
+Greg
+Eric
+Dave
+Damon
+Chad
+Brian
+Brenna
+userdata/highscores.dat
+userdata
+userdata/users.dat
+localshift
+shift
+volume
+speed
+attrib
+rest
+Invalid line
+line
+true
+skip
+Unrecognized command
+%s%s
+%s: %s line %d
+File not found: %s
+kilgore
+santa
+santarare
+beethovenrare
+test
+short.txt
+long
+long.txt
+%s - %s
+fishsongerror.txt
+fishsongs\
+fishsongs\*.txt
+CYRAX the Evil Alien Mastermind
+MINISYLVESTER the Alien
+BILATERUS the Alien
+PSYCHOSQUID
+ULYSSES the Alien
+DESTRUCTOR the Alien
+GUS the Baby-Faced Man-Child
+BALROG the Alien
+SYLVESTER the Alien
+WALTER the Penguin
+STANLEY the Startlingly Small Sea Serpent
+NOSTRADAMUS the Nose
+BRINKLEY the Scuba Diving Elephant
+PRESTO the Tadpole
+ANGIE the Angelfish
+GASH the Shark
+AMP the Electric Eel
+NIMBUS the Manta Ray
+RHUBARB the Hermit Crab
+BLIP the Porpoise
+GUMBO the Angler
+SHRAPNEL the Robot Fish
+SEYMOUR the Turtle
+WADSWORTH the Whale
+MERYL the Mermaid
+RUFUS the Fiddler Crab
+VERT the Skeleton
+CLYDE the Jellyfish
+ZORF the Sea Horse
+PREGO the Momma Fish
+ITCHY the Swordfish
+NIKO the Oyster
+STINKY the Snail
+After losing the legendary Battle of Tank 5, Cyrax moved on and eventually became host of his own late night variety show.  Some people call it a cerebral high-brow interview program, while critics have deemed it a lowest-common-denominator sleaze-fest.  There is certainly no end of controversy to his show, and Cyrax wouldn't have it any other way.
+MINISYLVESTER was created by CYRAX to be a sort-of "Yes-Man" or "Toady".  Originally he sought to make a MINICYRAX, but this plan was disastrous as the MINICYRAXes conspired to do away with their creator.  CYRAX found the MINISYLVESTERs to be much more malleable to his will... or at least that's what they have led him to believe...
+Hardcore BILATERUS fans often argue over which head is superior.  Judy K from Minnesota writes in: "Obviously the pointy head is the brains of the operation.  The round head is just an overrated Christmas ornament."  Bob J from Alabama counters:  "No way.  Roundy is the MAN!  Pointy is just along for the ride."  Whoa, easy there, you two.  This is one controversy that won't be settled today!
+PSYCHOSQUID's nickname was given to him by his ex-girlfriend.  He could not comprehend when their relationship was over.  He kept calling her as if nothing had happened.  He would wait outside her door and ask what she had been up to.  This is when she started calling him PSYCHOSQUID to her friends.  
+One big "How Come" with ULYSSES is, How come ULYSSES doesn't just fire already-deflected missiles?  Wouldn't this kill more fish and get the job done faster?  The reason he can't do this is complicated, but it essentially boils down to a strict code of honor and fairness among cyclopses that precludes such unsportsmanlike behavior... and also, he's dumb.
+DESTRUCTOR was created many years ago by a brilliant scientist to be a toy for his favorite nephew.  The nephew, unfortunately, was a sadistic little boy who liked to torture his pet fish.  This is where DESTRUCTOR learned his destructive behavior.  The scientist now readily admits, "Maybe it was a bad idea giving DESTRUCTOR those missiles."
+Many people wonder: What is GUS laughing about?  Just what is so funny about killing innocent fishies?  He's actually not laughing about fish.  It turns out that GUS heard the following joke in 1984 and is still laughing about it: What did the daddy buffalo say to his kid before leaving the house?  Bison!
+Many people want to know: How does BALROG manage to keep his hair so thick and luxurious?  BALROG answers: First of all, to keep the shine in my hair, I try to avoid using heated styling tools.  I also like to use a wide-tooth comb while in the shower so that I can distribute my conditioner EVENLY.  Finally, when sleeping, I put my hair in a scrunchie to prevent breakage.
+SYLVESTER used to run a popular sushi bar in downtown San Francisco, but when he discovered a mysterious wormhole that led directly to the Insaniquarium, SYLVESTER sold the restaurant to pursue his lifelong dream: EATING ALL YOUR FISH!
+WALTER masks his tremendous insecurities with sheer bravado and scrappiness.  On the outside, this happy-go-lucky penguin seems to have not a care in the world.  On the inside, he has a great big boxing glove which he uses to punch people.
+STANLEY's seeming unlimited supply of balls are the scourge of alien missile shooters everywhere.  Some players wonder why he bothers throwing balls directly at the aliens, though.  STANLEY answers: "I like balls."
+Asked by skeptics whether he really is the nose of President Rutherford B. Hayes, NOSTRADAMUS replies: "Yes and no.  I was President Hayes' second nose.  His first nose was blown off in the Civil War."
+BRINKLEY was a performing elephant for many years before escaping his cruel circus masters.  Unfortunately, BRINKLEY could not escape his own voracious appetite.  An appetite for... food!
+PRESTO is not actually a real pet.  He was made up for the game.
+To most fans, ANGIE can do no wrong.  But to a few there will always be the question:  Why did she save this fish but not that one?  How does she make her fateful decision?  ANGIE responds that she tries to save all fish but for some, it was simply their time to go.  "After all, if the entire tank were saved then the frame rate would go down."
+GASH used to be one of ITCHY the Swordfish's best friends until ITCHY left him for dead in a violent alien attack.  Now, years later, GASH roams the tank trying to settle the score with the aliens and perhaps one day... with ITCHY as well!
+Rumors have been circulating for years now that some companies have developed a way to make AMP turn water into diamonds.  Conspiracy theorists believe that it is simply the interests of the greedy diamond lobby that have prevented this research from becoming available to the general public.  AMP is closed-mouthed on the subject.
+Some people want to know: What's Nimbus' record for bouncing a coin up and down?  Nimbus answers: "One thousand seven hundred and twenty-four times."  Way to go, Nimbus!
+RHUBARB has often been accused of being the "worst pet ever".  RHUBARB doesn't really care what his detractors think, though.  He's not aiming to be a crowd pleaser.  He's not trying to prove anything to anyone.  He just wishes those darn fish would stay off the ground!
+BLIP wrestled for years with his psychic abilities.  He was shunned as a child by the other fish who hated him for being able to tell when they were hungry.  Then one day, BLIP got a bad feeling about a certain area of the tank.  He didn't tell anyone, though, because everyone was mean to him.  After all the other fish were killed, BLIP felt guilty and vowed to only use his powers for good.
+Many critics of GUMBO say that he is a wolf in sheep's clothing... that he simply leads all of your guppies to one spot to make it easier for his alien friends to kill them all.  GUMBO answers his critics by pointing out that the aliens have shown him no mercy in Tank 5.  "I am not nor have I ever been a member of the Alien party!" says Gumbo.
+When talking about SHRAPNEL, the main question is usually:  What are the market forces of supply and demand that result in SHRAPNEL's bombs being worth $150?  Alan Fishspan, chairman of the Federal Shell Reserve answers: This is a response to the current low rate on 30 year mortgages, combined with the strong performance of the Euro against the dollar.
+After beating the hare a few years ago, SEYMOUR retired and returned to his home in the aquarium.  Sadly, nothing would ever top his winning that race.  SEYMOUR does not live in the present as we know it.  Look into his eyes and you can see that his mind is stuck in a hazy past... reliving his last glorious moment.
+WADSWORTH has made quite a comeback since his accident several years back.  Hopelessly addicted to plankton and abandoned by all his friends, WADSWORTH lost all muscle control one day and accidentally ate all of the fish in his mouth.  Since finishing rehab four years ago, WADSWORTH has re-entrenched himself in Insaniquarium players' hearts.
+MERYL delights in thrilling audiences around the world with her virtuoso singing talent.  She has never been able to measure up in the eyes of the carnivores or ultravores, though.  These fish view her simply as another unoriginal corporate-sponsored pop star.  To her critics, MERYL would like to point out that she has never sold out by making a music video.
+RUFUS started his career as a dance instructor, teaching people how to do his patented pop and lock arm routine.  When his dance studio burned down in a freak accident, RUFUS became a mercenary for hire, using his dance skills to amplify his already potent natural fighting ability.
+Some people are afraid to use VERT because they think that he is an undead product of dark occult forces and therefore may turn against them at any time.  This is simply not true.  Obviously, a bad skeleton would not give you gold coins.  He would drop rat poison.
+CLYDE, much like STINKY, likes collecting money.  Unlike STINKY, though, CLYDE doesn't collect money for just any lady.  He is actually saving up to finally get his mother the operation that she needs.  So just remember that every dollar left over at the end of a level might just go to CLYDE's mother's operation fund!
+Some people wonder, Why doesn't ZORF ever upgrade to level 3 food?  The reason is that ZORF thinks that most foods are too rich in fat and artificial preservatives.  The level 2 food, on the other hand, is raised one hundred percent organically and has no artificial flavors or additives.
+Everyone knows PREGO as the loving mother to a thousand guppies.  But the question on everybody's mind is:  Where did she get that exquisite scarf?  PREGO answers, "Oh, this thing?
+Son 183,241 gave it to me... no wait... it was Son 183,240.  I always get those two mixed up."
+ITCHY wasn't always the grizzled, alien-attacking warrior that he is today.  In fact, he used to be a watercoloring, vegan pacifist... Until one day an alien invaded ITCHY's tank.  ITCHY tried to reason with the alien, but it wouldn't listen.  The alien ate ITCHY's friends and this is when ITCHY swore a blood oath to kill all aliens!
+One question that always comes up when talking about NIKO is:  Why doesn't NIKO open his mouth more often?  There is a reason for this.  It is because NIKO thinks that opening his mouth may allow demons to steal his soul.  Therefore, he keeps mouth opening to a minimum.
+STINKY knew from an early age that he was different from the other snails.  He had the fever.  The money fever.  He was all about collecting money.  But what does STINKY need with all that money?  STINKY answers, "It impresses the ladies."
+All of our fish come
+with a free plastic bag!
+Take one home today!
+This "fish" may look
+dead, but he is actually
+quite lively!
+Don't worry.  This
+"fish" has been
+domesticated.
+Some people think
+this fish looks
+like a ball.
+Many regard this
+to be the
+SUV of fish!
+Take care of this fish,
+and she'll give you a
+baby fish at
+no extra charge!
+It won't eat
+your guppies, but
+watch your fingers!
+Isn't this little guy
+just the cutest?
+Answer: Yes.
+Specially trained not
+to eat store-bought
+guppies.  I promise!
+These adorable little
+fish are a mainstay
+of any aquarium!
+Choose from a dazzling
+array of colors.  C'mon!
+you know you want one!
+This one's pretty
+cool, isn't it?
+This fish is extremely 
+rare.  We hardly ever
+get them in stock.
+This fish has a
+very special diet.
+This fish has
+developed a taste
+for exotic food!
+This fish is
+"forwardly challenged"
+but it's great otherwise!
+This fish is
+a musical genius!
+This fish goes
+from 0 to 60
+in 1.3 seconds!
+This fish is a
+voracious eater.
+You've never seen
+a fish like this!
+This is %s.
+This is %s
+This is Cookie.
+Cookie will feed
+your more exotic fish.
+Your fish will
+grow faster with
+this food upgrade!
+Need more excitement
+in your tank?  Buy
+the alien attractor!
+Trust me.  It's safe!
+Keep your fish happy
+with this beautiful
+new backdrop!
+Want to keep more fish
+in your tank?  Buy
+The Bubbulator!
+Sorry, this is sold out.
+Check back tomorrow!
+%d%% Bonus Award
+32,125
+25,000
+Your Best Score
+Your Score
+Surviving Pets
+15:23
+Your Best Time
+23:10
+Level Time
+Bonus Reward
+Level Info
+Only applies to Virtual Tank.
+Void where prohibited.
+pets at the same time!
+Four pets?!!!
+That's INSANE!
+FOUR
+SEVEN
+You can now use
+Congratulations!
+You Have Bought
+All shells used to purchase
+WALTER are donated to
+the Falafel Foundation.
+Free the falafels!
+WALTER the Penguin!
+STANLEY knows no fear.. except
+that of badgers, aprons,
+and badgers wearing aprons.
+STANLEY the Startlingly Small Sea Serpent!
+Little known fact:  NOSTRADAMUS
+is the long lost nose of ex-president
+Rutherford B. Hayes.
+NOSTRADAMUS the Nose!
+Likes: Peach muffins, all
+things brown and sticky
+Dislikes: Arugula
+BRINKLEY the Scuba Diving Elephant!
+Keep playing to earn
+more shells!
+New Balance
+Shells
+TIME TRIAL RESULTS
+CHALLENGE RESULTS
+BONUS RESULTS
+for %s Shells
+Buy 7 Pet Virtual Tank Limit
+Buy 4 Pet Limit
+Buy Bonus Pet #%d
+Would you like to
+buy this Bonus Upgrade?
+Would you like to
+buy this Bonus Pet?
+Sorry, but you need more Shells to purchase %s.  Keep playing to earn more!
+Not Enough Shells
+this Bonus Upgrade
+this Bonus Pet
+If this is not you, click here.
+The pets wanted you to have this solid gold trophy since you are now the undisputed champion of all Insaniquarium!
+Wow!  Nice trophy!
+Buy and raise your own
+custom fish, then use them
+as a screensaver!
+Can you fend off the increasingly difficult aliens?
+How much money can you earn before time runs out?
+Feed fish and fight aliens!
+Click here to continue
+your adventure...
+New to Insaniquarium?
+Click here to start your aquatic adventure!
+%d Shells
+Tank %d-%d
+Bonus Level %d
+Adventure
+Start Adventure
+Bonus Adventure
+You'll need to beat Adventure Mode before this option becomes available.
+Not Yet!
+You'll need to complete a tank in Adventure Mode before this option becomes available.
+Menu
+Please Wait...
+Your game has been saved.
+You have been awarded 5000 shells
+for defeating the Final Boss!
+contents of your fishtank helpful.
+you consider devouring the entire
+isn't very helpful at all.  Unless
+EVIL ALIEN MASTERMIND actually
+and badgers wearing aprons.
+that of badgers, aprons,
+STANLEY knows no fear.. except
+Foundation. Free the falafels!
+proceeds to the Falafel
+Choosing this pet donates all
+Rutherford B. Hayes
+is the long lost nose of ex-president
+Little known fact:  NOSTRADAMUS
+Dislikes: arugula
+things brown and sticky
+Likes: peach muffins, all
+aliens and keep your fish fed.
+that helps you better combat
+BLIP provides you with info
+your guppies from time to time.
+but will snack on one of
+GASH viciously attacks aliens,
+luring them away from aliens.
+the lantern on his head,
+GUMBO attracts guppies using
+resurrect dead fish.
+ANGIE has the ability to
+and turning them into diamonds.
+entire tank, killing your fish
+AMP can electrocute your
+toward the top of the tank.
+food he catches back up
+NIMBUS tosses any coins or
+at a slower rate.
+coins and diamonds drift
+SEYMOUR's presence makes all
+bottom of your tank.
+fish, keeping them off the
+RHUBARB snaps his claws at
+give lots of cash when clicked.
+blow up fish on contact but
+SHRAPNEL drops bombs that
+your other pets.
+metamorph into any of
+PRESTO has the ability to
+coins it passes by.
+your tank, collecting any
+CLYDE drifts slowly through
+hefty sum of money.
+you can click on for a
+NIKO produces pearls that
+bottom of the tank.
+enemies you've lured to the
+RUFUS does heavy damage to
+them drop coins faster.
+guppies in the tank, making
+MERYL's song cheers up all the
+from hungry aliens.
+your baby and medium guppies
+WADSWORTH helps by sheltering
+fish food to survive.
+a large guppy, but doesn't need
+VERT drops gold coins just like
+baby guppy every so often.
+tank by giving birth to a new
+PREGO helps populate your
+keeping your fish fed.
+ZORF gives you a hand in
+any coins you may have missed.
+bottom of your tank, catching
+STINKY roams around the
+aliens when they appear.
+ITCHY helps you by attacking
+Small Sea Serpent
+the Scuba Diving Elephant
+Evil Alien Mastermind
+STANLEY the Startlingly
+BRINKLEY
+You have found:
+Click Here to Continue
+Back to Game
+Next
+Previous
+Click Here To Continue
+for your fish.
+to drop food
+Click on the tank
+FEED ME
+zap Aliens!
+Use the mouse to
+FEAR ME
+DwV=gain a new pet!
+advance a level and
+of the egg to
+Collect all 3 pieces
+FIND ME
+@Click buttons at the top to buy new upgrades.  Buy 3 Egg
+Pieces to finish the level and earn a new pet!
+Aliens will attack your fish!  Click on them to shoot.  Clicking
+on the right side of the alien will make it move left, and so on.
+Fish will drop coins for you.  Click on the coins to earn
+money!  Bigger fish will drop more valuable coins.
+Fish turn green when hungry!  Click on the tank to drop food.
+Well fed fish grow larger, but unfed fish may starve!
+Drop food for your fish to make them grow, then defend them from evil aliens!
+Collect coins to buy upgrades and Egg pieces.  Complete an Egg to level up!
+AYou can also increase the power of your anti-alien weapon.
+More powerful weapons kill aliens in fewer clicks!
+You can also increase the number of food pellets you can
+drop at once by upgrading your food quantity.
+You can upgrade the quality of your food pellets.  Better food
+will feed fish for a longer time and make them grow faster.
+You can buy new fish for your tank!  Click on the appropriate
+button to buy a new Guppy or Carnivore, if you can afford it.
+There are several upgrades you can purchase if you have enough money.
+Click on the buttons at the top of the screen to buy the ones you want.
+You can only bring 3 pets into a level. If you have more than 3
+pets, you'll have to choose which 3 you want to have in the tank.
+STINKY the Snail is another pet that you can get.
+He roams the ground picking up stray coins for you!
+ITCHY the Swordfish is one of the pets that you can get.
+He will attack aliens that infiltrate your tank!
+Advancing to the next level makes your egg hatch.  This gives you
+a new pet!  Each pet has different powers to help you out.
+You can finish a level by collecting all three pieces of an Egg.  Click on the
+Egg Piece button in the control bar to buy an Egg Piece.
+Tank
+Virtual
+Challenge
+Time Trial
+Virtual Tank is a Virtual Aquarium.  Use Shells earned in
+other modes to purchase items and fish for your tank!
+Challenge mode is for experts.  In this mode, you must
+deal with price inflation and increasingly difficult aliens.
+The goal of Time Trial mode is to collect as much
+money as you can before the time runs out.
+Adventure is the main game mode.  In this mode, you
+progress through multiple tanks and accumulate pets.
+Insaniquarium has four different game modes that you can play!
+They are Adventure, Time Trial, Challenge, and Virtual Tank.
+Some items in the store are quite rare so make sure to
+check the store every day so you don't miss a rare item!
+Items in the Virtual Tank store change daily with the real
+world date so check back every day to see what's new!
+You can earn Shells at certain times in all four
+game modes.  Shells are the currency of Virtual Tank.
+Access the Virtual Tank store from within Virtual Tank.
+You must use Shells to buy items in the store.
+Virtual Tank is a Virtual Aquarium.  In it, you can buy, name,
+take care of, and play with your own unique fish.
+Virtual Tank fish can not die or be killed.  That's not
+to say that you shouldn't take care of them, though!
+To feed fish which don't eat the normal food that you drop by
+clicking, press the "Feed" button on the Virtual Tank menu.
+Fish in Virtual Tank will grow eventually.  The time
+to grow is about one real world week if fed every day.
+Virtual Tank fish want to eat three times a day.  They will
+become unhappy if you don't feed them three times every day.
+Virtual Tank fish behave differently than fish in other game modes.
+Here is a list of differences.
+You can set Virtual Tank as your computer's Screensaver by
+pressing the "Screensaver" button on the "Tank" screen.
+Press the "Tank" button to select which tank backdrop to display
+and whether or not to show various items in your tank.
+Press the "Pets" button to select which pets you would like
+to display in your Virtual Tank.
+Press the "Fish" button to go to a screen where you can see
+information about your fish as well as hide, show, and sell them.
+You can configure the Virtual Tank in several ways.
+Here is a list of the options.
+=Brenna Flood, Chad Zoellner
+Eric Harman, Shawn Conard,
+Don Walters
+Biz Dev
+Brian Fiete
+PopCap Framework
+Jonne Valtonen, George Fan
+Music
+Character Design
+Josh Langley, Walter Wilson
+George Fan, Thien Tran, Brian Rothstein
+Programming
+Jason Kapalka, Sukhbir Sidhu
+Producer
+Game Design
+George Fan
+Insaniquarium Help
+Instructions
+Page %d of 8
+CREDITS
+CONFIGURING VIRTUAL TANK
+VIRTUAL TANK FISH
+VIRTUAL TANK
+GAME MODES
+PETS
+UPGRADES
+THE BASICS
+Personal
+%d / 18
+Tank 5 (Surviving Pets)
+KA%d-%d
+Tank %d
+%d/18 Pets Saved
+Final Boss
+-----
+u@Hall of Fame
+Personal Records
+Back To Main Menu
+PopCap Games
+Flying Bear Entertainment
+brought to you by:
+Jan Campbell
+Hai-Pao Fan
+Tysen Henderson
+PopCap Beta Testers
+Special Thanks
+David P. Wycliff
+Marmot Salesman
+Chad Zoellner
+Brenna Flood
+Shawn Conard
+Eric Harman
+Jonne Valtonen
+Walter Wilson
+Josh Langley
+Brian Rothstein
+Thien Tran
+Sukhbir Sidhu
+Jason Kapalka
+Credits
+WALTER
+STANLEY
+NOSTRADAMUS
+PRESTO
+ANGIE
+GASH
+NIMBUS
+RHUBARB
+BLIP
+GUMBO
+SHRAPNEL
+SEYMOUR
+Cyrax
+Bilaterus
+Psychosquid
+Ulysses
+Destructor
+Balrog
+Sylvester
+Ultravore
+Breeder
+Beetlemuncher
+Guppycruncher
+Starcatcher
+Carnivore
+Guppy
+Cast
+I N S A N I Q U A R I U M
+We'll see you next game!
+Thanks for playing!
+Good job!
+Also, you saved a fair number of pets yourself.
+Great work!!
+not that many pets died.
+Hmmm... actually it looks like
+Good shooting, there!
+That's incredible!!
+only %d pets died?!
+Woah, hold on...
+You rule this game!!
+How the heck did that happen?!
+That's unbelievable!!
+You only lost one pet?!
+My goodness!  That's it?
+Fine, keep it to yourself.
+How did you do that??
+Seriously, though...
+That's really amazing!
+How did you do that?
+You didn't lose any pets!!
+Wait a minute!
+ Dword is she's got a few tricks up her sleeves...
+Angie purposefully sat out of the fight, and
+but do not grieve, little one!
+Many a pet gave their lives in the final battle,
+sleep easy tonight!
+Thanks to you, aquarium owners can
+finally come to a close.
+The epic conflict between fish and evil has
+You've successfully vanquished the alien hordes!
+Return to Tank
+is the nose of ex-president
+by right-clicking on him.
+any of your other pets
+Change PRESTO into
+Choose 1 more pet
+Choose %d more pets
+to take to the next level
+to display in your tank
+Choose Your Pets
+Add/Remove Pets
+Are you sure you want to continue to the next level without selecting 3 pets?
+Select More Pets?
+Are you sure you want to continue to the next level without selecting at least 3 pets?
+Select
+Fish
+Resale Value
+Full Refund
+Purchase Price
+Additional Notes
+Mental State
+Hometown
+%b %d %Y
+Purchase Date
+Date of Birth
+?JR.
+HIDDEN
+Fish Setup
+Show
+Hide
+Hide All
+Show All
+Please choose a name for your fish
+Note that selling the mama fish will not sell her baby fish.
+Are you sure you want to sell your fish?
+Sell
+Prev
+Screensaver...
+User: %s
+The Screensaver is %s
+disabled
+enabled
+Click to set your Virtual Tank as your computer's screensaver.
+The screensaver will display the Virtual Tank belonging to the user who last enabled it.
+You can sell your tank backdrops if you're in need of more Shells.
+You can choose which tank backdrop to display in Virtual Tank.  You can buy additional backdrops from the Virtual Tank Store.
+Welcome to the Virtual Tank setup screen!
+Virtual Fish only need to be fed three times per day.  After that, they will not look hungry unless you check this checkbox.
+This checkbox controls whether fish will drop shells in your Virtual Tank.
+This checkbox controls whether or not to display the Alien Attractor in your Virtual Tank.
+This checkbox controls whether or not to display the Bubbulator in your Virtual Tank.
+This checkbox controls whether or not to display the names of your fish in your Virtual Tank.
+Fish Are Hungry
+Always Show When
+Allow Fish To Drop Shells
+Enable Alien Attractor
+Show Bubbulator
+Show Fish Names
+Current Backdrop
+Tank Setup
+Are you sure that you want to sell this backdrop?
+Refund Value: %d Shells
+Not Allowed
+You are not allowed to sell your only backdrop!
+You must buy the bubbulator in order to use this option.
+Unavailable
+You must buy the alien attractor in order to use this option.
+Back
+Kilgore
+Johnny V.
+Cookie
+Ludwig
+Rocky
+Thanks for shopping at
+the Fish Emporium!
+Would you like to
+buy this backdrop?
+Would you like to
+upgrade your fish food?
+Would you like to
+buy the Alien Attractor?
+Would you like to
+buy The Bubbulator?
+Please choose a name for your fish.
+You'll need to free up some room in your tank before you can buy another fish.
+Fishtank is Full
+You'll need to free up some room in your tank before you can buy another fish.  You can either buy a bubbulator or sell a fish back to us.
+Sorry, but you need more Shells to purchase %s.
+Keep playing to earn more!
+item
+this upgrade
+the Alien Attractor
+this backdrop
+the Bubbulator
+this fish
+images/talkshow
+%d of 33
+The Story Of
+Stories
+Complete Tank %d
+in Challenge Mode
+to Unlock this Tank
+Complete Tank %d
+in Adventure Mode
+to Unlock this Tank
+Can you fend off the increasingly hungry aliens?
+Choose a Tank
+YOU HAVE %d FREE PLAYS REMAINING!
+YOU HAVE 1 FREE PLAY REMAINING!
+YOU HAVE %d MINUTES LEFT IN THIS TRIAL!
+YOU HAVE 1 MINUTE LEFT IN THIS TRIAL!
+Version 
+THANKS FOR REGISTERING!
+Starting Screensaver
+Click for Story Time
+give
+Help
+Quit
+Options
+Click Here To Register!
+Rename
+New Game
+Do you want to continue your current game or start a new game?
+Restart Level
+Continue
+Do you want to continue your current game or restart the level?
+CONTINUE GAME?
+CANCEL
+New Game?
+Are you sure that you want to start a new game?
+Restart
+Restart Level?
+Are you sure that you want to restart the level?
+Name Your Fish
+Note: All fish come with a one day
+money back guarantee.
+FOOD SELECTOR
+CLOSE
+FOOD
+SELECT
+NEW USER
+RENAME USER
+Please enter your name.
+Back to Main Menu
+Check Updates
+weblinktext
+Hardware Acceleration
+Custom Cursors
+Fullscreen
+Sound Fx
+No Windowed Mode
+Windowed mode is only available if your desktop was running in either
+16 bit or 32 bit color mode when you started the game.
+If you'd like to run in Windowed mode then you need to quit the game and switch your desktop to 16 or 32 bit color mode.
+Warning
+Your video card may not fully support this feature.
+If you experience slower performance, please disable Hardware Acceleration.
+Not Supported
+Hardware Acceleration cannot be enabled on this computer.
+Your video card does not
+meet the minimum requirements
+for this game.
+weblink
+http://www.popcap.com
+PRESTO CHANGE-O
+CLICK HERE TO GET REGISTRATION CODE
+Cancel
+Register Insaniquarium
+You must obtain a registration code online and enter it below.
+YOUR REGISTRATION CODE
+YOUR NAME
+Screensaver
+Insaniquarium Screensaver Settings
+This option will have the Screensaver show you how many Shells you have collected while it has been running.
+This option will make the Screensaver periodically darken the screen.
+Setting this option will cause the Screensaver to periodically rotate among your purchased tank backdrops.
+This option controls whether or not to play sounds in the Screensaver.
+Check here to allow your monitor to go into powersave mode while running the Insaniquarium Screensaver.
+Check here to set your Virtual Tank as your Screensaver.
+Show Shells Collected
+Periodically Darken Screen
+Rotate Backdrops
+Enable Sound
+Allow Monitor Powersave Mode
+Enable Screensaver
+(Create a New User)
+Delete
+WHO ARE YOU?
+TRANSFER SHELLS
+Transfer Amount
+Transfer Shells to User
+WELCOME TO VIRTUAL TANK!
+TANK
+SHELLS
+STORE
+Make Virtual Tank your screensaver!  Click on the Tank button to set it up.
+Use shells to buy fish -- you can earn shells in every game mode!
+Buy all sorts of fish in the Store.  Virtual fish never die, but try to take good care of them.
+Customize your very own virtual aquarium!
+SOLD
+buy random pet
+end level
+buy egg piece
+upgrade weapon
+buy ultravore
+buy beetlemuncher
+buy guppycruncher
+buy starcatcher
+buy star potion
+buy carnivore
+upgrade food quantity
+upgrade food quality
+buy breeder
+buy guppy
+>BACK
+FEED
+Special Food
+Tank Options
+FISH
+Add/Remove Fish
+Visit Store
+Time Remaining: %d:%02d
+#>Collect as many shells as you can!
+BONUS ROUND
+L=Time: %d:%02d
+Time Remaining: 
+Bonus Round
+Sandbox
+Relax
+end the level!
+upgrade!
+buy egg piece!
+buy fish!
+Click here to
+%d Shells Collected
+Warning: Insaniquarium is running.  Shells collected here may not be saved.
+Zombie Mode Disabled
+Zombie Mode Enabled
+Space Mode Disabled
+Space Mode Enabled
+Void Mode Disabled
+Void Mode Enabled
+Ultra Prego Sound Disabled
+Ultra Prego Sound Enabled
+Original Breeder Sound Disabled
+Original Breeder Sound Enabled
+Original Prego Sound Disabled
+Original Prego Sound Enabled
+Wavy Mode Disabled
+Wavy Mode Enabled
+Hold down mouse button for Rapid Fire!
+OUT OF MONEY!
+You've run out of money!  Because you're new, we'll float you a loan, but be careful next time!
+Click to Continue
+ (extended)
+title
+time
+supermegaultra
+welovebetatesters
+zombie
+space
+void
+prego
+wavy
+Upgrade Food Quantity to drop more food at once!
+You can only drop 1 food pellet at a time for now
+Attack Postponed by Sneeze of Power!
+Prices have been reset!
+Collect 2 more egg pieces to finish level!
++%d (MAX CHAIN!!)
+w?Make sure caps-lock is off and GO TO TOWN!!
+On this level you will meet your 1st alien opponent!
+Here are your first fish! Take good care of them!
+Oops!  All of your pets have died!
+@GAME OVER
+Oops!  All of your fish have died!
+YOUR LAST FISH HAS DIED!
+Normally this would end your game, but this time we'll give you another fish to keep playing! Make sure you keep it well fed!
+JUST KIDDING. ONLY TWO!
+MULTIPLE ALIEN SIGNATURES DETECTED
+ENEMY APPROACHING
+%s OF DOOM APPROACHING
+ALIEN SIGNATURE TYPE-II DETECTED
+ALIEN SIGNATURE TYPE-P DETECTED
+ALIEN SIGNATURE TYPE-U DETECTED
+ALIEN SIGNATURE TYPE-D DETECTED
+ALIEN SIGNATURE TYPE-G DETECTED
+FOURTEEN ALIEN SIGNATURES DETECTED
+WARNING!
+A new breed of alien is fast approaching!  Lasers can't hurt this baddie, so find another way to defeat it!
+BATTLE TIP
+Shoot the alien's head to push it downwards! Shoot its tail to deflect it upwards!
+DANGER!
+A vicious alien is about to enter your tank! Defeat it with your laser weapon by clicking on it!
+WARNING! ALIEN DIFFICULTY INCREASED!
+@Here you'll be able to build your own custom fish tank!
+Click on tank to drop star potion!
+Hold down mouse button to Auto-Feed!
+You can't afford new fish yet! Collect more money!
+You've discovered the top-secret SANDBOX mode!
+Welcome to Time Trial mode!
+Welcome to Challenge mode!
+Welcome to the second tank! Now things get tricky!
+Welcome to the next level!
+Welcome to the Insaniquarium!
+Welcome to the Bonus Adventure!
+Control Panel\Desktop
+boot
+SCRNSAVE.EXE
+SYSTEM.INI
+Resource Loading Time: %d
+1SingingFish
+Insaniquarium.scr
+\screensaver.dat
+ScreenSaver\
+PopCap\Insaniquarium
+Insaniquarium Deluxe 
+Insaniquarium
+ldaccum
+ldinfo
+CurUser
+Powersave
+ShowMoney
+PeriodicDim
+RotateBackDrops
+Sound
+Enabled
+OldPath
+LEAVE
+Leave Game?
+Do you want to return to the
+main menu?
+Your game will be saved.
+Already Registered
+You have already registered Insaniquarium.
+PLEASE REGISTER!
+Your trial version of Insaniquarium has expired!
+You must register your copy
+to continue playing.
+Your %d minutes are up!
+TIME'S UP!
+Click for Results
+GAME PAUSED
+Click to resume game
+Resume Game
+Invalid Code
+The license code you entered is not valid for that name.
+Make sure the name and registration number are entered correctly.
+Invalid Name
+Names must be one or more letters in length
+You need to beat the first tank before you can transfer shells.
+Choose User
+Please choose a user from the list.
+You don't have that many shells to transfer.
+Name Conflict
+The name you entered is already being used.  Please enter a unique player name.
+Enter Your Name
+Please enter your name to create a new user profile for storing high score data and game progress.
+This will permanently remove '%s' from the player roster!
+Are You Sure?
+ARE YOU SURE?
+Confirm Purchase
+User
+ScrCopy
+music\Insaniq2.mo3
+music\Lullaby.mo3
+music\Alien.mo3
+MaxTime
+MaxPlays
+MaxExecutions
+No User Profile
+properties\resources.xml
+Executable
+ScrExe
+Directory
+Open Browser
+For your convenience, this URL has already been copied to your clipboard.
+Please open the following URL in your browser
+Opening Browser
+Stop the insanity?
+Updates
+Do you want to check for updates to Insaniquarium? New versions may offer new features and bug fixes.  This requires an active Internet connection.
+&referid=
+&ver=
+http://www.popcap.com/win32updatecheck.php?prod=
+ScrPowersave
+ScrSound
+IMAGE_LOADERBAROVER2
+Thanks!
+Thank you for registering Insaniquarium!
+.-0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz
+Ctrl+C Exit
+Stack Overflow
+Privileged Instruction
+Integer Overflow
+Integer Divide by Zero
+Float Underflow
+Float Stack Check
+Float Overflow
+Float Invalid Operation
+Float Inexact Result
+Divide by Zero
+Float Denormal Operand
+Array Bounds Exceeded
+Invalid Disposition
+Noncontinuable Exception
+Illegal Instruction
+No Memory
+In Page Error
+Access Violation
+Data Type Misalignment
+Guard Page Violation
+Pending
+Timeout
+User APC
+Abandoned Wait 0
+Wait 0
+Single step
+Breakpoint
+Segment Notification
+SymGetSymFromAddr
+SymGetModuleBase
+SymFunctionTableAccess
+StackWalk
+UnDecorateSymbolName
+SymCleanup
+SymSetOptions
+SymInitialize
+IMAGEHLP.DLL
+This product is intended only for authorized members of
+the PopCap Beta program.  Any unauthorized distribution
+should be reported to beta@popcap.com.
+Password
+Email Address
+bad cast
+Name
+Software\PopCap\Beta
+open
+file://
+Total Unfreed: %d bytes
+-----------------------------------------------------------
+%s(%d) : Leak ADDRESS %p
+%d unfreed
+mem_leaks.txt
+%s (%d calls, %%%.2f time): %.2f (%.2f avg)
+Total Time: %.2f
+0123456789ABCDEF
+&nbsp;
+Unable to open file 
+DSound Ver: 
+dsound.dll
+DDraw Ver: 
+ddraw.dll
+Build 
+%d.%d
+Windows Ver: 
+ in File '
+ on Line 
+http://
+DSERR_UNINITIALIZED
+DSERR_PRIOLEVELNEEDED
+DSERR_OTHERAPPHASPRIO
+DSERR_NODRIVER
+DSERR_INVALIDCALL
+DSERR_CONTROLUNAVAIL
+DSERR_BUFFERLOST
+DSERR_BADFORMAT
+DSERR_ALREADYINITIALIZED
+DSERR_ALLOCATED
+D3DERR_UNSUPPORTEDTEXTUREFILTER
+D3DERR_UNSUPPORTEDFACTORVALUE
+D3DERR_TOOMANYPRIMITIVES
+D3DERR_TOOMANYOPERATIONS
+D3DERR_NOTINBEGINSTATEBLOCK
+D3DERR_INVALIDSTATEBLOCK
+D3DERR_INVALIDMATRIX
+D3DERR_INBEGINSTATEBLOCK
+D3DERR_CONFLICTINGRENDERSTATE
+D3DERR_CONFLICTINGTEXTUREPALETTE
+D3DERR_CONFLICTINGTEXTUREFILTER
+D3DERR_UNSUPPORTEDALPHAARG
+D3DERR_ZBUFFER_NOTPRESENT
+D3DERR_WRONGTEXTUREFORMAT
+D3DERR_VERTEXBUFFERUNLOCKFAILED
+D3DERR_VERTEXBUFFEROPTIMIZED
+D3DERR_VERTEXBUFFERLOCKED
+D3DERR_VBUF_CREATE_FAILED
+D3DERR_UNSUPPORTEDCOLOROPERATION
+D3DERR_UNSUPPORTEDCOLORARG
+D3DERR_UNSUPPORTEDALPHAOPERATION
+D3DERR_STENCILBUFFER_NOTPRESENT
+D3DERR_COLORKEYATTACHED
+D3DERR_INVALIDVERTEXFORMAT
+D3DERR_NOCURRENTVIEWPORT
+D3DERR_VIEWPORTDATANOTSET
+D3DERR_VIEWPORTHASNODEVICE
+D3DERR_NOVIEWPORTS
+D3DERR_SCENE_NOT_IN_SCENE
+D3DERR_SCENE_END_FAILED
+D3DERR_SCENE_BEGIN_FAILED
+D3DERR_NOTINBEGIN
+D3DERR_INBEGIN
+D3DERR_SCENE_IN_SCENE
+D3DERR_ZBUFF_NEEDS_VIDEOMEMORY
+D3DERR_ZBUFF_NEEDS_SYSTEMMEMORY
+D3DERR_TEXTURE_UNLOCK_FAILED
+D3DERR_TEXTURE_SWAP_FAILED
+D3DERR_TEXTURE_NOT_LOCKED
+D3DERR_TEXTURE_NO_SUPPORT
+D3DERR_TEXTURE_LOCKED
+D3DERR_TEXTURE_LOCK_FAILED
+D3DERR_TEXTURE_LOAD_FAILED
+D3DERR_TEXTURE_GETSURF_FAILED
+D3DERR_TEXTURE_DESTROY_FAILED
+D3DERR_TEXTURE_CREATE_FAILED
+D3DERR_TEXTURE_BADSIZE
+D3DERR_SURFACENOTINVIDMEM
+D3DERR_SETVIEWPORTDATA_FAILED
+D3DERR_MATRIX_SETDATA_FAILED
+D3DERR_MATRIX_GETDATA_FAILED
+D3DERR_MATRIX_DESTROY_FAILED
+D3DERR_MATRIX_CREATE_FAILED
+D3DERR_MATERIAL_SETDATA_FAILED
+D3DERR_MATERIAL_GETDATA_FAILED
+D3DERR_MATERIAL_DESTROY_FAILED
+D3DERR_MATERIAL_CREATE_FAILED
+D3DERR_LIGHTNOTINTHISVIEWPORT
+D3DERR_LIGHTHASVIEWPORT
+D3DERR_LIGHT_SET_FAILED
+D3DERR_INVALIDVERTEXTYPE
+D3DERR_INVALIDRAMPTEXTURE
+D3DERR_INVALIDPRIMITIVETYPE
+D3DERR_INVALIDPALETTE
+D3DERR_INVALIDCURRENTVIEWPORT
+D3DERR_INVALID_DEVICE
+D3DERR_INITFAILED
+D3DERR_DEVICEAGGREGATED
+D3DERR_BADMINORVERSION
+D3DERR_BADMAJORVERSION
+DDERR_VIDEONOTACTIVE
+DDERR_NOTPAGELOCKED
+DDERR_NONONLOCALVIDMEM
+DDERR_MOREDATA
+DDERR_EXPIRED
+DDERR_DEVICEDOESNTOWNSURFACE
+DDERR_CANTPAGEUNLOCK
+DDERR_CANTPAGELOCK
+DDERR_DCALREADYCREATED
+DDERR_UNSUPPORTEDMODE
+DDERR_NOTPALETTIZED
+DDERR_NOTLOADED
+DDERR_NOOPTIMIZEHW
+DDERR_NOMIPMAPHW
+DDERR_NOFOCUSWINDOW
+DDERR_INVALIDSURFACETYPE
+DDERR_IMPLICITLYCREATED
+DDERR_XALIGN
+DDERR_WRONGMODE
+DDERR_WASSTILLDRAWING
+DDERR_VERTICALBLANKINPROGRESS
+DDERR_UNSUPPORTEDMASK
+DDERR_UNSUPPORTEDFORMAT
+DDERR_TOOBIGWIDTH
+DDERR_TOOBIGSIZE
+DDERR_TOOBIGHEIGHT
+DDERR_SURFACENOTATTACHED
+DDERR_SURFACELOST
+DDERR_SURFACEISOBSCURED
+DDERR_SURFACEBUSY
+DDERR_SURFACEALREADYDEPENDENT
+DDERR_SURFACEALREADYATTACHED
+DDERR_REGIONTOOSMALL
+DDERR_PRIMARYSURFACEALREADYEXISTS
+DDERR_PALETTEBUSY
+DDERR_OVERLAYNOTVISIBLE
+DDERR_OVERLAYCOLORKEYONLYONEACTIVE
+DDERR_OVERLAYCANTCLIP
+DDERR_OUTOFVIDEOMEMORY
+DDERR_NOTLOCKED
+DDERR_NOTFLIPPABLE
+DDERR_NOTAOVERLAYSURFACE
+DDERR_NOPALETTEHW
+DDERR_NOPALETTEATTACHED
+DDERR_NOHWND
+DDERR_NOEMULATION
+DDERR_NODIRECTDRAWHW
+DDERR_NODDROPSHW
+DDERR_NODC
+DDERR_NOCLIPPERATTACHED
+DDERR_NOBLTHW
+DDERR_INVALIDSTREAM
+DDERR_INVALIDPOSITION
+DDERR_INVALIDDIRECTDRAWGUID
+DDERR_HWNDSUBCLASSED
+DDERR_HWNDALREADYSET
+DDERR_EXCLUSIVEMODEALREADYSET
+DDERR_DIRECTDRAWALREADYCREATED
+DDERR_COLORKEYNOTSET
+DDERR_CLIPPERISUSINGHWND
+DDERR_CANTLOCKSURFACE
+DDERR_CANTDUPLICATE
+DDERR_CANTCREATEDC
+DDERR_BLTFASTCANTCLIP
+DDERR_OUTOFCAPS
+DDERR_OVERLAPPINGRECTS
+DDERR_NOZOVERLAYHW
+DDERR_NOZBUFFERHW
+DDERR_NOVSYNCHW
+DDERR_NOTFOUND
+DDERR_NOTEXTUREHW
+DDERR_NOT8BITCOLOR
+DDERR_NOT4BITCOLORINDEX
+DDERR_NOT4BITCOLOR
+DDERR_NOSTRETCHHW
+DDERR_NOROTATIONHW
+DDERR_NORASTEROPHW
+DDERR_NOOVERLAYHW
+DDERR_NOMIRRORHW
+DDERR_NOGDI
+DDERR_NOFLIPHW
+DDERR_NOEXCLUSIVEMODE
+DDERR_NODIRECTDRAWSUPPORT
+DDERR_NOCOOPERATIVELEVELSET
+DDERR_NOCOLORKEYHW
+DDERR_NOCOLORKEY
+DDERR_NOCOLORCONVHW
+DDERR_NOCLIPLIST
+DDERR_NOSURFACELEFT
+DDERR_NOSTEREOHARDWARE
+DDERR_NOALPHAHW
+DDERR_NO3D
+DDERR_LOCKEDSURFACES
+DDERR_INVALIDRECT
+DDERR_INVALIDPIXELFORMAT
+DDERR_INVALIDOBJECT
+DDERR_INVALIDMODE
+DDERR_INVALIDCLIPLIST
+DDERR_INVALIDCAPS
+DDERR_INCOMPATIBLEPRIMARY
+DDERR_HEIGHTALIGN
+DDERR_EXCEPTION
+DDERR_CURRENTLYNOTAVAIL
+DDERR_CANNOTDETACHSURFACE
+DDERR_CANNOTATTACHSURFACE
+DDERR_ALREADYINITIALIZED
+DDERR_INVALIDPARAMS
+DDERR_NOTINITIALIZED
+E_OUTOFMEMORY
+DSERR_NOAGGREGATION
+DDERR_UNSUPPORTED
+DSERR_NOINTERFACE
+DSERR_GENERIC
+nbsp
+apos
+quot
+BUTTON
+Login
+EDIT
+PopCap Beta Login...
+LoginWindow
+idprefix
+path
+GridAlphaImage size mismatch between %s and %s
+Failed to load image: %s
+AlphaImage size mismatch between %s and %s
+Failed to load sound: %s
+Failed to load font: %s
+Ref font not found: 
+!ref:
+Image resource not found: %s
+Sound resource not found: %s
+Font resource not found: %s
+%08X  %08X  %04X:%08X %s
+StackWalk failed (error %d)
+Params: %08X %08X %08X %08X
+%08X %08X %04X:%08X %s
+%08X %08X %hs+%X
+more %s %s |
+popup %d %d |
+crash.txt
+Content-Length: 
+identity
+Transfer-Encoding: 
+Transfer-Encoding: chunked
+HTTP/1.
+Unexpected End of File
+Unexpected '>'
+' Doesn't Match Start '
+End '
+Unexpected End
+Unexpected '<'
+Illegal Character
+Please Wait
+Unexpected Section: '
+Element Not Expected '
+Invalid Section '
+String
+Resource already defined.
+!program
+No path specified.
+framemap
+perframedelay
+enddelay
+begindelay
+Invalid animation type.
+pingpong
+loop
+once
+framedelay
+none
+anim
+cols
+rows
+alphagrid
+alphaimage
+noalpha
+minsubdivide
+a8r8g8b8
+ddsurface
+a4r4g4b4
+nopal
+tags
+image
+    %s line %d +0x%X
++0x%X
+Line numbers
+*.map
+Connection: close
+ HTTP/1.0
+User-Agent: Mozilla/4.0 (compatible; popcap)
+Host: 
+GET 
+Connection: close
+Beta Validation failed! Check your internet connection and try again.
+Error!
+The password you supplied did not match this account.
+Invalid Password!
+Invalid Password
+This PopCap Beta account has been disabled!
+Account Disabled!
+Account Disabled
+Unable to locate a PopCap Beta account for the supplied user name.
+Invalid User Name!
+Invalid Username
+This product has been removed from the PopCap Beta program.
+Thanks for helping us test during the beta period!
+Beta Discontinued
+Internal Server Error! Try again later.
+Server Error
+A new version of this product is now available. Click OK to open a page to download it from.
+Update Required!
+Update Needed
+Unable to parse Beta Validation results! Check your internet connection and try again
+Validation Failed!
+URL: 
+HOST: 
+result.txt
+FAILED
+SUCCEEDED
+:COMMENTURL
+:UPDATEURL
+:ERROR
+&pass=
+&username=
+&version=
+http://www.popcap.com/beta_validate.php?prod=
+Abort
+Validating Beta
+ValidateWindow
+www.popcap.com
+Content-Type: application/octet-stream
+Content-Disposition: form-data; name="demofile"; filename="popcap.dmo"
+Content-Disposition: form-data; name="builddate"
+Content-Disposition: form-data; name="buildnum"
+Content-Disposition: form-data; name="version"
+Content-Disposition: form-data; name="prod"
+Content-Disposition: form-data; name="username"
+---------------------------7d3e1f30eec
+SetDefaults
+Font
+Unexpected element found.
+Image
+No id specified.
+Resources
+Expecting ResourceManifest tag
+ResourceManifest
+Resource file not found: 
+Host: www.popcap.com
+User-Agent: Mozilla/4.0 (compatible; popcap)
+POST /deluxe_error.php HTTP/1.1
+Content-Type: multipart/form-data; boundary=
+Content-Disposition: form-data; name="errortext"
+Content-Disposition: form-data; name="errortitle"
+Content-Disposition: form-data; name="usertext"
+Content-Disposition: form-data; name="referid"
+Invalid Double Value: '
+Invalid Integer Value: '
+Invalid Boolean Value: '
+Double
+Integer
+FALSE
+TRUE
+Boolean
+StringArray
+Properties
+Error on AdFile: 
+AdFile: %s
+Failed to connect to PopCap servers.  Please check your Internet connection.
+If you are on a dial-up connection, you may have to manually connect to your ISP.
+Connection Failed
+Submitting Report
+SEHProgressWindow
+Courier New
+Arial
+Please help us out by providing as much information as you can about this crash. Is this the first time it happened? Have you used other PopCap Deluxe games successfully before? Have you upgraded your drivers or any software recently that may be interfering with this program?
+Error Details
+SubmitInfoWindow
+more
+popup
+adlist.txt
+MODVAL WARNING!
+MODVAL ERROR!
+ for reparsing.
+ERROR: Unable to open 
+MODVAL ERROR
+ERROR in %s on line %d: If you want to use more than one M() value per line, you must use the numbered macros (ie: M1(), M2(), M3(), etc), using each one a maximum of once per line.  Alternatively, you may split up your statement into multiple lines.
+WARNING: No file changes detected.  Files parsed: 
+Close Now
+Send Report
+An unexpected error has occured!  Pressing 'Send Report' will send us helpful debugging information that may help us resolve this issue in the future.
+You can also contact us directly at feedback@popcap.com.
+Fatal Error!
+SEHWindow
+Tahoma
+Exception: %s (code 0x%x) at address %08X in thread %X
+Flags:%08X
+CS:%04X SS:%04X DS:%04X ES:%04X FS:%04X GS:%04X
+EIP:%08X ESP:%08X  EBP:%08X
+EAX:%08X EBX:%08X ECX:%08X EDX:%08X ESI:%08X EDI:%08X
+Exception at %04X:%08X
+Logical Address: %04X:%08X
+Module: 
+Unknown exception: (code 0x%x) at address %08X in thread %X
+@8\W
+FailureReason
+DisplayGUID
+RecVidMemory
+MinVidMemory
+Version
+false
+0123456789abcdefABCDEF
+RESULT_UNKNOWN
+RESULT_INVALID_COLORDEPTH
+RESULT_DISPCHANGE_FAIL
+RESULT_EXCLUSIVE_FAIL
+RESULT_SURFACE_FAIL
+RESULT_DD_CREATE_FAIL
+RESULT_FAIL
+RESULT_OK
+%s: %s
+Redraw FullScreen Blt
+Redraw FullScreen Flip
+Redraw Windowed
+CreateDevice IID_IDirect3DHALDevice
+QueryInterface IID_IDirect3D7
+Query DrawSurface
+SetTexture NULL
+Texture Unlock
+Lock Texture
+SetTextureStageState Point
+SetTextureStageState LINEAR
+DrawPrimitive (Tri)
+SetTexture gTexture
+DrawPrimitive (Line)
+DrawPrimitive (Rect)
+DrawPrimitive (FillPoly)
+ati 
+radeon
+nvidia
+vhw.dat
+DXError - 
+Invalid Color Depth
+Can't test 24-bit mode.
+CopyPrimary Lock
+ on 
+Undefined Layer
+DrawPrimitive
+SetTexture theTexture
+<CreateSurface (TextureSurfacd2)
+CreateSurface (TextureSurface1)
+A4R4G4B4 and A8R8G8B8 texture formats not supported.
+A8R8G8B8 texture format not supported.
+EnumTextureFormats
+CreateDevice
+CreateSurface (Primary)
+SetCooperativeLevel
+Unsupported video card: %s
+Low video memory.
+Not enough video memory.
+GetAvailableVidMem
+GetDeviceIdentifier
+No DirectDrawCreateEx
+DirectDrawCreateEx
+\Test3D
+SOFTWARE\
+Alpha blend Not Supported
+Alpha blend test not uniform.
+D3DRENDERSTATE_CULLMODE, D3DCULL_NONE
+D3DRENDERSTATE_DESTBLEND, D3DBLEND_INVSRCALPHA
+D3DRENDERSTATE_SRCBLEND, D3DBLEND_SRCALPHA
+D3DRENDERSTATE_ALPHABLENDENABLE, TRUE
+Clear
+Additive blend not supported.
+Additive blend test not uniform.
+D3DRENDERSTATE_DESTBLEND, D3DBLEND_ONE
+D3DRENDERSTATE_SRCBLEND, D3DBLEND_ONE
+AlphaAdd blend not supported.
+AlphaAdd blend test not uniform.
+AlphaModulated blend not supported.
+AlphaModulated blend test not uniform.
+D3DTSS_ALPHAOP, D3DTOP_MODULATE
+Clip problem detected.
+Unable to Dereference "
+Unterminated List
+Unterminated Double Quotes
+Unexpected List Start
+Unexpected List End
+Unterminated Single Quotes
+DirectDrawCreate
+3D init error: 
+CreateSurface NewCursorArea
+CreateSurface OldCursorArea
+CreateClipper FullScreen
+CreateSurface FullScreen DrawSurface
+GetAttachedSurface
+CreateSurface FullScreen Primary
+SetDisplayMode FullScreen
+SetCooperativeLevel FullScreen
+CreateClipper Windowed
+CreateSurface Windowed DrawSurface
+CreateSurface Windowed Primary
+QueryrInterface IID_IDirectDraw
+Missing Command
+Unknown Command
+List Size Mismatch
+Invalid Number of Parameters
+LayerSetCharOrders
+LayerSetBaseOrder
+LayerSetKerningPairs
+LayerSetCharOffsets
+Layer image not set
+Image rectangle out of bounds
+LayerSetImageMap
+LayerSetSpacing
+LayerSetCharWidths
+LayerSetOffset
+LayerSetLineSpacingOffset
+LayerSetAscentPadding
+LayerSetAscent
+LayerSetColorAdd
+LayerSetColorMult
+LayerSetDrawMode
+Failed to Load Image
+LayerSetImage
+LayerSetPointSize
+LayerPointRange
+LayerExcludeTags
+LayerRequireTags
+CreateLayerFrom
+Layer Already Exists
+CreateLayer
+Invalid Paramater Type
+SetCharMap
+SetDefaultPointSize
+CreateHorzSpanRectList
+Define
+Line %d:
+Font Descriptor Error in 
+UP_TO_DATE_TITLE
+UP_TO_DATE_BODY
+DIALOG_BUTTON_OK
+NEW_VERSION_TITLE
+NEW_VERSION_BODY
+SansSerif
+UPDATE_CHECK_TITLE
+UPDATE_CHECK_BODY
+DIALOG_BUTTON_CANCEL
+DYN00000PACPOPPOPCAPPACPOPPOPCAPBUILDINFOMARKERPACPOPPOPCAPPACPOPPOPCAPXXXXXXXXX00000178Wed Aug 18 00:41:42 2004
+UILDINFOMARKERPACPOPPOPCAPPACPOPPOPCAPXXXXXXXXX48080260
+VerifyScreenSavePwd
+PASSWORD.CPL
+ScreenSaveUsePassword
+p?PdW
+%s %s %u
+ScrError.txt
+FATAL ERROR
+%s (%02d:%02d:%02d)
+Marker List
+c:\windows\media\Windows XP Menu Command.wav
+Avg FPS       = %d
+Screen Blt    = %d
+Draw Time     = %d
+Draw Count    = %d
+Update Count  = %d
+Sleep Count   = %d
+Seconds       = %g
+MbP?ld
+raB3Ge
+42BF94023BBA6D040C8B81D9
+\StringFileInfo\040904E4\ProductVersion
+\StringFileInfo\040904B0\ProductVersion
+VerQueryValueA
+GetFileVersionInfoA
+GetFileVersionInfoSizeA
+RegCode
+RegName
+WaitForVSync
+InProgress
+LastVerCheckQueryTime
+TimesExecuted
+TimesPlayed
+ITSuccess
+CustomCursors
+PreferredY
+PreferredX
+ScreenMode
+Muted
+SfxVolume
+MusicVolume
+popcinfo.dat
+Variation
+DownloadId
+DontUpdate
+RegisterLink
+http://www.popcap.com/register.php?theGame=
+ReferId
+RegistryKey
+Primary ThreadId: 
+Fullscreen: 
+Times Played: 
+Time Loaded: 
+ReferId: 
+Build Date: 
+Build Num: 
+Version: 
+Product: 
+%02d:%02d:%02d
+FPS: %d
+%d,%d
+DemoJumpTime
+Jump To Time
+D99BC76AB7B2578738E606F7
+.sig
+Signature check failed on '
+Unable to open properties file: 
+UUUUUU
+?DESTROYED HWND: %d
+This demo file appears to be for '
+Invalid demo file.
+Demo file not found: 
+temp\tpl%04d.html
+temp
+temp\
+temp\tpl*.html
+</TABLE></CENTER></BODY></HTML>
+<TD>&nbsp;</TD>
+<TD>Totals</TD>
+_dump\
+</TR>
+RLAdditive<BR>%s
+RLAlpha<BR>%s
+NativeAlpha<BR>%s
+HasTrans
+HasAlpha
+Forced
+Volatile
+Texture<BR>%s
+DDSurface<BR>%s
+Palletized<BR>%s
+<TD>
+mBits<BR>%s
+<TD ALIGN=RIGHT>
+</TD>
+%d x %d<BR>%s bytes
+<TD><A HREF=
+><IMG SRC=
+ WIDTH=
+ HEIGHT=
+></A></TD>
+<TR>
+thumb%04d.jpg
+img%04d.png
+<TABLE BORDER=1 CELLSPACING=0 CELLPADDING=4>
+Total Image Allocation: 
+ bytes<BR>
+<HTML><BODY BGCOLOR=EEEEFF><CENTER><FONT SIZE=+2><B>
+</B></FONT><BR>
+_dump\imagelist.html
+_dump
+Memory Usage
+Palette8: %d - %s KB
+R5G6B5: %d - %s KB
+A4R4G4B4: %d - %s KB
+A8R8G8B8: %d - %s KB
+Texture Memory: %s KB
+Video Memory: %s/%s KB
+3D-Mode %s (3D is %s on this system)
+Unsupported
+Supported
+Recommended
+popcap%d.dmo
+popcap*.dmo
+Invalid Command Line Param: 
+-screensaver
+-crash
+Version Info
+-version
+-demofile
+-record
+-playnum
+-recnum
+-play
+InvisWindow
+MainWindow
+IDI_MAIN_ICON
+Title
+DefaultWindowed
+ProdName
+NoReg
+properties\partner.xml
+Mutex
+Notify
+BuildDate: %s
+BuildNum: %d
+Product: %s
+This application requires DirectX to run.  You can get DirectX at http://www.microsoft.com/directx
+You need DirectX
+Failed to initialize DirectDraw: 
+register.tpl
+Stats
+%04X
+TimedOut
+Perf Results
+Perf Monitoring: ON
+Perf Monitoring
+Mode Switch
+3D-Mode: %s
+Please set your desktop color depth to 16 bit.
+Is3D
+Hardware Acceleration may not have been working correctly during this session.
+If you noticed graphics problems, you may want to turn off Hardware Acceleration.
+Would you like to keep Hardware Acceleration switched on?
+Hardware Acceleration was switched on during this session.
+If this resulted in slower performance, it should be switched off.
+Would you like to keep Hardware Acceleration switched on?
+PopCap Hardware Acceleration Confirmation
+popcap.dmo
+There is an update available for this product.  Would you like to visit the web site to download it?
+New Version
+There are no updates available for this product at this time.
+Up to Date
+Contacting PopCap.com to determine if there are any updates available for this product ...
+Update Check
+ingame
+SexyApp
+Product
+user32.dll
+GetLastInputInfo
+version.dll
+@PeW
+?Error
+%s function not found in bass.dll
+BASS_StreamPlay
+BASS_StreamFree
+BASS_StreamCreateFile
+BASS_MusicPlayEx
+BASS_MusicPlay
+BASS_MusicLoad
+BASS_ChannelIsActive
+BASS_ChannelSetAttributes
+BASS_ChannelResume
+BASS_ChannelPause
+BASS_ChannelStop
+BASS_MusicSetAmplify
+BASS_SetConfig
+Neither BASS_SetGlobalVolumes or BASS_SetVolume found in bass.dll
+BASS_SetVolume
+BASS_SetGlobalVolumes
+BASS_Start
+BASS_Stop
+BASS_Free
+BASS_Init
+Can't find bass.dll.
+bass.dll
+%s function not found in fmod.dll
+"_FMUSIC_IsPlaying@4"
+_FMUSIC_IsPlaying@4
+"_FMUSIC_SetMasterVolume@8"
+_FMUSIC_SetMasterVolume@8
+"_FMUSIC_SetPaused@8"
+_FMUSIC_SetPaused@8
+"_FMUSIC_SetOrder@8"
+_FMUSIC_SetOrder@8
+"_FMUSIC_SetLooping@8"
+_FMUSIC_SetLooping@8
+"_FMUSIC_StopSong@4"
+_FMUSIC_StopSong@4
+"_FMUSIC_PlaySong@4"
+_FMUSIC_PlaySong@4
+"_FMUSIC_LoadSong@4"
+_FMUSIC_LoadSong@4
+"_FSOUND_Stream_Play@8"
+_FSOUND_Stream_Play@8
+"_FSOUND_Stream_Close@4"
+_FSOUND_Stream_Close@4
+"_FSOUND_Stream_OpenFile@12"
+_FSOUND_Stream_OpenFile@12
+"_FSOUND_IsPlaying@4"
+_FSOUND_IsPlaying@4
+"_FSOUND_SetLoopMode@8"
+_FSOUND_SetLoopMode@8
+"_FSOUND_SetPaused@8"
+_FSOUND_SetPaused@8
+"_FSOUND_SetVolume@8"
+_FSOUND_SetVolume@8
+"_FSOUND_StopSound@4"
+_FSOUND_StopSound@4
+"_FSOUND_PlaySound@8"
+_FSOUND_PlaySound@8
+"_FSOUND_Sample_GetMode@4"
+_FSOUND_Sample_GetMode@4
+"_FSOUND_Sample_GetDefaults@20"
+_FSOUND_Sample_GetDefaults@20
+"_FSOUND_Sample_GetLength@4"
+_FSOUND_Sample_GetLength@4
+"_FSOUND_Sample_SetLoopPoints@12"
+_FSOUND_Sample_SetLoopPoints@12
+"_FSOUND_Sample_Unlock@20"
+_FSOUND_Sample_Unlock@20
+"_FSOUND_Sample_Lock@28"
+_FSOUND_Sample_Lock@28
+"_FSOUND_Sample_Free@4"
+_FSOUND_Sample_Free@4
+"_FSOUND_Sample_Alloc@28"
+_FSOUND_Sample_Alloc@28
+"_FSOUND_Sample_Load@16"
+_FSOUND_Sample_Load@16
+"_FSOUND_Close@0"
+_FSOUND_Close@0
+"_FSOUND_Init@12"
+_FSOUND_Init@12
+"_FSOUND_SetHWND@4"
+_FSOUND_SetHWND@4
+"_FSOUND_SetBufferSize@4"
+_FSOUND_SetBufferSize@4
+Can't find fmod.dll.
+fmod.dll
+DirectSoundCreate
+DSERR_OUTOFMEMORY
+DSERR_INVALIDPARAM
+.snd
+data
+dep 
+fmt 
+WAVE
+RIFF
+.ogg
+.mp3
+.wav
+cached_
+1.0.5
+NETSCAPE2.0
+GIF89
+GIF87
+.gif
+.png
+.jpg
+.tga
+234679ACDEFGHJKLMNPQRTUVWXYZ
+Unknown zlib error
+zlib version error
+zlib memory error
+1.1.3
+Incompatible libpng version in application and library
+Missing PLTE before IDAT
+Missing IHDR before IDAT
+PNG file corrupted by ASCII conversion
+Not a PNG file
+Extra compressed data
+Decompression error
+Not enough image data
+Invalid attempt to read row data
+Too many IDAT's found
+Width too large for libpng to process image data.
+>png_do_dither returned rowbytes=0
+png_do_rgb_to_gray found nongray pixel
+NULL row buffer for row %ld, pass %d
+$3br
+%&'()*456789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz
+&'()*56789:CDEFGHIJSTUVWXYZcdefghijstuvwxyz
+Application transferred too many scanlines
+Invalid SOS parameters for sequential JPEG
+Corrupt JPEG data: found marker 0x%02x instead of RST%d
+Premature end of JPEG file
+Warning: unknown JFIF revision number %d.%02d
+Corrupt JPEG data: bad Huffman code
+Corrupt JPEG data: premature end of data segment
+Corrupt JPEG data: %u extraneous bytes before marker 0x%02x
+Inconsistent progression sequence for component %d coefficient %d
+Unknown Adobe color transform code %d
+Obtained XMS handle %u
+Freed XMS handle %u
+Unrecognized component IDs %d %d %d, assuming YCbCr
+JFIF extension marker: RGB thumbnail image, length %u
+JFIF extension marker: palette thumbnail image, length %u
+JFIF extension marker: JPEG-compressed thumbnail image, length %u
+Opened temporary file %s
+Closed temporary file %s
+  Ss=%d, Se=%d, Ah=%d, Al=%d
+    Component %d: dc=%d ac=%d
+Start Of Scan: %d components
+Start of Image
+    Component %d: %dhx%dv q=%d
+Start Of Frame 0x%02x: width=%u, height=%u, components=%d
+Smoothing not supported with nonstandard sampling ratios
+RST%d
+At marker 0x%02x, recovery action %d
+Selected %d colors for quantization
+Quantizing to %d colors
+Quantizing to %d = %d*%d*%d colors
+        %4u %4u %4u %4u %4u %4u %4u %4u
+Unexpected marker 0x%02x
+Miscellaneous marker 0x%02x, length %u
+    with %d x %d thumbnail image
+JFIF extension marker: type 0x%02x, length %u
+Warning: thumbnail image size does not match data length %u
+JFIF APP0 marker: version %d.%02d, density %dx%d  %d
+        %3d %3d %3d %3d %3d %3d %3d %3d
+End Of Image
+Obtained EMS handle %u
+Freed EMS handle %u
+Define Restart Interval %u
+Define Quantization Table %d  precision %d
+Define Huffman Table 0x%02x
+Define Arithmetic Table 0x%02x: 0x%02x
+Unknown APP14 marker (not Adobe), length %u
+Unknown APP0 marker (not JFIF), length %u
+Adobe APP14 marker: version %d, flags 0x%04x 0x%04x, transform %d
+Caution: quantization tables are too coarse for baseline JPEG
+6b  27-Mar-1998
+Copyright (C) 1998, Thomas G. Lane
+Write to XMS failed
+Read from XMS failed
+Image too wide for this implementation
+Virtual array controller messed up
+Unsupported marker type 0x%02x
+Application transferred too few scanlines
+Write failed on temporary file --- out of disk space?
+Seek failed on temporary file
+Read failed on temporary file
+Failed to create temporary file %s
+Invalid JPEG file structure: SOS before SOF
+Invalid JPEG file structure: two SOI markers
+Unsupported JPEG process: SOF type 0x%02x
+Invalid JPEG file structure: missing SOS marker
+Invalid JPEG file structure: two SOF markers
+Cannot quantize to more than %d colors
+Cannot quantize to fewer than %d colors
+Cannot quantize more than %d color components
+Insufficient memory (case %d)
+Not a JPEG file: starts with 0x%02x 0x%02x
+Quantization table 0x%02x was not defined
+JPEG datastream contains no image
+Huffman table 0x%02x was not defined
+Backing store not supported
+Requested feature was omitted at compile time
+Not implemented yet
+Invalid color quantization mode change
+Scan script does not transmit all data
+Cannot transcode due to multiple use of quantization table %d
+Premature end of input file
+Empty input file
+Maximum supported image dimension is %u pixels
+Missing Huffman code table entry
+Huffman code size table overflow
+Fractional sampling not implemented yet
+Output file write error --- out of disk space?
+Input file read error
+Didn't expect more than one scan
+Write to EMS failed
+Read from EMS failed
+Empty JPEG image (DNL not supported)
+Bogus DQT index %d
+Bogus DHT index %d
+Bogus DAC value 0x%x
+Bogus DAC index %d
+Unsupported color conversion request
+Too many color components: %d, max %d
+CCIR601 sampling not implemented yet
+Suspension not allowed here
+Buffer passed to JPEG library is too small
+Bogus virtual array access
+JPEG parameter struct mismatch: library thinks size is %u, caller expects %u
+Improper call to JPEG library in state %d
+Invalid scan script at entry %d
+Bogus sampling factors
+Invalid progressive parameters at scan script entry %d
+Invalid progressive parameters Ss=%d Se=%d Ah=%d Al=%d
+Unsupported JPEG data precision %d
+Invalid memory pool code %d
+Sampling factors too large for interleaved scan
+Wrong JPEG library version: library is %d, caller expects %d
+Bogus marker length
+Bogus JPEG colorspace
+Bogus input colorspace
+Bogus Huffman table definition
+IDCT output block size %d not supported
+DCT coefficient out of range
+Invalid component ID %d in SOS
+Bogus buffer control mode
+MAX_ALLOC_CHUNK is wrong, please fix
+ALIGN_TYPE is wrong, please fix
+Sorry, there are legal restrictions on arithmetic coding
+Bogus message code %d
+Valid palette required for paletted images
+No IDATs written into file
+zlib error
+Unknown filter heuristic method
+Width too large to process image data; rowbytes will overflow.
+vorbis
+Call to NULL read function
+Read Error
+same structure.  Resetting write_data_fn to NULL.
+It's an error to set both read_data_fn and write_data_fn in the 
+need dictionary
+incorrect data check
+incorrect header check
+invalid window size
+unknown compression method
+Out of Memory
+0123456789ABCDEFlibpng error: %s
+libpng warning: %s
+invalid chunk type
+Ignoring bad adaptive filter type
+CRC error
+Unknown filter method in IHDR
+Unknown compression method in IHDR
+Unknown interlace method in IHDR
+Invalid color type/bit depth combination in IHDR
+Invalid color type in IHDR
+Invalid bit depth in IHDR
+Invalid image size in IHDR
+Invalid IHDR chunk
+Out of place IHDR
+Truncating incorrect tRNS chunk length
+Invalid palette chunk
+Duplicate PLTE chunk
+Invalid PLTE after IDAT
+Missing IHDR before PLTE
+Incorrect IEND chunk length
+No image in file
+'7igamma = %lu
+Ignoring incorrect gAMA value when sRGB is also present
+@Duplicate gAMA chunk
+Out of place gAMA chunk
+Invalid gAMA after IDAT
+Incorrect gAMA chunk length
+Missing IHDR before gAMA
+Duplicate sBIT chunk
+Out of place sBIT chunk
+Invalid sBIT after IDAT
+Incorrect sBIT chunk length
+Missing IHDR before sBIT
+Invalid cHRM white point
+Invalid cHRM red point
+Invalid cHRM green point
+Invalid cHRM blue point
+gx=%f, gy=%f, bx=%f, by=%f
+wx=%f, wy=%f, rx=%f, ry=%f
+Ignoring incorrect cHRM value when sRGB is also present
+>Duplicate cHRM chunk
+Missing PLTE before cHRM
+Invalid cHRM after IDAT
+Incorrect cHRM chunk length
+gamma=%f
+GUnknown sRGB intent
+Duplicate sRGB chunk
+Out of place sRGB chunk
+Invalid sRGB after IDAT
+Incorrect sRGB chunk length
+Missing IHDR before sRGB
+tRNS chunk not allowed with alpha channel
+Incorrect tRNS chunk length
+Zero length tRNS chunk
+Duplicate tRNS chunk
+Invalid tRNS after IDAT
+Missing PLTE before tRNS
+Missing IHDR before tRNS
+Incorrect bKGD chunk index value
+Incorrect bKGD chunk length
+Duplicate bKGD chunk
+Missing PLTE before bKGD
+Invalid bKGD after IDAT
+Missing IHDR before bKGD
+Duplicate hIST chunk
+Missing PLTE before hIST
+Invalid hIST after IDAT
+Incorrect hIST chunk length
+Missing IHDR before hIST
+Duplicate pHYS chunk
+Invalid pHYS after IDAT
+Incorrect pHYs chunk length
+Missing IHDR before pHYS
+Duplicate oFFs chunk
+Invalid oFFs after IDAT
+Incorrect oFFs chunk length
+Missing IHDR before oFFs
+Unrecognized equation type for pCAL chunk
+Invalid pCAL parameters for equation type
+Invalid pCAL data
+Duplicate pCAL chunk
+Invalid pCAL after IDAT
+Missing IHDR before pCAL
+Duplicate tIME chunk
+Incorrect tIME chunk length
+Out of place tIME chunk
+Missing IHDR before tEXt
+Unknown zTXt compression type %d
+Zero length zTXt chunk
+Missing IHDR before zTXt
+unknown critical chunk
+Extra compression data
+Decompression Error
+ n;^
+Qkkbal
+i]Wb
+9a&g
+MGiI
+wn>Jj
+#.zf
++o*7
+%ld%c
+JPEGMEM
+Invalid number of colors in palette
+Invalid number of histogram entries specified
+keyword length must be 1 - 79 characters
+zero length keyword
+leading spaces removed from keyword
+trailing spaces removed from keyword
+invalid keyword character 0x%02X
+Empty keyword in tEXt chunk
+Empty keyword in zTXt chunk
+Invalid interlace type specified
+Invalid filter type specified
+Invalid compression type specified
+Invalid image color type specified
+Invalid bit depth for RGBA image
+Invalid bit depth for grayscale+alpha image
+Invalid bit depth for paletted image
+Invalid bit depth for RGB image
+Invalid bit depth for grayscale image
+Invalid sRGB rendering intent specified
+Invalid sBIT depth specified
+Invalid cHRM white point specified
+Invalid cHRM red point specified
+Invalid cHRM green point specified
+Invalid cHRM blue point specified
+Can't write tRNS with an alpha channel
+Invalid number of transparent colors specified
+Invalid background palette index
+Unrecognized unit type for oFFs chunk
+Unrecognized unit type for pHYs chunk
+Invalid time specified for tIME chunk
+Call to NULL write function
+Write Error
+the same structure.  Resetting read_data_fn to NULL.
+Attempted to set both read_data_fn and write_data_fn in
+ deflate 1.1.3 Copyright 1995-1998 Jean-loup Gailly 
+ay~g
+DgQ 
+)p8~Ir
+9t2E
+L<~cG
+?W#=
+tPFbXR
+jdv\3.w
+|qM0}V
+y%
+&yW
+.n6 
+o(#Nb)
+QV*4
+%1a/#2
++ 4Z
+!8I.#9<
+%)<)]+=
+6EeK5F
+Rh5&
+@^jl
+Ol&m
+D&n@8
+.Qo.'
+oO!pp
+tr,Xu
+u330v
+zkU'{
+}nuF}
+{s0
+l6"*
+%)H,
+-o?r.
+#e1k
+>Z-p?
+uFbK
+giJ!
+L_*VM
+[MN#v
+:COl
+RP+S
+UQhFV/
+iYwa
+[)[0
+\8gs\
+]x|#^
+_n82`
+cK~ dZ
+k\f0V
+%hVd
+nUILn
+qKcaq
+z(sv
+xjp1xaX^x 
+ZQ}"
+{}c5
+54~CID~g
+n!:*
+#X::#mKt#
+]$ic
+t*+1
+j+, 
+pa,)_
+{M/bE
+8E:*
+;\AG;
+M>_
+A}SA
+ NIf/
+Lz-7MG"uM
+)lNf
+IQZ~
+T:RaivR,d
+UST}x
+U,6?U
+1XT"jX
+[A]!\
+^C.>^Qus^-
+abZMa
+8d8Rid
+)eCVYej
+sfD,
+h4i<h
+kuuEk
+nk@)
+nM9n
+pT=;p
+uPq#Erq
+uhb.u
+JJuK
+#v!R=v
+!wTp:w
+.SxEwix
+yIy*y
+)zP]<z
+BK|x
+X|-0f|bss|C
+V}Hxa}T
+'~t 0~
+D8~<N@~
+=H~P
+W~8q_~
+f~yin~
+O= 
+| >*
+_!WW|!
+%^B:%
+Tu%H
+3'&@
+(>J$(
+vB(-
+*#u(*
+e*9;
++3]<+
+ [+9
+J-1-i-2K
+,]/o
+0oC90H
+r2TC
+3s513
+I39]
+5:HWU:W
+7;AcW;l
+H9<b
+|=iU
+a@2+
+:EFO
+cGDC
+!Hq|AH
+]I"m}I
+G:Jp
+P(z(P
+%XQQbvQ
+K+RN\IR
+DT,!bTy
+MU*=kU
+uvW<>
+"Y"@?Y
+57[:
+/\jlJ\
+K^!'f^
+zn_]
+=%`[1?`
+"WbT7pb
+c3e7c
+5]d"lud
+v|g,6
+hb51h-
+Ath8
+(jTL>j
+vEl`
+[m'$om
+{nM^
+ p/b2pz
+Up!Xgp~
+1rb\Ar
+E0s-
+^sr8ns
+#tBt2t&:AtM
+^tlEmth
+u@a'u
+`5uwTCu
+<QuQ
+(w>S4w
+l x1
+yJK%y
+.%z9|.zw
+h\z;yezm
+k{azs{
+L{{4
+O,|l?3|
+kU|$'\|
+v|@O}|#
+}|4"}
+5>}H
+1I}5
+rY}{
+^}*!d}/mi}
+s}~#y}
+Q~}#w
+=6~kI:~EN>~
+LB~TDF~
+5J~Z N~
+Ua~$
+l~nAp~
+0{~'
+] %
+EjWO
+'u!
+ ZS! 
+d/ .x= 
+.!]=<!sxJ!
+5u!8y
+h"?$w"}
+{$#[
+zA#,
+#9$"
+G$>jV$1
+eP%t*_%
+B[&P&j&
+I;'TFJ'
+DY'uDh'
+6h(0Sw( q
+-)JO<)
+y)9V
+a?*,
+Dm*t
++8N%+4
+D+4oS+6
+6r+8
++Cj,
+P+,5
+x,x#
+2-ZNB-
+Q-nfa-@
+.;Y
+nj.7
+/9F&/u
+TU/p
+t/Hk
+c10H#A0
+`0sgp0
+;]10m11
+j8O(z8
+qK9 
+/;u0?;JRO;@t_;V
+!<-71<kZA<
+=aK#=
+n3=z
+s=\ 
+h?@=x?
+A*@+A
+xBo
+^D> nDS!~D
+B=F)1MF
+#Gg
+:YH?
+=FIG
+uIcN
+AqJ_
+6L{`FL9
+Mzm/M*
+dmMy
+sNlA
+xOW"
+0P/U?P
+tAQ{
+B^Sb*mSC
+ ?VZ
+`W?BoW
+)X\&8X
+pFX\
+bXODqX
+RFYuvTY
+6(\`
+C\LBQ\^
+W8]<
+Un]x
+D^_-R^#
+z^ f
+*&_SU3_/~@_
+ a<k-a23:a
+bh%+b!
+7bDLDb
+h]b 
+cHr
+KdN&WdADcd
+{GejcSemH_e
+*ke=
+?bf;
+yf3(
+:2gX
+_kg(
+hTb hh
+1MhM^Xh)
+#j@H.j]
+INjB
+cjQ1nj
+C@k2
+a_k=
+tkAe~k
+"lA/,l
+M6l\i@l
+X9mw'Cm
+fmnR
+o|2o
+$Zpk
+tpvI}p(
+2qn;;qL
+Cq-8Lq
+$5rYJ=r
+$sF`,su*4s
+Cs;wKs
+^jsS
+ysvm
+t"X't
+7xtR
+bu2wiu
+?wuq
+|3vx
+Zvg,av
+ nvu
+QwE
+$w_"+w
+C1w#b7w
+x@D#x
+D4x%
+?xF+ExD
+fxM=lxW
+NwxQ
+|xCU
+-yZ92y
+VyG+[y
+Zjyveoy~mty
+>zaECz
+Uz:"ZzM
+pzK?uzo
+5~zH
+H%{Ua){aw-{
+ou{.Yy{"@}{
+*|N.|D
+;|&N?|%
+L|LYP|e
+.a|[
+g|j-k|7~n|
+#}^t&}%G)}
+~4}kG7}_
+?}yWB}
+J}KHM}
+Z}\w]}
+j}/am}x
+r}T<u}
+oz}f
+/~j&1~
+:5~wA7~.G9~?K;~
+M=~uN?~
+FE~@AG~
+0K~D&M~
+O~0Q~
+\~W~^~
+c`~vGb~
+)d~?
+,q~r
+yx~bIz~?
+invalid bit length repeat
+too many length or distance symbols
+invalid stored block lengths
+invalid block type
+incompatible version
+buffer error
+insufficient memory
+data error
+stream error
+file error
+stream end
+sAmTb
+BKbhTb~XBK!;
+A!;I2
+
+
+sAmTb
+BKbhTb~XBK!;
+A!;I2
+&+>6)\
+!<+c
+YM3g`R
+W:Yn]
+pv}0x
+
+invalid distance code
+invalid literal/length code
+ inflate 1.1.3 Copyright 1995-1998 Mark Adler 
+incomplete dynamic bit lengths tree
+oversubscribed dynamic bit lengths tree
+incomplete literal/length tree
+oversubscribed literal/length tree
+empty distance tree with lengths
+incomplete distance tree
+oversubscribed distance tree
+?u='@^
+u?]
+~S-]
+w~X/
+"&~E
+)=~
+MeX}
+,N}(qQ
+}0Mx
+|Mw1
+P=Z|
+IN|Fk
+)6|{
+{e*1!
+w{O0
+!'bj{
+E#,=
+zXwg$
+z^(%[
+}z_#X%
+$3zl?H&o%$zp3x&x
+(Tujy
+ZyKq
+)ac:y
+7*yF9t)
++;cQxoN
++)3@x
+\~wb
+.-_#w
+Rp01
+3ll-u
+h4:f
+_t]?{5?
+s;._6
+s{KB7I"usF
+o7&f_s
+Is0*
+3sAc
+29g<
+-@:I9
+x;tkXq)
+qBa*<
+xkp,
+`=qgSp
+oi#<>
+n?,S-o
+Q}nX
+@fnJn
+X!AJ
+LA0G
+D$BT<
+mEHOB
+Yl~PPD]
+zD`)$l
+EkSfk
+JkkR
+/k}d!F
+kKFll
+j(huFd
+iHl$
+HB$Sib
+8I=*
+aI)a
+g@ouK
+euf4
+9fKI1M
+C&e)B
+Yldir
+O"'Md
+IPmB
+fQcm
+BR~U
+TG`s
+P^P7
+BWO`
+W7R>]mi
+ddYT
+^Jn
+~)x}
+S~6~
+~;Z,
+}"$U
+tz]}
+PKS}#
+/`|,4o
+`8<|
+y!6{
+!EL~{
+q{2k
+;"6MV{
+Il"%
+-{Ho
+z\^O$%
+IzWF
+:z3C0&Z
++z,:`&
+>( ?
+Ry@A
+rBym
+P2y@q\)K
+x@gy*
+kxsq
+#,IH&x
+XuwZ|(.
+ZW.x
+Qwg2
+w.HA/
+0@u^v"
+0#KKv
+8vveA11
+o1c_
+(24&
+u?:W2{j
+hd5F$Ut
+#@tn
+lH6nn
+X7qFjswD
+rCzI9
+Ir*,
+9Q23rV
+I=Ur_p
+v=9XGp
+}>zP
+&-?@
+:^@=O
+dBe3om
+ mPZ
+0gl!
+mLl9
+{9EI}
+XkVE
+!kxi6F
+kNk`F
++UHLZ
+Hejaieb
+H~9(i{
+hscvI
+I$"{h?
+#h0p
+UgXI
+f-b|L$
+Lg"Hfz;
+)f"TEM
+4NmfTe
+5e`j
+OJO?
+c)56P;
+!c{] Qq
+R/Rrz!b
+rUeHM_ _
+].W0W
+UWN<
+2XA
+\biyXT
+M]\[
+z:\R%
+^.Yq
+_vY9
+YmYh[t*
+Z{r)Z})
+pZ^=
+Zinvalid string position
+string too long
+ios_base::eofbit set
+ios_base::failbit set
+ios_base::badbit set
+bad allocation
+$+vx
++v$x+v$xv$+xv+$xv$+x+$vx+$vx$v+x+$vx$+vx+v $+v $v $+v+ $v $++$ v+$ v$ v++$ v$ +v
+:Sun:Sunday:Mon:Monday:Tue:Tuesday:Wed:Wednesday:Thu:Thursday:Fri:Friday:Sat:Saturday
+:Jan:January:Feb:February:Mar:March:Apr:April:May:May:Jun:June:Jul:July:Aug:August:Sep:September:Oct:October:Nov:November:Dec:December
+%.0Lf
+Unknown exception
+HH:mm:ss
+dddd, MMMM dd, yyyy
+MM/dd/yy
+December
+November
+October
+September
+August
+July
+June
+April
+March
+February
+January
+Saturday
+Friday
+Thursday
+Wednesday
+Tuesday
+Monday
+Sunday
+am/pm
+Access violation - no RTTI data!
+Bad dynamic_cast!
+CorExitProcess
+mscoree.dll
+ !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
+LC_TIME
+LC_NUMERIC
+LC_MONETARY
+LC_CTYPE
+LC_COLLATE
+LC_ALL
+e+000
+GAIsProcessorFeaturePresent
+KERNEL32
+SunMonTueWedThuFriSat
+JanFebMarAprMayJunJulAugSepOctNovDec
+Microsoft Visual C++ Runtime Library
+Program: 
+<program name unknown>
+A buffer overrun has been detected which has corrupted the program's
+internal state.  The program cannot safely continue execution and must
+now be terminated.
+Buffer overrun detected!
+A security error of unknown cause has been detected which has
+corrupted the program's internal state.  The program cannot safely
+continue execution and must now be terminated.
+Unknown security failure detected!
+ (8PX
+700WP
+`h````
+ppxxxx
+(null)
+runtime error 
+TLOSS error
+SING error
+DOMAIN error
+R6028
+- unable to initialize heap
+R6027
+- not enough space for lowio initialization
+R6026
+- not enough space for stdio initialization
+R6025
+- pure virtual function call
+R6024
+- not enough space for _onexit/atexit table
+R6019
+- unable to open console device
+R6018
+- unexpected heap error
+R6017
+- unexpected multithread lock error
+R6016
+- not enough space for thread data
+This application has requested the Runtime to terminate it in an unusual way.
+Please contact the application's support team for more information.
+R6009
+- not enough space for environment
+R6008
+- not enough space for arguments
+R6002
+- floating point not loaded
+Runtime Error!
+Program: 
+atan
+ceil
+floor
+modf
+exp2
+exp10
+log2
+log10
+?X&eB
+?Ltm
+tLVv
+?h6_~
+37.=
+?7Tf(
+=\uI=
+g:"(
+$O1=
+uXO=
+1w<=
+>'eH
+pnJ=
+Ht=c
+t'=
+]vQ<)8
+z1}B
+X4I+
+|)P!?Ua0
++34?
+??7;W
+MkK?
+R_V?
+9&\?
+Eb2]A=
+f#I=
+hb?O2
+H`3=
+c?e2
+Le?2
+0h?[
+2ieO=
+|W8A=
+np?z 
+)(q?
+}~:f
+t?,&
+u?^p?o4
+!9v?
+GYM=
+Pex?0
+6K{?
+X-F=
+w}?0
+y1~?|"
+V%A+=
+4';=
+#D5p
+La8i
+{4Wf
+Ai0T
+@VNQ
+p4"%
+P'E=
+ls1=
+?PiB
+{^C=
+r" ?
+n{;=
+3<L=
+?|I7Z#
+aDJ=
+>,'1D=
++NB=
+?g)([|X>=
+?|[{
+~*L=
+u!K=
+?IT$7
+-8 ?
+.h ?
+2 !?
+4P!?
+!y##
+98"?
+:h"?bC
+? #?
+@H#?43
+Ax#?uN}*
+r7Yr7=
+.K="=
+F0$?3=1
+H`$?h|
+%?uY
+NH%?
+Px%?
+%?\9
+&?~YK|
+sU0&?W
+VX&?
+4g%6
+:]=O>
+#w_j
+(+E 
+V~|_
+!|.4
+G"jm
+/h7
+6(`J
+k:UG
+UY =
+Bfe9
+CqTR;
+AiFC.
+?5a1
+<{Q}<
+hI{L[
+<8bunz8
+<V/>
+?(FN\
+<'*6
+?3xj
+<)TH
+K<<H!
+m1WY$
+?#%X.y
+F||<##
+$x<e
+]{f
+<]%>
+T~OXu
+?.)T
+zyC7
+k7+%
+<@En[vP
+InitializeCriticalSectionAndSpinCount
+kernel32.dll
+040a
+1252
+040b
+1252
+040c
+1252
+040f
+1252
+041d
+1252
+042d
+1252
+080a
+1252
+080c
+1252
+0c07
+1252
+0c09
+1252
+0c0a
+1252
+0c0c
+1252
+100a
+1252
+100c
+1252
+140a
+1252
+140c
+1252
+180a
+1252
+1c09
+1252
+1c0a
+1252
+200a
+1252
+240a
+1252
+280a
+1252
+2c0a
+1252
+300a
+1252
+340a
+1252
+380a
+1252
+3c0a
+1252
+Paraguay
+Uruguay
+Chile
+Ecuador
+Argentina
+Peru
+Colombia
+Venezuela
+Dominican Republic
+South Africa
+Panama
+Luxembourg
+Costa Rica
+Switzerland
+Guatemala
+Canada
+Spanish - Modern Sort
+Australia
+English
+Austria
+German
+Belgium
+Mexico
+Spanish
+Basque
+Sweden
+Swedish
+Iceland
+Icelandic
+France
+French
+Finland
+Finnish
+Spain
+Spanish - Traditional Sort
+united-states
+united-kingdom
+trinidad & tobago
+south-korea
+south-africa
+south korea
+south africa
+slovak
+puerto-rico
+pr-china
+pr china
+new-zealand
+hong-kong
+holland
+great britain
+england
+czech
+china
+britain
+america
+swiss
+swedish-finland
+spanish-venezuela
+spanish-uruguay
+spanish-puerto rico
+spanish-peru
+spanish-paraguay
+spanish-panama
+spanish-nicaragua
+spanish-modern
+spanish-mexican
+spanish-honduras
+spanish-guatemala
+spanish-el salvador
+spanish-ecuador
+spanish-dominican republic
+spanish-costa rica
+spanish-colombia
+spanish-chile
+spanish-bolivia
+spanish-argentina
+portuguese-brazilian
+norwegian-nynorsk
+norwegian-bokmal
+norwegian
+italian-swiss
+irish-english
+german-swiss
+german-luxembourg
+german-lichtenstein
+german-austrian
+french-swiss
+french-luxembourg
+french-canadian
+french-belgian
+english-usa
+english-us
+english-uk
+english-trinidad y tobago
+english-south africa
+english-nz
+english-jamaica
+english-ire
+english-caribbean
+english-can
+english-belize
+english-aus
+english-american
+dutch-belgian
+chinese-traditional
+chinese-singapore
+chinese-simplified
+chinese-hongkong
+chinese
+canadian
+belgian
+australian
+american-english
+american english
+american
+Norwegian-Nynorsk
+GetProcessWindowStation
+GetUserObjectInformationA
+GetLastActivePopup
+GetActiveWindow
+MessageBoxA
+_nextafter
+_logb
+frexp
+fmod
+_hypot
+_cabs
+ldexp
+fabs
+sqrt
+atan2
+acos
+asin
+tanh
+cosh
+sinh
+1#QNAN
+1#INF
+1#IND
+1#SNAN
+nRSDS
+" `M
+Mv>@
+c:\GameSrc\cpp\Insaniquarium\Release\WinFish.pdb
+SetEvent
+WaitForSingleObject
+ResetEvent
+CloseHandle
+SetThreadPriority
+GetCurrentThread
+GetTickCount
+CreateEventA
+FindClose
+FindNextFileA
+FindFirstFileA
+WritePrivateProfileStringA
+GetVersionExA
+GetFileTime
+CreateFileA
+SetFileTime
+OutputDebugStringA
+GetPrivateProfileStringA
+GetShortPathNameA
+GetModuleFileNameA
+CopyFileA
+CompareFileTime
+SetCurrentDirectoryA
+KERNEL32.dll
+SystemParametersInfoA
+USER32.dll
+RegCloseKey
+RegSetValueExA
+RegOpenKeyExA
+RegQueryValueExA
+GetUserNameA
+ADVAPI32.dll
+timeGetTime
+PlaySoundA
+timeEndPeriod
+timeBeginPeriod
+mixerClose
+mixerGetControlDetailsA
+mixerGetLineControlsA
+mixerGetLineInfoA
+mixerGetDevCapsA
+mixerOpen
+mixerSetControlDetails
+WINMM.dll
+WSOCK32.dll
+SetUnhandledExceptionFilter
+GetCurrentProcess
+GetProcAddress
+LoadLibraryA
+FreeLibrary
+VirtualQuery
+QueryPerformanceCounter
+QueryPerformanceFrequency
+GetThreadPriority
+InitializeCriticalSection
+DeleteCriticalSection
+Sleep
+DeleteFileA
+IsBadWritePtr
+GetLastError
+MulDiv
+VirtualProtect
+GetCurrentThreadId
+SetErrorMode
+EnterCriticalSection
+LeaveCriticalSection
+MultiByteToWideChar
+GlobalUnlock
+GlobalLock
+GlobalAlloc
+GlobalFree
+GetWindowsDirectoryA
+GetCommandLineA
+GetModuleHandleA
+CreateMutexA
+InterlockedIncrement
+InterlockedDecrement
+WideCharToMultiByte
+GetLocaleInfoA
+GetSystemTimeAsFileTime
+RaiseException
+RtlUnwind
+ExitThread
+TlsSetValue
+TlsGetValue
+ResumeThread
+CreateThread
+ExitProcess
+GetTimeFormatA
+GetDateFormatA
+GetStartupInfoA
+HeapFree
+GetDriveTypeA
+GetCurrentDirectoryA
+GetFullPathNameA
+HeapReAlloc
+HeapAlloc
+IsBadReadPtr
+GetLocalTime
+TerminateProcess
+LCMapStringA
+LCMapStringW
+GetCPInfo
+CompareStringA
+CompareStringW
+GetStringTypeA
+GetStringTypeW
+TlsFree
+SetLastError
+TlsAlloc
+ReadFile
+WriteFile
+GetTimeZoneInformation
+HeapSize
+UnhandledExceptionFilter
+GetCurrentProcessId
+VirtualAlloc
+GetSystemInfo
+SetFilePointer
+GetStdHandle
+FreeEnvironmentStringsA
+GetEnvironmentStrings
+FreeEnvironmentStringsW
+GetEnvironmentStringsW
+SetHandleCount
+GetFileType
+HeapDestroy
+HeapCreate
+VirtualFree
+FlushFileBuffers
+GetUserDefaultLCID
+EnumSystemLocalesA
+IsValidLocale
+IsValidCodePage
+IsBadCodePtr
+GetACP
+GetOEMCP
+SetStdHandle
+SetEnvironmentVariableA
+GetLocaleInfoW
+SetEndOfFile
+MoveWindow
+GetWindowRect
+DispatchMessageA
+TranslateMessage
+GetMessageA
+IsDialogMessageA
+DefWindowProcA
+EndPaint
+DrawTextA
+FillRect
+BeginPaint
+GetClientRect
+SetFocus
+GetFocus
+GetWindowLongA
+MessageBoxA
+AdjustWindowRect
+DestroyWindow
+GetWindowTextA
+ShowWindow
+SendMessageA
+SetTimer
+SetWindowLongA
+CreateWindowExA
+RegisterClassA
+LoadIconA
+LoadCursorA
+GetSysColor
+SetWindowTextA
+GetSysColorBrush
+ReleaseDC
+GetDC
+SetCursor
+GetDesktopWindow
+ClientToScreen
+DrawTextExA
+OffsetRect
+PostMessageA
+GetCursorPos
+ReleaseCapture
+ScreenToClient
+CloseClipboard
+SetClipboardData
+OpenClipboard
+EndDialog
+GetDlgItem
+DialogBoxIndirectParamA
+SetCapture
+WindowFromPoint
+GetWindowPlacement
+PeekMessageA
+GetClipboardData
+SetForegroundWindow
+IsIconic
+EnumWindows
+ChangeDisplaySettingsA
+EnumDisplaySettingsA
+GetSystemMetrics
+CreateCursor
+RegisterWindowMessageA
+DestroyCursor
+DeleteObject
+CreateSolidBrush
+TextOutA
+SetTextColor
+SetBkMode
+SelectObject
+CreateFontA
+GetObjectA
+CreateFontIndirectA
+GetTextMetricsA
+GetDeviceCaps
+IntersectClipRect
+GetTextExtentPoint32A
+GDI32.dll
+RegCreateKeyExA
+RegOpenKeyA
+RegDeleteValueA
+ShellExecuteA
+SHELL32.dll
+CoCreateInstance
+CoInitialize
+ole32.dll
+OLEAUT32.dll
+RemoveDirectoryA
+CreateDirectoryA
+.?AVexception@@
+.?AVlogic_error@std@@
+.?AVWidget@Sexy@@
+.?AVGameObject@Sexy@@
+.?AVGrubber@Sexy@@
+.?AVLarva@Sexy@@
+.?AVMissle@Sexy@@
+.?AVOtherTypePet@Sexy@@
+.?AVPenta@Sexy@@
+.?AVShadow@Sexy@@
+.?AVShot@Sexy@@
+.?AVWarp@Sexy@@
+.?AVAlien@Sexy@@
+.?AVBilaterusBone@Sexy@@
+.?AVBilaterusHead@Sexy@@
+.?AVBreeder@Sexy@@
+.?AVCoin@Sexy@@
+.?AVDeadAlien@Sexy@@
+.?AVDeadFish@Sexy@@
+.?AVFish@Sexy@@
+.?AVFishTypePet@Sexy@@
+.?AVBoxingGlove@Sexy@@
+.?AVFood@Sexy@@
+.?AVGekko@Sexy@@
+.?AVOscar@Sexy@@
+.?AVSylvesterFish@Sexy@@
+.?AVUltra@Sexy@@
+.?AVBallFish@Sexy@@
+.?AVBiFish@Sexy@@
+.?AVlength_error@std@@
+.?AVout_of_range@std@@
+.?AVBilaterus@Sexy@@
+.?AVDataReaderException@Sexy@@
+.?AVDataReader@Sexy@@
+.?AVDataWriter@Sexy@@
+.?AVWorkerThread@Sexy@@
+.?AVStarField@Sexy@@
+.?AVBubbleMgr@Sexy@@
+.?AUResourceManagerException@Sexy@@
+.?AVHighScoreMgr@Sexy@@
+.?AVDataSync@Sexy@@
+.?AVProfileMgr@Sexy@@
+.?AVBonusScreenOverlay@@
+.?AVButtonListener@Sexy@@
+.?AVGameSelectorOverlay@@
+.?AVHatchScreenOverlay@@
+.?AVHatchScreen@Sexy@@
+.?AVHelpScreen@Sexy@@
+.?AVHighScoreScreen@Sexy@@
+.?AVInterludeScreenOverlay@@
+.?AVInterludeScreen@Sexy@@
+.?AVPetScreenOverlay@@
+.?AVPetsScreen@Sexy@@
+.?AVSimFishScreenOverlay@@
+.?AVSimFishScreen@Sexy@@
+.?AVCheckboxListener@Sexy@@
+.?AVSimSetupScreen@Sexy@@
+.?AVStoreScreenOverlay@@
+.?AVStoreScreen@Sexy@@
+.?AVStoryScreen@Sexy@@
+.?AVTankScreen@Sexy@@
+.?AVBonusScreen@Sexy@@
+.?AVTitleScreen@Sexy@@
+.?AVGameSelector@Sexy@@
+.?AVButtonWidget@Sexy@@
+.?AVFishButtonWidget@Sexy@@
+.?AVEditListener@Sexy@@
+.?AVDialog@Sexy@@
+.?AVMoneyDialog@Sexy@@
+.?AVNewUserDialog@Sexy@@
+.?AVSliderListener@Sexy@@
+.?AVOptionsDialog@Sexy@@
+.?AVPetButtonWidget@Sexy@@
+.?AVPetDialog@Sexy@@
+.?AVRegisterDialog@Sexy@@
+.?AVScreenSaverDialog@Sexy@@
+.?AVListListener@Sexy@@
+.?AVUserDialog@Sexy@@
+.?AVVirtualDialog@Sexy@@
+.?AVContinueDialog@Sexy@@
+.?AVFishNamingDialog@Sexy@@
+.?AVFoodDialog@Sexy@@
+.?AVMenuButtonWidget@Sexy@@
+.?AVMessageWidget@Sexy@@
+.?AVMyLabelWidget@Sexy@@
+.?AVStoreButtonWidget@Sexy@@
+.?AVToolTipWidget@Sexy@@
+.?AVBoardOverlay@@
+.?AVBoard@Sexy@@
+.?AVSexyApp@Sexy@@
+.?AVWinFishApp@Sexy@@
+@|~U
+UNKNOWN
+LBUTTON
+RBUTTON
+CANCEL
+MBUTTON
+BACK
+CLEAR
+RETURN
+SHIFT
+CONTROL
+MENU
+PAUSE
+CAPITAL
+KANA
+HANGEUL
+HANGUL
+JUNJA
+FINAL
+HANJA
+KANJI
+ESCAPE
+CONVERT
+NONCONVERT
+ACCEPT
+MODECHANGE
+SPACE
+PRIOR
+NEXT
+HOME
+LEFT
+RIGHT
+DOWN
+SELECT
+PRINT
+EXECUTE
+SNAPSHOT
+INSERT
+DELETE
+HELP
+LWIN
+RWIN
+APPS
+NUMPAD0
+NUMPAD1
+NUMPAD2
+NUMPAD3
+NUMPAD4
+NUMPAD5
+NUMPAD6
+NUMPAD7
+NUMPAD8
+NUMPAD9
+MULTIPLY
+SEPARATOR
+SUBTRACT
+DECIMAL
+DIVIDE
+NUMLOCK
+SCROLL
+.?AVfacet@locale@std@@
+.?AVcodecvt_base@std@@
+.?AUctype_base@std@@
+.?AV?$_Iosb@H@std@@
+.?AVios_base@std@@
+.?AVAutoDumpUnfreed@@
+.?AV?$basic_ios@DU?$char_traits@D@std@@@std@@
+.?AV?$basic_ostream@DU?$char_traits@D@std@@@std@@
+.?AV?$basic_istream@DU?$char_traits@D@std@@@std@@
+.?AV?$basic_iostream@DU?$char_traits@D@std@@@std@@
+.?AV?$ctype@D@std@@
+.?AV?$basic_streambuf@DU?$char_traits@D@std@@@std@@
+.?AVbad_cast@@
+.?AV?$codecvt@DDH@std@@
+.?AVPropertiesParser@Sexy@@
+.?AVHTTPTransfer@Sexy@@
+.?AV?$basic_filebuf@DU?$char_traits@D@std@@@std@@
+.?AVXMLParser@Sexy@@
+.?AVBuffer@Sexy@@
+.?AV?$basic_fstream@DU?$char_traits@D@std@@@std@@
+.?AUBaseRes@ResourceManager@Sexy@@
+.?AVResourceManager@Sexy@@
+.?AUImageRes@ResourceManager@Sexy@@
+.?AUFontRes@ResourceManager@Sexy@@
+.?AUSoundRes@ResourceManager@Sexy@@
+.?AVInternetManager@Sexy@@
+.?AVBetaSupport@Sexy@@
+.?AVD3DTestImage@Sexy@@
+.?AVDDImage@Sexy@@
+.?AVImage@Sexy@@
+.?AVMemoryImage@Sexy@@
+.?AVFont@Sexy@@
+.?AVGraphics@Sexy@@
+.?AVNativeDisplay@Sexy@@
+.?AVDataElement@Sexy@@
+.?AVActiveFontLayer@Sexy@@
+.?AVSysFont@Sexy@@
+.?AV?$num_get@DV?$istreambuf_iterator@DU?$char_traits@D@std@@@std@@@std@@
+.?AVD3DTester@Sexy@@
+.?AVSingleDataElement@Sexy@@
+.?AUTestException@D3DTester@Sexy@@
+.?AV?$numpunct@D@std@@
+.?AVListDataElement@Sexy@@
+.?AV?$basic_ifstream@DU?$char_traits@D@std@@@std@@
+.?AVImageFont@Sexy@@
+.?AVD3DInterface@Sexy@@
+.?AVDDInterface@Sexy@@
+.?AVFontData@Sexy@@
+.?AVScrollListener@Sexy@@
+.?AVWidgetManager@Sexy@@
+.?AVScrollbarWidget@Sexy@@
+.?AVEditWidget@Sexy@@
+.?AVUpdateCheckDialog@Sexy@@
+.?AVScrollbuttonWidget@Sexy@@
+.?AVSlider@Sexy@@
+.?AVListWidget@Sexy@@
+.?AVCursorWidget@Sexy@@
+.?AVCheckbox@Sexy@@
+.?AVDialogButton@Sexy@@
+.?AVHyperlinkWidget@Sexy@@
+.?AV?$num_put@DV?$ostreambuf_iterator@DU?$char_traits@D@std@@@std@@@std@@
+.?AVSoundManager@Sexy@@
+.?AVSoundInstance@Sexy@@
+.?AVDSoundInstance@Sexy@@
+.?AUBASS_INSTANCE@Sexy@@
+.?AUFMOD_INSTANCE@Sexy@@
+.?AVMusicInterface@Sexy@@
+.?AVDSoundManager@Sexy@@
+.?AVBassMusicInterface@Sexy@@
+.?AVFModMusicInterface@Sexy@@
+.?AVImage@ImageLib@@
+.?AVBigInt@@
+ 0@P`p
+!1AQaq
+"2BRbr
+#3CScs
+$4DTdt
+%5EUeu
+&6FVfv
+'7GWgw
+(8HXhx
+)9IYiy
+*:JZjz
++;K[k{
+,<L\l|
+-=M]m}
+.>N^n~
+/?O_o
+1.0.5
+IHDR
+IDAT
+IEND
+PLTE
+bKGD
+cHRM
+gAMA
+hIST
+oFFs
+pCAL
+pHYs
+sBIT
+sRGB
+tEXt
+tIME
+tRNS
+zTXt
+US]CQ
+^(BM
+kZ;&
+Error decoding zTXt chunk
+.?AV_Locimp@locale@std@@
+.?AVruntime_error@std@@
+.?AVfailure@ios_base@std@@
+.?AVbad_alloc@std@@
+Copyright (c) 1992-2001 by P.J. Plauger, licensed by Dinkumware, Ltd. ALL RIGHTS RESERVED.
+.?AUmessages_base@std@@
+.?AUmoney_base@std@@
+.?AUtime_base@std@@
+.?AV?$num_get@_WV?$istreambuf_iterator@_WU?$char_traits@_W@std@@@std@@@std@@
+.?AV?$num_put@_WV?$ostreambuf_iterator@_WU?$char_traits@_W@std@@@std@@@std@@
+.?AV?$num_get@GV?$istreambuf_iterator@GU?$char_traits@G@std@@@std@@@std@@
+.?AV?$num_put@GV?$ostreambuf_iterator@GU?$char_traits@G@std@@@std@@@std@@
+.?AV?$codecvt@_WDH@std@@
+.?AV?$codecvt@GDH@std@@
+.?AV?$ctype@_W@std@@
+.?AV?$ctype@G@std@@
+.?AV?$time_put@_WV?$ostreambuf_iterator@_WU?$char_traits@_W@std@@@std@@@std@@
+.?AV?$time_put@GV?$ostreambuf_iterator@GU?$char_traits@G@std@@@std@@@std@@
+.?AV?$collate@_W@std@@
+.?AV?$messages@_W@std@@
+.?AV?$money_get@_WV?$istreambuf_iterator@_WU?$char_traits@_W@std@@@std@@@std@@
+.?AV?$money_put@_WV?$ostreambuf_iterator@_WU?$char_traits@_W@std@@@std@@@std@@
+.?AV?$_Mpunct@_W@std@@
+.?AV?$collate@G@std@@
+.?AV?$messages@G@std@@
+.?AV?$money_get@GV?$istreambuf_iterator@GU?$char_traits@G@std@@@std@@@std@@
+.?AV?$money_put@GV?$ostreambuf_iterator@GU?$char_traits@G@std@@@std@@@std@@
+.?AV?$_Mpunct@G@std@@
+.?AV?$numpunct@_W@std@@
+.?AV?$numpunct@G@std@@
+.?AV?$moneypunct@_W$0A@@std@@
+.?AV?$moneypunct@_W$00@std@@
+.?AV?$moneypunct@G$0A@@std@@
+.?AV?$moneypunct@G$00@std@@
+.?AV?$time_get@_WV?$istreambuf_iterator@_WU?$char_traits@_W@std@@@std@@@std@@
+.?AV?$time_get@GV?$istreambuf_iterator@GU?$char_traits@G@std@@@std@@@std@@
+.?AV?$collate@D@std@@
+.?AV?$messages@D@std@@
+.?AV?$money_get@DV?$istreambuf_iterator@DU?$char_traits@D@std@@@std@@@std@@
+.?AV?$money_put@DV?$ostreambuf_iterator@DU?$char_traits@D@std@@@std@@@std@@
+.?AV?$_Mpunct@D@std@@
+.?AV?$time_put@DV?$ostreambuf_iterator@DU?$char_traits@D@std@@@std@@@std@@
+.?AV?$moneypunct@D$0A@@std@@
+.?AV?$moneypunct@D$00@std@@
+.?AV?$time_get@DV?$istreambuf_iterator@DU?$char_traits@D@std@@@std@@@std@@
+.?AVtype_info@@
+.?AVbad_typeid@@
+.?AV__non_rtti_object@@
+?pow
+kU'9
+HMXB
+?Zd;
+?/L[
+S;uD
+z?aUY
+D?$?
+U>c{
+zc%C1
+.:3q
+-64OS
+NKeb
+  $## 
+;)<>%)&
+S3:M=NMMC-
+7@QD?NGBMNM/
+UNNMCHHH+
+VNNNMNBN+
+LWPNNNNNH6
+5HNNNNE(
+UWR2IGM9
+'CCC
+!===
+0rXZ_@
+A:QV
+oll!
+F>VO
+PNJ.
++>bm?f
+dh`@$
+dbc"
+lhtD
+UUT4
+NJU.
+RUL 6
+F@S3
+bbRE
+Y+)#"&9
+",mnxy
+xxxx
+Zbbb
+xxtptxxxxtmtx
+Ib`bbZ
+m-xtx
+Nbbbbb
+bbbbbb
+bbbbbV
+8$*/~=
+bbbbbK
+bbbbbV
+ebbbb`
+fbbbbb6
+jbbbbb
+jbbbbb
+h`bbbbV
+ZbbbZ
+bbbZ
+bbbG
+Zbb5
+kbbbbK2
+@Sbbbbbbbbbb6
+MbbbbbbbbP
+bbbbbb
+888~~~
+35.
+'$7Q
+469{ 
+A?@"
+X~{z
+.2(
+YSwp
+1999
+9999999
+www7
+`:>A3
+XTHK
+)RVVY
+tonv
+h=F;h
+___
+~~~
+1986
+{{{
+%764
+k]^]
+J7}
+;=Bg$s
+681*
+RSW8
+58/7
+7;0@
+K987
+bc`
+$~~~
+"aaa

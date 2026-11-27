@@ -1,16 +1,20 @@
 {
   "name": "coral-workshop",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Offline bilingual macOS aquarium remake and configuration workshop",
   "directories": {
     "test": "tests"
   },
   "scripts": {
-    "test": "node --test tests/engine.test.cjs",
+    "test": "node --test tests/*.cjs",
     "build": "zsh scripts/build.sh"
   },
   "keywords": [],
   "author": "",
   "type": "commonjs",
-  "private": true
+  "private": true,
+  "devDependencies": {
+    "happy-dom": "^21.0.4",
+    "prettier": "^3.10.1"
+  }
 }

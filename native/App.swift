@@ -9,6 +9,7 @@ class Delegate: NSObject, NSApplicationDelegate, WKUIDelegate, WKScriptMessageHa
     func applicationDidFinishLaunching(_ notification: Notification) {
         let config = WKWebViewConfiguration()
         config.userContentController.add(self, name: "exportConfig")
+        config.userContentController.add(self, name: "fullscreen")
         web = WKWebView(frame: .zero, configuration: config)
         web.uiDelegate = self
         window = NSWindow(contentRect: NSRect(x: 0, y: 0, width: 1240, height: 820), styleMask: [.titled, .closable, .miniaturizable, .resizable], backing: .buffered, defer: false)
@@ -49,8 +50,12 @@ class Delegate: NSObject, NSApplicationDelegate, WKUIDelegate, WKScriptMessageHa
         panel.beginSheetModal(for: window) { response in completionHandler(response == .OK ? panel.urls : nil) }
     }
     func userContentController(_ userContentController: WKUserContentController, didReceive message: WKScriptMessage) {
-        guard message.name == "exportConfig", let value = message.body as? String else { return }
-        let panel = NSSavePanel(); panel.nameFieldStringValue = "coral-workshop-config.json"
+        if message.name == "fullscreen" { window.toggleFullScreen(nil); return }
+        guard message.name == "exportConfig" else { return }
+        let object = message.body as? [String: Any]
+        guard let value = (object?["contents"] as? String) ?? (message.body as? String) else { return }
+        let filename = (object?["name"] as? String) == "coral-workshop-save.json" ? "coral-workshop-save.json" : "coral-workshop-config.json"
+        let panel = NSSavePanel(); panel.nameFieldStringValue = filename
         panel.allowedContentTypes = [.json]
         panel.beginSheetModal(for: window) { response in
             guard response == .OK, let url = panel.url else { self.web.evaluateJavaScript("exportResult(false)"); return }

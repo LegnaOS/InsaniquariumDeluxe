@@ -2,3 +2,4 @@ node_modules/
 dist/
 .DS_Store
 *-preview.png
+tests/coral-workshop-save.json

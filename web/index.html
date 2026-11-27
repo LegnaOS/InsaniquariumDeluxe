@@ -1,6 +1,145 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>怪怪水族馆 · 珊瑚工坊</title><link rel="stylesheet" href="style.css"><body>
-<header><div class="brand"><small>CORAL WORKSHOP · MAC EDITION</small><h1 data-t="title"></h1></div><nav><button id="sound">♫</button><select id="language"><option value="zh">简体中文</option><option value="en">English</option></select><button id="manage" data-t="manage"></button><button id="pause" data-t="pause"></button></nav></header>
-<main><section class="tankframe"><div class="hud"><div><small data-t="wallet"></small><strong id="money"></strong></div><div><small data-t="level"></small><strong id="levelName"></strong></div><div><small data-t="egg"></small><strong id="eggCount"></strong></div></div><div class="water"><canvas id="tank" width="960" height="600"></canvas><div id="banner"></div><div id="overlay" hidden><h2 id="result"></h2><p id="resultDetail"></p><button id="continue"></button></div></div><div class="tankfoot"><span id="hint" data-t="hint"></span><span id="wave"></span></div></section>
-<aside><div class="sectionhead"><div><small>AQUARIUM SUPPLIES</small><h2 data-t="shop"></h2></div><span id="refreshClock"></span></div><div id="shop"></div><button id="refresh" class="wide"></button><div class="guide"><h3 data-t="guideTitle"></h3><p data-t="guide"></p></div><div class="session"><label data-t="difficulty"></label><select id="difficulty"><option value="0.7" data-t="easy"></option><option value="1" data-t="normal"></option><option value="1.5" data-t="hard"></option></select><button id="restart" data-t="restart"></button></div><p class="edition" data-t="edition"></p></aside></main>
-<dialog id="admin"><div class="dialoghead"><div><small>CORAL WORKSHOP</small><h2 data-t="manage"></h2></div><button id="closeAdmin">✕</button></div><p data-t="adminHint"></p><div class="tabs" id="tabs"></div><div id="editor"></div><div class="dialogfoot"><button id="export" data-t="export"></button><label class="filebutton"><span data-t="import"></span><input type="file" id="import" accept="application/json,.json"></label><button id="saveConfig" class="primary" data-t="save"></button></div><p id="adminStatus" role="status"></p></dialog>
-<div id="toast" role="status"></div><script src="assets.js"></script><script src="engine.js"></script><script src="app.js"></script></body></html>
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>怪怪水族馆 · 珊瑚工坊</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="appbar">
+      <button id="home">⌂</button><span class="appname" data-t="title"></span
+      ><span class="spacer"></span><button id="profile"></button
+      ><span id="shellBalance"></span
+      ><select id="language">
+        <option value="zh">简体中文</option>
+        <option value="en">English</option></select
+      ><button id="manage" data-t="manage"></button>
+    </header>
+    <main id="app">
+      <section id="homeScreen" class="screen">
+        <div class="selector">
+          <div class="welcome">
+            <h1 data-t="gameTitle"></h1>
+            <p id="welcomeName"></p>
+            <p id="welcomeProgress"></p>
+          </div>
+          <button
+            class="mode adventure"
+            data-mode="adventure"
+            data-t="adventure"
+          ></button
+          ><button
+            class="mode trial"
+            data-mode="timeTrial"
+            data-t="timeTrial"
+          ></button
+          ><button
+            class="mode challenge"
+            data-mode="challenge"
+            data-t="challenge"
+          ></button
+          ><button
+            class="mode virtual"
+            data-mode="virtual"
+            data-t="virtual"
+          ></button
+          ><button
+            class="mode trophy"
+            id="scoresButton"
+            data-t="scores"
+          ></button
+          ><button
+            class="mode options"
+            id="optionsButton"
+            data-t="options"
+          ></button
+          ><button class="mode help" id="helpButton" data-t="help"></button
+          ><button
+            class="mode credits"
+            id="creditsButton"
+            data-t="credits"
+          ></button>
+        </div>
+        <p class="homeFoot" data-t="homeFoot"></p>
+      </section>
+      <section id="pageScreen" class="screen" hidden>
+        <div class="pagehead">
+          <button class="back" data-t="back"></button>
+          <h1 id="pageTitle"></h1>
+          <span id="pageCounter"></span>
+        </div>
+        <div id="pageContent"></div>
+      </section>
+      <section id="gameScreen" class="screen" hidden>
+        <div class="gamehead">
+          <button id="gameMenu" data-t="menu"></button
+          ><span id="modeName"></span><strong id="levelName"></strong
+          ><span id="gameTime"></span
+          ><button id="pause" data-t="pause"></button>
+        </div>
+        <div class="tankframe">
+          <div id="shop" class="supplies"></div>
+          <div class="water">
+            <canvas id="tank" width="960" height="600"></canvas>
+            <div id="banner"></div>
+            <div id="overlay" hidden>
+              <h2 id="result"></h2>
+              <p id="resultDetail"></p>
+              <div id="reward"></div>
+              <button id="continue"></button
+              ><button id="resultHome" data-t="home"></button>
+            </div>
+            <div id="showcaseExit" hidden>
+              <button data-t="exitShowcase"></button>
+            </div>
+          </div>
+          <div class="tankfoot">
+            <strong id="money"></strong><span id="eggCount"></span
+            ><span id="wave"></span><button id="refresh"></button>
+          </div>
+        </div>
+        <div id="virtualBar" hidden></div>
+        <p id="hint" data-t="hint"></p>
+        <div id="petTray"></div>
+      </section>
+    </main>
+    <dialog id="modal">
+      <div class="dialoghead">
+        <h2 id="modalTitle"></h2>
+        <button id="closeModal">✕</button>
+      </div>
+      <div id="modalBody"></div>
+    </dialog>
+    <dialog id="admin">
+      <div class="dialoghead">
+        <div>
+          <small>CORAL WORKSHOP</small>
+          <h2 data-t="manage"></h2>
+        </div>
+        <button id="closeAdmin">✕</button>
+      </div>
+      <p data-t="adminHint"></p>
+      <div class="tabs" id="tabs"></div>
+      <div id="editor"></div>
+      <div class="dialogfoot">
+        <button id="export" data-t="export"></button
+        ><label class="filebutton"
+          ><span data-t="import"></span
+          ><input
+            type="file"
+            id="import"
+            accept="application/json,.json" /></label
+        ><button id="saveConfig" class="primary" data-t="save"></button>
+      </div>
+      <p id="adminStatus" role="status"></p>
+    </dialog>
+    <div id="toast" role="status"></div>
+    <script src="assets.js"></script>
+    <script src="engine.js"></script>
+    <script src="progression.js"></script>
+    <script src="locale.js"></script>
+    <script src="app.js"></script>
+    <script src="workshop.js"></script>
+  </body>
+</html>

@@ -1,0 +1,2322 @@
+[
+  {
+    "name": "cursor_pointer",
+    "source": "images/cursor_pointer.gif",
+    "sha256": "6ce8b6f8e2f107fa979b0c2e9e2cebf68da32993bb0d1696f312cdb8b01cee5c",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "_cursor_pointer",
+    "alphaMode": "full"
+  },
+  {
+    "name": "cursor_hand",
+    "source": "images/cursor_hand.gif",
+    "sha256": "81bf9698a0dd331d983e8126be97d22c26b69bf56d5f1b4b4069d99478ed53b1",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "_cursor_hand",
+    "alphaMode": "full"
+  },
+  {
+    "name": "cursor_dragging",
+    "source": "images/cursor_dragging.gif",
+    "sha256": "6c1b77f25382d085f08526f1f73da98a3e5d52ddd041f09b582994267d6cb4d6",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "_cursor_dragging",
+    "alphaMode": "full"
+  },
+  {
+    "name": "cursor_text",
+    "source": "images/cursor_text.gif",
+    "sha256": "14a23a86b3b17ab4391c6c9e56fbb90576d6b3b1ab3a0d6609bca6821ebca4db",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "_cursor_text",
+    "alphaMode": "full"
+  },
+  {
+    "name": "blank",
+    "source": "images/blank.gif",
+    "sha256": "2aa13fa9a14e74aba3f0a4f9dcbed73ea588f50d80b80198b008c15d3b927173",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "_blank",
+    "alphaMode": "full"
+  },
+  {
+    "name": "titlescreen",
+    "source": "images/titlescreen.jpg",
+    "sha256": "e99153efce607e383391bd8b140fad7b23f3b4c76d2551ad32b56c021111a367",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "loaderbar",
+    "source": "images/loaderbar.jpg",
+    "sha256": "488ad44deb1f8ce75de319e46aa65e5837714469ea5fa16c16db42e801d6c7d1",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "loaderbar_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "loaderbarover",
+    "source": "images/loaderbarover.jpg",
+    "sha256": "eeb3ad72d1fcaa4fe552d56dc4ed31f0148441d2f065ece6b74ac2cd675f708e",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "loaderbarover_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "loaderbarloading",
+    "source": "images/loaderbarloading.gif",
+    "sha256": "5ccc0f762e051e68a219217f601d735724cb43cbc3e383445c4a69c08598a354",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "loaderbarloading_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "loaderplay",
+    "source": "images/loaderplay.gif",
+    "sha256": "49ac2ece0559ee99e1eefe4e97cdf2b3514ce789b00638206da22c3760f4db45",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "loaderplay_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "dialogue-panel",
+    "source": "images/Dialogue-panel.gif",
+    "sha256": "be518558440e8c2bd6613da7b6d26e496454e19f7abecffaa298f1b516921b15",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "_dialogue-panel",
+    "alphaMode": "full"
+  },
+  {
+    "name": "dialogbutton2",
+    "source": "images/DialogButton2.gif",
+    "sha256": "ec7fdda68baeb578431124e66bd2e5afa20b4206807faf816abe1083836891b8",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "_dialogbutton2",
+    "alphaMode": "full"
+  },
+  {
+    "name": "editbox",
+    "source": "images/editbox.gif",
+    "sha256": "23f36a773c299cd0ff72daa507df3085a01f53635d965ed3ff01ed73996279c4",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "_editbox",
+    "alphaMode": "size-mismatch-not-applied"
+  },
+  {
+    "name": "selectorback",
+    "source": "images/selectorback.jpg",
+    "sha256": "867b3bd7ac4ed8cc5f712877c2ca56ab351708d98c66407084018779693ff9a8",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "store",
+    "source": "images/Store.jpg",
+    "sha256": "7e1c0182e09a9013516af2fe72d5835d1cc9cdc9185ee1a97fe16a991ea683a6",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "store_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "hatchscreen",
+    "source": "images/hatchscreen.gif",
+    "sha256": "260c4bcc1e5cc60587e94234218e9f64c33d6b3474eeabad153ce73670009a45",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "mainbutton",
+    "source": "images/mainbutton.gif",
+    "sha256": "3363305f6da782ba0f33c87381342ed80d060a3451ed1022bc5d757c6cecfb6a",
+    "cols": 3,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "mainbutton_",
+    "alphaMode": "tiled"
+  },
+  {
+    "name": "leftbutton",
+    "source": "images/leftbutton.gif",
+    "sha256": "9301f12574da1a4dcae6b8e21b44228e20c23b056a2fb789a38745e752d90d52",
+    "cols": 3,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "leftbutton_",
+    "alphaMode": "tiled"
+  },
+  {
+    "name": "rightbutton",
+    "source": "images/rightbutton.gif",
+    "sha256": "64ac112057a93db1a7de3a9f744228ee58611925df114ca2f8850d77b8cdf89c",
+    "cols": 3,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "rightbutton_",
+    "alphaMode": "tiled"
+  },
+  {
+    "name": "centerbutton",
+    "source": "images/centerbutton.gif",
+    "sha256": "21bb3c2ce8e3eb0f1788bc4150ef7a19d8302bb87a0bffbdb53f0bfcbc97e4c0",
+    "cols": 3,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "centerbutton_",
+    "alphaMode": "tiled"
+  },
+  {
+    "name": "screenback",
+    "source": "images/screenback.gif",
+    "sha256": "9c419ff0a58d869988b67c5d35daeaa07fb62c4915261fc382b440e780e20f23",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "screentitle",
+    "source": "images/screentitle.gif",
+    "sha256": "1a3e0645b70a8bebbd59a23f32fb316a32b8bcbe95bdd4ce2a847468aaab7cd5",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "screentitle_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "screentitlehole",
+    "source": "images/screentitlehole.gif",
+    "sha256": "eebb06a4a05c6a5382b9bdcb55d08d835a1843b52d04025199c634e8f582bc2a",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "screentitlehole_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "fishbox",
+    "source": "images/fishbox.gif",
+    "sha256": "8ad82b8d04f7dfbde1bdba08c53ccfb4cf06b4e280f0e1b5c6f7a0db68551da8",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "fishboxbutton",
+    "source": "images/fishboxbutton.jpg",
+    "sha256": "690906f88a0206c0be92ea68f1efb4d8a69429e4e32fc7ed6b8b80088513be3a",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "petbutton",
+    "source": "images/petbutton.gif",
+    "sha256": "02abea1b74701f7351743ea39ab2e2951dcfccb057f08e5b05c475a408e5658e",
+    "cols": 4,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "petbuttonring",
+    "source": "images/petbuttonring.jpg",
+    "sha256": "6fe53f52bce6fd4a35c37972b1783a44a7325768b11188afd60fbed039ad9283",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "petbuttonring_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "storeleftbutton",
+    "source": "images/storeleftbutton.gif",
+    "sha256": "951c79b5e858ddb4d4313f321eb451d8734c9aab0ca222bc6842f05b06a4a804",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "storetopbutton",
+    "source": "images/storetopbutton.gif",
+    "sha256": "6102eaac9a94ce90225ca467539683e84de63a28f5db73107039553a22a75b4e",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "storerightbutton",
+    "source": "images/storerightbutton.gif",
+    "sha256": "3c2e59ef7b1bff9408f1a9d0769d57302a3781cae6347f18d252896c5c289c45",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "battletankbutton",
+    "source": "images/battletankbutton.gif",
+    "sha256": "cf81044301835ca3471c0b27af3482af32380a8b6003e65023b46acfc6526fb2",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "_battletankbutton",
+    "alphaMode": "full"
+  },
+  {
+    "name": "battletankbuttond",
+    "source": "images/battletankbuttond.gif",
+    "sha256": "c6d1473ab49df49315f5c7e9cfe2e80cc6375d24e3ac292ff82dd4068ce4f189",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "_battletankbuttond",
+    "alphaMode": "full"
+  },
+  {
+    "name": "middlebutton",
+    "source": "images/middlebutton.gif",
+    "sha256": "7cccf5230e91afa620f5a56e7f031d973a0eb9e20da47d0413fa64dd9255abe7",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "_middlebutton",
+    "alphaMode": "full"
+  },
+  {
+    "name": "middlebuttond",
+    "source": "images/middlebuttond.gif",
+    "sha256": "7cccf5230e91afa620f5a56e7f031d973a0eb9e20da47d0413fa64dd9255abe7",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "_middlebuttond",
+    "alphaMode": "full"
+  },
+  {
+    "name": "optionsbutton",
+    "source": "images/OPTIONSBUTTON.gif",
+    "sha256": "1f57ae6cf4505163bc1dd032e865b47d2421e57b12a127e04ab81fb309f272cb",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "_optionsbutton",
+    "alphaMode": "full"
+  },
+  {
+    "name": "optionsbuttond",
+    "source": "images/OPTIONSBUTTONd.gif",
+    "sha256": "696fe9d3c291e83566c2b74b9b0d64ea5f7e6e9fe1b01d838ef1337ad4781290",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "_optionsbuttond",
+    "alphaMode": "full"
+  },
+  {
+    "name": "mbuttond",
+    "source": "images/mbuttond.gif",
+    "sha256": "b364c6252c4cfeab774ee22016ae39a502d5a49e51f7fce82b1a908dda1efd4c",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "_mbuttond",
+    "alphaMode": "full"
+  },
+  {
+    "name": "mbuttonu",
+    "source": "images/mbuttonu.gif",
+    "sha256": "a9f5fae90d6997675d29519ec3d4893850fa743dcf4ef3d1e798458bc710a5d4",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "_mbuttonu",
+    "alphaMode": "full"
+  },
+  {
+    "name": "mbuttono",
+    "source": "images/mbuttono.gif",
+    "sha256": "4e33fc053c364941a7801232f999756793009550d5b826d7ae76552578c53f2c",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "_mbuttono",
+    "alphaMode": "full"
+  },
+  {
+    "name": "petbtnu",
+    "source": "images/petbtnu.gif",
+    "sha256": "d9cc2107ff93c1e1476802e67248c65a91fa987b77b38124b68840758bb2cea2",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "petbtnu_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "petbtno",
+    "source": "images/petbtno.gif",
+    "sha256": "578e7564de0108e111e14716eecbb5ad63d2f4a0b30c042675e971ba33052ba0",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "petbtno_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "uncheckbutton",
+    "source": "images/unCheckbutton.gif",
+    "sha256": "2214ac5ab93534ab1bb81445e7daadc9004a038782ad413e26b2adfd32964b71",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "_uncheckbutton",
+    "alphaMode": "full"
+  },
+  {
+    "name": "checkbutton",
+    "source": "images/Checkbutton.gif",
+    "sha256": "57faa71a80284419ecd9eb230dd3da8d1f91f212fa42ef03bbac5a7d726b546d",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "_checkbutton",
+    "alphaMode": "full"
+  },
+  {
+    "name": "slidertrack",
+    "source": "images/slidertrack.gif",
+    "sha256": "b00ba566d17599d93fc7d3057665d09b6c7e8751f37ca57f70c87496d0e42f62",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "_slidertrack",
+    "alphaMode": "full"
+  },
+  {
+    "name": "sliderwidget",
+    "source": "images/SLIDERWIDGET.gif",
+    "sha256": "9aedc238a1221e2e4214d78837d7e85ccd6c88f01b0bc1a5024739356a400868",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "_sliderwidget",
+    "alphaMode": "full"
+  },
+  {
+    "name": "waitbar",
+    "source": "images/waitbar.gif",
+    "sha256": "a0cb7109125b47b9908585a67b82f8f269f9c489c31d0c3f07e64c8989027275",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "menubar",
+    "source": "images/menubar.gif",
+    "sha256": "f50dfa2adfe9ab2840cf35ae1a9b01d2bb7295cede2ae1565d89e7a0b21493f5",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "_menubar",
+    "alphaMode": "full"
+  },
+  {
+    "name": "moneyflash",
+    "source": "images/moneyflash.gif",
+    "sha256": "ef814de4d636e4c9b809d8d9fd4a72a5bc0a36a5612ccbe2b17794a21d815359",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "trophybar",
+    "source": "images/Trophybar.gif",
+    "sha256": "cabbd2bcd9626d1d493913fbc86eb28f30b1660deab8c982c1cacacd0f97b695",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "trophybar_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "speechbubble",
+    "source": "images/SpeechBubble.gif",
+    "sha256": "22e850f8dec3080b6fcbcb8d662216b82e2895bd6f2240d8c2df5981af899237",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "_speechbubble",
+    "alphaMode": "full"
+  },
+  {
+    "name": "shadow",
+    "source": "images/shadow.gif",
+    "sha256": "869e945399b3d906f16747d22e6588651d88b58811b36dc72dd9a86ac509a679",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "_shadow",
+    "alphaMode": "full"
+  },
+  {
+    "name": "gsspeechbubble",
+    "source": "images/GSSpeechBubble.gif",
+    "sha256": "3d2743c7ea147e3b53d86953ac56e927c5c0659f5ba49df8e98208949d0db9b2",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "_gsspeechbubble",
+    "alphaMode": "full"
+  },
+  {
+    "name": "arrow1",
+    "source": "images/arrow1.gif",
+    "sha256": "7f72f193a04520b915240af5707221a2a774efd5755b97db71baa80fcbe2631a",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "_arrow1",
+    "alphaMode": "full"
+  },
+  {
+    "name": "tankchooser",
+    "source": "images/tankchooser.gif",
+    "sha256": "9f382d9cea3cca037c5b5f8c90efa7382ffc3b65b3df437dcc8d57263b988e34",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "tankchooser_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "bolt",
+    "source": "images/Bolt.gif",
+    "sha256": "f679590f730da9f5a4420ba90f476797b1ffc57de51df72c6d17a28e911128f8",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "bolt_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "horzcrease",
+    "source": "images/HorzCrease.gif",
+    "sha256": "8dbd8c513f4f6b9155812c539870a9092293524c3dde7feead7a13435f81c1b1",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "horzcrease_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "vertcrease",
+    "source": "images/VertCrease.gif",
+    "sha256": "e82b6128abdf65608da79cf122274f6f88d9de803c46f998accbacc34b3ba78b",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "vertcrease_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "bubbulatorstore",
+    "source": "images/bubbulatorstore.gif",
+    "sha256": "d387f78894c5392c0409e213c0d103a48751dbdb66ca567484cf90346ad6a4a3",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "bubbulatorstore_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "aastore",
+    "source": "images/aastore.gif",
+    "sha256": "4157384795fb5ebd5f46aacaf9ccb18d9f2a3ec1424c0dbf055a4d7cc0a7f132",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "aastore_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "zzz",
+    "source": "images/zzz.gif",
+    "sha256": "7ebad17f9be2aee5cc727a6faa48e729609e6b904e725dd5e70a348bad07ba3b",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "zzz_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "bonusbucket",
+    "source": "images/bonusbucket.gif",
+    "sha256": "baaf4260c63091bd1a4d86dc24796300ba81dfd855b2659533fac8dd736c28a0",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "bonusbucket_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "helpalien",
+    "source": "images/helpalien.gif",
+    "sha256": "b13fc7381e4e41d1ba745d4185d060863a9cd1de3ff0782257c408cd76285089",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "helppetchoose",
+    "source": "images/helppetchoose.gif",
+    "sha256": "c76e56cb31301fdcf8b9caef929ac7bb7cdffa8ed08538d827b4888db3e550c4",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "helpscreensaver",
+    "source": "images/helpscreensaver.gif",
+    "sha256": "098624a075696ad1db2d8cbb18a97070ae8a2416eb74531fedd3e98b31403de7",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "helpscreensaver_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "bonus1",
+    "source": "images/bonus1.gif",
+    "sha256": "1eed645374733ec0d9ca4ae81d81baea4e7d74f2a6479b6e66355125d108f618",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "bonus1_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "bonus2",
+    "source": "images/bonus2.gif",
+    "sha256": "86b5b82e06be2f064c0c3e9fa8d049ccbbf8325518fb42caaca44891f059abee",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "bonus2_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "bonus3",
+    "source": "images/bonus3.gif",
+    "sha256": "0443da388dd04e273471b9ba314a45fce7857cb7c0b0ef10280684a2da1aaed6",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "bonus3_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "welcometo",
+    "source": "images/welcometo.gif",
+    "sha256": "095065aa618f2a058955cc75e8997f1851b833906ee26ca8cffeab5f579538c4",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "welcomeback",
+    "source": "images/welcomeback.gif",
+    "sha256": "a3e2879ff2b51f0dfead047ca5c9b059613b4ddd8a5a91d52893663fec4d0c70",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "pizza2",
+    "source": "images/pizza2.gif",
+    "sha256": "0409ef091c8b4fea7790c836526f6accc053ef5c2a84130804230d4f3e7ef9d8",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "pizza2_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "icecream",
+    "source": "images/icecream.gif",
+    "sha256": "343c5dc618c177fee28b99a61f5f8a012dda720636cfb752dc417a5d77a3589d",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "icecream_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "chicken",
+    "source": "images/chicken.gif",
+    "sha256": "4ce126c87833e43e4e0ad3a97017991cf840e9735be657d3a0e5edab7212022a",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "chicken_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "sparkle",
+    "source": "images/sparkle.gif",
+    "sha256": "0e702cb5ba3b35fc9b8bf376ca1ecc4801df6cf31b777958910e6cd66eccfefe",
+    "cols": 14,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "tankbackdrop1",
+    "source": "images/tankbackdrop1.gif",
+    "sha256": "ae2debf8c6bea563ca745d04ed6596db7b555d711be146f64196cebdedbf494f",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "tankbackdrops_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "tankbackdrop2",
+    "source": "images/tankbackdrop2.gif",
+    "sha256": "8589dfcbaa18400f4d7fc1088d3a5b008d06effe024951a1d410acbed56c2062",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "tankbackdrops_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "tankbackdrop3",
+    "source": "images/tankbackdrop3.gif",
+    "sha256": "9e6f3bd671d473df6797409955ae15e2096aef4670ab6089905ab8b6140db812",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "tankbackdrops_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "tankbackdrop4",
+    "source": "images/tankbackdrop4.gif",
+    "sha256": "0f1b6be3987dbdf18f220df4814bc972e1219bb393ac455237194243adee1c71",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "tankbackdrops_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "tankbackdrop5",
+    "source": "images/tankbackdrop5.gif",
+    "sha256": "56bd233e9abc0cedaf9af8ed1c7c4abccf1f28be2901c497e8b9762ef09f55bf",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "tankbackdrops_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "tankbackdrop6",
+    "source": "images/tankbackdrop6.gif",
+    "sha256": "a5b6927c25db2264e73ec366ec9ad556199cace7c2491205b0d3496b10130bc1",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "tankbackdrops_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "healthbar",
+    "source": "images/healthbar.gif",
+    "sha256": "3116e7386f2f6b2345a9103bd4b21ce2eced520b2507ffd2e9870fc2f58717e8",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "healthbar_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "healthbartube",
+    "source": "images/healthbartube.gif",
+    "sha256": "74327984140b8b3114171d3ba826da496684078943b552eb9ad5ac6b8f99f1d1",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "healthbartube_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "helpshell",
+    "source": "images/helpshell.gif",
+    "sha256": "01b9d0c6d96a8fcd30784ed73149e83e6c455a672981685e5786c658ec49376a",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "helpshell_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "storeshell",
+    "source": "images/storeshell.gif",
+    "sha256": "1fd524cb6710ddd069fa9bc5562c8b592572a85df73b6b3a0b375ac711c626f2",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "storeshell_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "bonusbuttonoverlay",
+    "source": "images/bonusbuttonoverlay.gif",
+    "sha256": "831e22d5a591847fd8bb33654a30ceaba306289ef40525b84a3566af314c47d8",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "bonusbuttonoverlay_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "fatbutton",
+    "source": "images/fatbutton.gif",
+    "sha256": "ca3da3df5fb4ba4b3400a2e526051a6a64166fd5077406fcf6b7b73307e9c9ca",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "fatbutton_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "eggbrink",
+    "source": "images/eggbrink.jpg",
+    "sha256": "caee0f5a25f7cb4e5cf6cdc526a8c9fb2db57716b68c9b6c6b49a9e5e65057e4",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "eggbonus_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "eggnostradamus",
+    "source": "images/eggnostradamus.jpg",
+    "sha256": "7d088d896a1f71d33b0e85d2ba46f84d53ef916da8f8434ae73953a2293a1ca2",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "eggbonus_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "eggstanley",
+    "source": "images/eggstanley.jpg",
+    "sha256": "052f6a8e84daeebc6ae85aef3a4c1a7353f941dc6f141b6d17be9c517bb03b0f",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "eggbonus_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "eggwalter",
+    "source": "images/eggwalter.jpg",
+    "sha256": "8882158815765727914d49e2b7987c4a57348bb58c88fae5f7f49537a2617dbd",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "eggbonus_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "petlimitegg",
+    "source": "images/petlimitegg.gif",
+    "sha256": "2799c688e51cb64676da14959ae16308eb33c01c8056a4f931ef4d6f8324004f",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "petlimitegg_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "bonusaward",
+    "source": "images/bonusaward.gif",
+    "sha256": "2d6397d071ef19c8c4ef232cee4d5c33cad908507f64844c7a88fd58b2d6fa14",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "bonusaward_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "bonusaward2",
+    "source": "images/bonusaward2.gif",
+    "sha256": "b017db8ba3243ab6ca74a80b8573d2f29321103946673352f609f48e2ea20511",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "bonusaward2_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "aabeam",
+    "source": "images/aabeam.jpg",
+    "sha256": "194a5eaa18131fad15a7a824de09dde1c476365b6e61544d05e8e329668fc4ed",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "aabeam_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "aaglow",
+    "source": "images/aaglow.jpg",
+    "sha256": "1a65023e23a7dc0af6d4e863deb12fc4ac4153aaed66801176970427c6bf6ec7",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "aaglow_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "aatop1",
+    "source": "images/aatop1.jpg",
+    "sha256": "1e2ecb116110f7dc3bc85e349ad89a361c1c47824f72e3e99143b445e3df3939",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "aatop_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "aatop2",
+    "source": "images/aatop2.jpg",
+    "sha256": "ab002c60968e1be465c625d3d405de1535aa220ffb893ee01effdcd41965670d",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "aatop_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "aabottom",
+    "source": "images/aabottom.jpg",
+    "sha256": "a586202f7eb3c370ab2c239596cddac40ad5d92594144ecb9565fed63982b5f7",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "aabottom_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "sparks",
+    "source": "images/sparks.gif",
+    "sha256": "e605abe3be283ebc244b1c0742a226a9f5608c431f341189357bb61f6c749140",
+    "cols": 5,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "energyball",
+    "source": "images/energyball.gif",
+    "sha256": "aaa2fc9d501798e243f0c5a1390f5e9cb4f05e0cf88ee447a847f064039be04c",
+    "cols": 6,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "chomp",
+    "source": "images/Chomp.gif",
+    "sha256": "12f248de790c0f25c1f3b169ba14161743eaaf487e221bc02bc65ee9be2fd68f",
+    "cols": 5,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "chomp_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "lasers",
+    "source": "images/lasers.gif",
+    "sha256": "7676f844015961d2ef15a618844011ebd0533a088a43fc72c7c65fbfb0548f76",
+    "cols": 10,
+    "rows": 6,
+    "gridSource": "manifest",
+    "mask": "_lasers",
+    "alphaMode": "full"
+  },
+  {
+    "name": "bubbles",
+    "source": "images/bubbles.gif",
+    "sha256": "2e46f00381577d101c6f85da4b06a6f64a45a15ac87a6c28dfed5fbd6de17d56",
+    "cols": 5,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "money",
+    "source": "images/money.gif",
+    "sha256": "76aab60f58567dab30dff15ad6124e47cbcf9b1a19ba317b3c617fb8148b2501",
+    "cols": 10,
+    "rows": 6,
+    "gridSource": "manifest",
+    "mask": "money_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "pearl",
+    "source": "images/pearl.gif",
+    "sha256": "a68ba1529c315f264629adf849bc099be38ce4440aed3fbb9e63b1f948f3b90d",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "pearl_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "miscitems",
+    "source": "images/miscitems.gif",
+    "sha256": "ac7f2ffdef612ff16706894da40d4e7e131280dbabe7339558e70d0eb9e02f7d",
+    "cols": 3,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "miscitems_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "shells",
+    "source": "images/shells.gif",
+    "sha256": "484aa7923f294996675fa2e5a073751c999a703b5f23b7ce6e8175924dd78bdb",
+    "cols": 20,
+    "rows": 4,
+    "gridSource": "manifest",
+    "mask": "shells_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "bag",
+    "source": "images/bag.gif",
+    "sha256": "e31c63df99b098c7f4cb0d0ba72c2b0341e4635c1678554aa35341f58eb780b5",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "bag_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "food",
+    "source": "images/food.gif",
+    "sha256": "e4a8e32a5f0f9c997988c39d096a9bc14b0443d1f715c873f462b933cc8411dd",
+    "cols": 10,
+    "rows": 5,
+    "gridSource": "manifest",
+    "mask": "_food",
+    "alphaMode": "full"
+  },
+  {
+    "name": "balls",
+    "source": "images/balls.gif",
+    "sha256": "e65f0cb3a1282509b25844d276dfdf536bc80f6ee7809ce24c9fec39dba1a011",
+    "cols": 10,
+    "rows": 4,
+    "gridSource": "manifest",
+    "mask": "_balls",
+    "alphaMode": "full"
+  },
+  {
+    "name": "meryllipps",
+    "source": "images/Meryllipps.gif",
+    "sha256": "2bfc660fa13c83307f95178bba304feda238a26e25dadd578bc14c4d408a1016",
+    "cols": 3,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "merylblink",
+    "source": "images/Merylblink.gif",
+    "sha256": "2c429d955e0e6a93e5690dfb9ff566704d5c3e01897d37b9bcd76b1b226819b7",
+    "cols": 3,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "tailflop",
+    "source": "images/tailflop.gif",
+    "sha256": "ce3ea4d5c84da65ce78982d50b9e3d5e6f881fb1a658beeb708d5e19c10db0bf",
+    "cols": 8,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "tailflop_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "crosshair",
+    "source": "images/crosshair.gif",
+    "sha256": "7477875115378637c5134cfc9e20b3bb4952768a4f58a7a56a6dc1e4153be6d1",
+    "cols": 5,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "hatchanimation",
+    "source": "images/HatchANIMATION.gif",
+    "sha256": "524857df04b91be1b7f88ec0985de21d884f8529b24073ccc73eb7151eb3f726",
+    "cols": 3,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_hatchanimation",
+    "alphaMode": "full"
+  },
+  {
+    "name": "trophybutts",
+    "source": "images/TrophyButts.gif",
+    "sha256": "fd81809b490b4970978969700020968a80b09fc78a210d91bc00aea170a195bb",
+    "cols": 6,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_trophybutts",
+    "alphaMode": "full"
+  },
+  {
+    "name": "explosion",
+    "source": "images/explosion.gif",
+    "sha256": "e54502911822329170af4110b2f4787945a36f957b44d32883962f0dcca8ae55",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_explosion",
+    "alphaMode": "full"
+  },
+  {
+    "name": "explosionsmall",
+    "source": "images/explosionsmall.gif",
+    "sha256": "c3650fb49fccf290dc745137e70f862a24c52ae40935a19579efefb2f3f5fd83",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_explosionsmall",
+    "alphaMode": "full"
+  },
+  {
+    "name": "explosiontiny",
+    "source": "images/explosiontiny.gif",
+    "sha256": "8c7491d8a49695804b5b8e085a0627494129b2e8b4e54ad1372eeebfef56ed22",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_explosiontiny",
+    "alphaMode": "full"
+  },
+  {
+    "name": "smoketiny",
+    "source": "images/smoketiny.gif",
+    "sha256": "2acb808bf177dc186d07249a89c869deb61df49aad2b8870a2bd53ae98509adf",
+    "cols": 20,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_smoketiny",
+    "alphaMode": "full"
+  },
+  {
+    "name": "smokesmall",
+    "source": "images/smokesmall.gif",
+    "sha256": "a3357055628cb099056d40d1cbd5aa8f74538241dd206c8cef08e45f764ea8bb",
+    "cols": 20,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "smokesmall_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "smokemissile",
+    "source": "images/smokemissile.gif",
+    "sha256": "964ea43fc7d338e3c5944a260c759f1f40006b2f5f4ad383fd3196f1acf07bd6",
+    "cols": 20,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_smokemissile",
+    "alphaMode": "full"
+  },
+  {
+    "name": "warphole",
+    "source": "images/warphole.gif",
+    "sha256": "669724a8f634d793a5759e70824b174a92ce9f3ad63808c736627b50bd10c7c3",
+    "cols": 17,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_warphole",
+    "alphaMode": "full"
+  },
+  {
+    "name": "warpglow",
+    "source": "images/warpglow.gif",
+    "sha256": "2c809dfea0ca426b2268d67e39681c6e3c90eca56bdbe5bfb2c4ceb76328803d",
+    "cols": 17,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_warpglow",
+    "alphaMode": "full"
+  },
+  {
+    "name": "eggpieces",
+    "source": "images/EggPieces.gif",
+    "sha256": "267018919f8901f1b9c1e28f6f0b4c4eba4587b91b454c0f1cab0960bf7b6dd5",
+    "cols": 3,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_eggpieces",
+    "alphaMode": "full"
+  },
+  {
+    "name": "eggshards",
+    "source": "images/eggshards.gif",
+    "sha256": "b3f236096fce225c40a1ddf38b9f44130557096bf9451954c790504eae77b849",
+    "cols": 8,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_eggshards",
+    "alphaMode": "full"
+  },
+  {
+    "name": "eggcrack1",
+    "source": "images/EggCrack1.gif",
+    "sha256": "cb2a6ca5a9fa07293180dfd294624311faa09d79b5107d76de5c60a6a89085ac",
+    "cols": 13,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_eggcrack1",
+    "alphaMode": "full"
+  },
+  {
+    "name": "eggcrack2",
+    "source": "images/EggCrack2.gif",
+    "sha256": "0bb8aacc2df52bf3c436b9557f3fbec177dbf0c126adefa90294662e35de6ba5",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_eggcrack2",
+    "alphaMode": "full"
+  },
+  {
+    "name": "bubbulator",
+    "source": "images/bubbulator.jpg",
+    "sha256": "c6c5cccd0732cf10ed183b5193b655a04e8ec84df81c7a534af46d99884455f6",
+    "cols": 1,
+    "rows": 20,
+    "gridSource": "manifest",
+    "mask": "bubbulator_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "storeaquariums",
+    "source": "images/StoreAquariums.jpg",
+    "sha256": "fbd6cdb5ae25f9f0f36ee787a6990d35187ca842f988be55840cc1ee89000bad",
+    "cols": 6,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "waveside",
+    "source": "images/waveside.gif",
+    "sha256": "dfd2d2383fcbdfdc1e93a345df00f5de4a9e02f4b9c044edf1d0f0847b406f3d",
+    "cols": 1,
+    "rows": 12,
+    "gridSource": "manifest",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "wavecenter",
+    "source": "images/wavecenter.gif",
+    "sha256": "66a4d89f4d064840764e73d7387b2d1b627939c5032ed6e235628c756b6a89fb",
+    "cols": 1,
+    "rows": 12,
+    "gridSource": "manifest",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "lazergunz",
+    "source": "images/LazerGunz.gif",
+    "sha256": "314759da9cb09b793856b2d1a9d786ea29d06c8c098a723348c6e1ff01f48b8a",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_lazergunz",
+    "alphaMode": "full"
+  },
+  {
+    "name": "missile",
+    "source": "images/missile.gif",
+    "sha256": "abae90e886f0481268856864b2defa6b4cacd6fc26cd9d0632c0b2737d1546b5",
+    "cols": 16,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_missile",
+    "alphaMode": "full"
+  },
+  {
+    "name": "aquarium1",
+    "source": "images/aquarium1.jpg",
+    "sha256": "d64631f62fdfbc71129bdf7a9a614843145790268ecf311b9f7ab8357881021f",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "aquarium2",
+    "source": "images/aquarium2.jpg",
+    "sha256": "094d873c5b74862b1faf7f6858d286d425cd02fb298f2e68a4fde4768ffa6912",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "aquarium3",
+    "source": "images/aquarium3.jpg",
+    "sha256": "934c6f8654701951224f7e1e3c392be2897b2a48f6754c41d8ae86a813ffe9c8",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "aquarium4",
+    "source": "images/aquarium4.jpg",
+    "sha256": "7250d1b810fa3c067b44ea32617899e1418473c4392f3be843021816773f0337",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "aquarium5",
+    "source": "images/Aquarium5.jpg",
+    "sha256": "b6b7023b296d67ada9473da3cbb9c2a36075d6af48a657e8554c3e9117349333",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "aquarium6",
+    "source": "images/aquarium6.jpg",
+    "sha256": "eb62f40f71bb23c54e26f163f30f035bfd21926a08836c0ab116f08a16b3163e",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "smallturn",
+    "source": "images/smallturn.gif",
+    "sha256": "d654b14667e61bb049812d8497d06cb64b3513c0f7f7261ee4dc43c3f47d3148",
+    "cols": 10,
+    "rows": 5,
+    "gridSource": "visual inspection",
+    "mask": "smallturn_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "hungryturn",
+    "source": "images/hungryturn.gif",
+    "sha256": "97082b2c64327873575d1d233815ada61325be3e5ba8107bb4d03843f04e3df3",
+    "cols": 10,
+    "rows": 5,
+    "gridSource": "visual inspection",
+    "mask": "_hungryturn",
+    "alphaMode": "full"
+  },
+  {
+    "name": "hungryeat",
+    "source": "images/hungryeat.gif",
+    "sha256": "49da797f34f09e33523fe2580d0532da612d3867c1f90a893f50e2d31f6f23cd",
+    "cols": 10,
+    "rows": 5,
+    "gridSource": "visual inspection",
+    "mask": "hungryeat_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "guppy_turn1",
+    "source": "images/guppy_turn1.gif",
+    "sha256": "ddd340ad3fba9ab8f73dbe3e5bf8907ef7bceb64fccca776e1c3b9399de5b0a3",
+    "cols": 10,
+    "rows": 3,
+    "gridSource": "visual inspection",
+    "mask": "_guppy_turn1",
+    "alphaMode": "full"
+  },
+  {
+    "name": "guppy_turn2",
+    "source": "images/guppy_turn2.gif",
+    "sha256": "b7dfcc77e1fde8c34175b8966d3c9892505d5e27fd515c5cadbbefc5ddaca5c9",
+    "cols": 10,
+    "rows": 3,
+    "gridSource": "visual inspection",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "guppy_turn3",
+    "source": "images/guppy_turn3.gif",
+    "sha256": "56986ae9c209027fcc50d208f9ceebc6cfe50e54e866ddb5499cc7f7e809db42",
+    "cols": 10,
+    "rows": 3,
+    "gridSource": "visual inspection",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "smalleat",
+    "source": "images/smalleat.gif",
+    "sha256": "1fdcd6dbeaa9d1a02604857aef13b528b8ea5e675f30b246604c92c87a49dbc8",
+    "cols": 10,
+    "rows": 5,
+    "gridSource": "visual inspection",
+    "mask": "smalleat_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "smalldie",
+    "source": "images/smalldie.gif",
+    "sha256": "970ceef54d579ebb12c60f56c0f00f6f90e3bc3534eb71bd5d1309e8cb09efb4",
+    "cols": 10,
+    "rows": 5,
+    "gridSource": "visual inspection",
+    "mask": "_smalldie",
+    "alphaMode": "full"
+  },
+  {
+    "name": "hungryswim",
+    "source": "images/hungryswim.gif",
+    "sha256": "a4732c4b3c761df8312735a2200711712c941097718c6727631225341f6f7bff",
+    "cols": 10,
+    "rows": 5,
+    "gridSource": "manifest",
+    "mask": "_hungryswim",
+    "alphaMode": "full"
+  },
+  {
+    "name": "hungrybreeder",
+    "source": "images/hungrybreeder.gif",
+    "sha256": "9450e51a6ebd032e579fd7b2e9c49e99de7e73a7bf3d4593c487844e555d9c44",
+    "cols": 10,
+    "rows": 12,
+    "gridSource": "visual inspection",
+    "mask": "_hungrybreeder",
+    "alphaMode": "full"
+  },
+  {
+    "name": "guppy_eat1",
+    "source": "images/guppy_eat1.gif",
+    "sha256": "31b1ebf8906fd83261bf0b8e097aada6989bed6b4ef5b02705565fc6be5bcf06",
+    "cols": 10,
+    "rows": 3,
+    "gridSource": "visual inspection",
+    "mask": "_guppy_eat1",
+    "alphaMode": "full"
+  },
+  {
+    "name": "guppy_eat2",
+    "source": "images/guppy_eat2.gif",
+    "sha256": "4d745c531fcf54b742f25aa00e202a3083c3613bd9d441e9809dcd61afd30002",
+    "cols": 10,
+    "rows": 3,
+    "gridSource": "visual inspection",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "guppy_eat3",
+    "source": "images/guppy_eat3.gif",
+    "sha256": "1376f9b94fa0f278df4ac88e0d75b138a79ba899fe1d3facc0b4710064b44888",
+    "cols": 10,
+    "rows": 3,
+    "gridSource": "visual inspection",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "guppy_swim1",
+    "source": "images/guppy_swim1.gif",
+    "sha256": "ec34d42ac6959e25b27377a4b149173fa0f88f100318d61b2110a5bb31327b6c",
+    "cols": 10,
+    "rows": 3,
+    "gridSource": "visual inspection",
+    "mask": "_guppy_swim1",
+    "alphaMode": "full"
+  },
+  {
+    "name": "guppy_swim2",
+    "source": "images/guppy_swim2.gif",
+    "sha256": "1613cc7ca6468419045d2339e3432449c6e897383da1ab00ab10767a27b6ad4b",
+    "cols": 10,
+    "rows": 3,
+    "gridSource": "visual inspection",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "guppy_swim3",
+    "source": "images/guppy_swim3.gif",
+    "sha256": "264533fa21b38b5dba8bae5a443e1795e08577f9f3c7aca53f37ae8b804c633e",
+    "cols": 10,
+    "rows": 3,
+    "gridSource": "visual inspection",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "simcarnivore",
+    "source": "images/simcarnivore.gif",
+    "sha256": "710e282b2bffffb703a6fefa55171675448c2a091610301dac5db191b3ce0866",
+    "cols": 10,
+    "rows": 12,
+    "gridSource": "visual inspection",
+    "mask": "_simcarnivore",
+    "alphaMode": "full"
+  },
+  {
+    "name": "tanklighting",
+    "source": "images/tanklighting.gif",
+    "sha256": "a26a63132a1f291dbfdca816bbff4815d599744d784e8ccb81563be983a3e4b4",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "sylv",
+    "source": "images/sylv.gif",
+    "sha256": "8751de8e5069ff3254ead00dc71979a12c142327c133029a2ff291c65872bd26",
+    "cols": 10,
+    "rows": 2,
+    "gridSource": "manifest",
+    "mask": "_sylv",
+    "alphaMode": "full"
+  },
+  {
+    "name": "balrog",
+    "source": "images/balrog.gif",
+    "sha256": "a11f000d409c2faed6817cd5f593e63b66966a38529da424895f089ce5d35aad",
+    "cols": 10,
+    "rows": 2,
+    "gridSource": "manifest",
+    "mask": "_balrog",
+    "alphaMode": "full"
+  },
+  {
+    "name": "gus",
+    "source": "images/gus.gif",
+    "sha256": "3bfa24b78bfaf3cb47c4a93e219b123fa3cad5d43defee2bc3f49220f40ca7dd",
+    "cols": 10,
+    "rows": 3,
+    "gridSource": "manifest",
+    "mask": "_gus",
+    "alphaMode": "full"
+  },
+  {
+    "name": "destructor",
+    "source": "images/destructor.gif",
+    "sha256": "23ec0550cce2e04d1e448b8e2fbef4298bd4ad1d0ca7f3e68078e9cf0c7142c1",
+    "cols": 10,
+    "rows": 2,
+    "gridSource": "manifest",
+    "mask": "_destructor",
+    "alphaMode": "full"
+  },
+  {
+    "name": "ulysses",
+    "source": "images/ulysses.gif",
+    "sha256": "7ee392393415ece63bb130ebe34247f337fd8b6957de8e7eae2543bf8a6d39d7",
+    "cols": 10,
+    "rows": 3,
+    "gridSource": "manifest",
+    "mask": "_ulysses",
+    "alphaMode": "full"
+  },
+  {
+    "name": "psychosquid",
+    "source": "images/psychosquid.gif",
+    "sha256": "c77269e78cb10979cb57db6c70ebccc4d673cc8f260c0c3155cef32873d8e2ba",
+    "cols": 10,
+    "rows": 5,
+    "gridSource": "manifest",
+    "mask": "_psychosquid",
+    "alphaMode": "full"
+  },
+  {
+    "name": "bilaterus",
+    "source": "images/bilaterus.gif",
+    "sha256": "993aa5589a6b530975113c35f078f751638c4234b9b4cde3a1c184af79648ac2",
+    "cols": 10,
+    "rows": 8,
+    "gridSource": "manifest",
+    "mask": "_bilaterus",
+    "alphaMode": "full"
+  },
+  {
+    "name": "smallsylv",
+    "source": "images/smallsylv.gif",
+    "sha256": "2fb56d2fd96c18b21f0bc0c7ade54b1305b4e89f0ac31f7fd23be1544f149bfe",
+    "cols": 10,
+    "rows": 2,
+    "gridSource": "manifest",
+    "mask": "_smallsylv",
+    "alphaMode": "full"
+  },
+  {
+    "name": "boss",
+    "source": "images/boss.gif",
+    "sha256": "2a57105525b4e2b4b07b00d23a7d78fd18ea630c260175fc58fb0e6376349be6",
+    "cols": 10,
+    "rows": 2,
+    "gridSource": "manifest",
+    "mask": "_boss",
+    "alphaMode": "full"
+  },
+  {
+    "name": "halo",
+    "source": "images/halo.gif",
+    "sha256": "74dc83a0ebb549ef7060f967fd218cd086dd49b51737ca8ca3c24b765640bf46",
+    "cols": 10,
+    "rows": 2,
+    "gridSource": "manifest",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "gumbolight",
+    "source": "images/gumbolight.gif",
+    "sha256": "1fac59fae62e30961204fd4398c9cfbdbde1c06598c94d968d6064f8442005e3",
+    "cols": 10,
+    "rows": 2,
+    "gridSource": "manifest",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "ampcharge",
+    "source": "images/ampcharge.gif",
+    "sha256": "b50861bd24ddb3f378e8c937bc25718990ef820e5f92915ec654a6ad382502c2",
+    "cols": 10,
+    "rows": 2,
+    "gridSource": "manifest",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "nikotower",
+    "source": "images/Nikotower.gif",
+    "sha256": "e374b901ac5f07678ece6f4ca1154baf16e41bc696299535174db52fe572a977",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": "_nikotower",
+    "alphaMode": "full"
+  },
+  {
+    "name": "stinky",
+    "source": "images/stinky.gif",
+    "sha256": "d09bd336a0c569c56f5317c327177fbc87cec93a818c8038d6c63ff30e3793de",
+    "cols": 10,
+    "rows": 3,
+    "gridSource": "manifest",
+    "mask": "_stinky",
+    "alphaMode": "full"
+  },
+  {
+    "name": "niko",
+    "source": "images/niko.gif",
+    "sha256": "d23a8763d8a07cd6104e0d4c32311645d0df8216c39d22729677af4196a0df30",
+    "cols": 10,
+    "rows": 3,
+    "gridSource": "manifest",
+    "mask": "_niko",
+    "alphaMode": "full"
+  },
+  {
+    "name": "itchy",
+    "source": "images/itchy.gif",
+    "sha256": "6ee5113d326cf480f51391f232643647e365fba4b712757e4ce2a917c5afa85e",
+    "cols": 10,
+    "rows": 4,
+    "gridSource": "manifest",
+    "mask": "_itchy",
+    "alphaMode": "full"
+  },
+  {
+    "name": "prego",
+    "source": "images/prego.gif",
+    "sha256": "8564c50c1ffc27ea39f6f39eae4eaef56b310bf2e31f6fccfe195899ee3edcf1",
+    "cols": 10,
+    "rows": 4,
+    "gridSource": "manifest",
+    "mask": "_prego",
+    "alphaMode": "full"
+  },
+  {
+    "name": "zorf",
+    "source": "images/zorf.gif",
+    "sha256": "449d9b658d4f4c57382ed08d02a21ae82fc25c69472a46213d7ce07ab0ff21ba",
+    "cols": 10,
+    "rows": 3,
+    "gridSource": "manifest",
+    "mask": "_zorf",
+    "alphaMode": "full"
+  },
+  {
+    "name": "clyde",
+    "source": "images/clyde.gif",
+    "sha256": "ab0ca8cfff83a6e79eec08cdc657682b552181e18ad8a258623f1dd5bdc5212d",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_clyde",
+    "alphaMode": "full"
+  },
+  {
+    "name": "vert",
+    "source": "images/vert.gif",
+    "sha256": "20a9c9a1be95bf689aa62d365ee194d8413ae385d2a41e1d180255d8385bfcaf",
+    "cols": 10,
+    "rows": 2,
+    "gridSource": "manifest",
+    "mask": "_vert",
+    "alphaMode": "full"
+  },
+  {
+    "name": "rufus",
+    "source": "images/rufus.gif",
+    "sha256": "b519c49295a5202d1cc7a0a6f0b360f382ecf54f42ddc69447f1390cf3da0823",
+    "cols": 10,
+    "rows": 2,
+    "gridSource": "manifest",
+    "mask": "_rufus",
+    "alphaMode": "full"
+  },
+  {
+    "name": "meryl",
+    "source": "images/meryl.gif",
+    "sha256": "9ac220e7eb3ab67cd4ebf54fbd7af54686ae015edfa6f093c3d19d0bd9a05d93",
+    "cols": 10,
+    "rows": 4,
+    "gridSource": "manifest",
+    "mask": "_meryl",
+    "alphaMode": "full"
+  },
+  {
+    "name": "wadsworth",
+    "source": "images/wadsworth.gif",
+    "sha256": "e1eda6d0558160d89853cf172f16fdb1ca2b6817597b049d13fac727b2c56d55",
+    "cols": 10,
+    "rows": 3,
+    "gridSource": "manifest",
+    "mask": "_wadsworth",
+    "alphaMode": "full"
+  },
+  {
+    "name": "seymour",
+    "source": "images/seymour.gif",
+    "sha256": "b4f3255c4aa75cd38560448ac03d9b81a01ed4dc98669bc6c40be74c1e6d828d",
+    "cols": 10,
+    "rows": 2,
+    "gridSource": "manifest",
+    "mask": "_seymour",
+    "alphaMode": "full"
+  },
+  {
+    "name": "shrapnel",
+    "source": "images/shrapnel.gif",
+    "sha256": "9580c3771fb010eafbd998363a88855fd79e6a771e8e5709db2b6235007442e4",
+    "cols": 10,
+    "rows": 2,
+    "gridSource": "manifest",
+    "mask": "_shrapnel",
+    "alphaMode": "full"
+  },
+  {
+    "name": "gumbo",
+    "source": "images/gumbo.gif",
+    "sha256": "9713e4295fca61ad7f36a427ed2f1c22c94fb4bf53751697020b51bf9b49529e",
+    "cols": 10,
+    "rows": 2,
+    "gridSource": "manifest",
+    "mask": "_gumbo",
+    "alphaMode": "full"
+  },
+  {
+    "name": "blip",
+    "source": "images/blip.gif",
+    "sha256": "1a032868acc8372ad105208e3058b1ab4ab569e7bbe2747aee12aa357399ac41",
+    "cols": 10,
+    "rows": 2,
+    "gridSource": "manifest",
+    "mask": "_blip",
+    "alphaMode": "full"
+  },
+  {
+    "name": "rhubarb",
+    "source": "images/rhubarb.gif",
+    "sha256": "be2a4d37353031878226224863f05440e58990e1d84669f26daa49bd7b9728e5",
+    "cols": 10,
+    "rows": 2,
+    "gridSource": "manifest",
+    "mask": "_rhubarb",
+    "alphaMode": "full"
+  },
+  {
+    "name": "nimbus",
+    "source": "images/nimbus.gif",
+    "sha256": "983d8545845dc12db18624da17f29a26003b39c25f1b1106e4234c659b2f609a",
+    "cols": 10,
+    "rows": 2,
+    "gridSource": "manifest",
+    "mask": "_nimbus",
+    "alphaMode": "full"
+  },
+  {
+    "name": "amp",
+    "source": "images/amp.gif",
+    "sha256": "5552b7e99e08d19a6f4185c04a8438f75c11c0d161fba87b2d0cd7bb96491867",
+    "cols": 10,
+    "rows": 2,
+    "gridSource": "manifest",
+    "mask": "_amp",
+    "alphaMode": "full"
+  },
+  {
+    "name": "gash",
+    "source": "images/gash.gif",
+    "sha256": "7df77596f748ae4ac5569dd0b012962d504a197d3532c879c433f73692707278",
+    "cols": 10,
+    "rows": 3,
+    "gridSource": "manifest",
+    "mask": "_gash",
+    "alphaMode": "full"
+  },
+  {
+    "name": "angie",
+    "source": "images/angie.gif",
+    "sha256": "2fe12d0be43cee156164c503359eec4ef9561b6ae870a3a7209827c2b1765ccd",
+    "cols": 10,
+    "rows": 2,
+    "gridSource": "manifest",
+    "mask": "_angie",
+    "alphaMode": "full"
+  },
+  {
+    "name": "presto",
+    "source": "images/presto.gif",
+    "sha256": "97ab9f3ccae27b3c349f6b3bcda52df737571833e499ab56ae8d2e89166bab42",
+    "cols": 10,
+    "rows": 3,
+    "gridSource": "manifest",
+    "mask": "_presto",
+    "alphaMode": "full"
+  },
+  {
+    "name": "brink",
+    "source": "images/brink.gif",
+    "sha256": "d069c41d1d080d96469762cd5802b5b30eeb29340c1780c539bb47dc9a5b4beb",
+    "cols": 10,
+    "rows": 2,
+    "gridSource": "manifest",
+    "mask": "_brink",
+    "alphaMode": "full"
+  },
+  {
+    "name": "nostradamus",
+    "source": "images/nostradamus.gif",
+    "sha256": "408435090a7b4ba99339851426ee725b566955488af5ce3d40a84fc28831eeb2",
+    "cols": 10,
+    "rows": 2,
+    "gridSource": "manifest",
+    "mask": "_nostradamus",
+    "alphaMode": "full"
+  },
+  {
+    "name": "stanley",
+    "source": "images/stanley.gif",
+    "sha256": "f3837c52490e637521d073070908c642877cc7a3bf972bd518a23792afca22e3",
+    "cols": 10,
+    "rows": 6,
+    "gridSource": "manifest",
+    "mask": "_stanley",
+    "alphaMode": "full"
+  },
+  {
+    "name": "walter",
+    "source": "images/walter.gif",
+    "sha256": "dbba2b008eac3c653425b6975f0cce9dc9ceebe9d080325b11442cda8b8cc218",
+    "cols": 10,
+    "rows": 3,
+    "gridSource": "manifest",
+    "mask": "_walter",
+    "alphaMode": "full"
+  },
+  {
+    "name": "smallswim",
+    "source": "images/smallswim.gif",
+    "sha256": "ce9be1146f10b83ccb5f17a6f1037a0dcedfc5a7405f02f28ec0e712553a676b",
+    "cols": 10,
+    "rows": 5,
+    "gridSource": "manifest",
+    "mask": "smallswim_",
+    "alphaMode": "full"
+  },
+  {
+    "name": "grubgrubber",
+    "source": "images/grubgrubber.gif",
+    "sha256": "1a6da653615a466a3c3eeb0cbeb4a0d43a8e2b1d9e78a74ae43bd0ce2ec4f027",
+    "cols": 10,
+    "rows": 5,
+    "gridSource": "manifest",
+    "mask": "_grubgrubber",
+    "alphaMode": "full"
+  },
+  {
+    "name": "starcatcher",
+    "source": "images/starcatcher.gif",
+    "sha256": "bda5739513b9ff0929658bfad6c1c92d99a20a0bdd6c0cc681f39b75b6df88ea",
+    "cols": 10,
+    "rows": 3,
+    "gridSource": "manifest",
+    "mask": "_starcatcher",
+    "alphaMode": "full"
+  },
+  {
+    "name": "gekko",
+    "source": "images/gekko.gif",
+    "sha256": "6446c6daa0f129c7cde3f1a80064f05722106290f87a083842b225a97c203009",
+    "cols": 10,
+    "rows": 7,
+    "gridSource": "manifest",
+    "mask": "_gekko",
+    "alphaMode": "full"
+  },
+  {
+    "name": "breeder",
+    "source": "images/breeder.gif",
+    "sha256": "fe820eb6420511292d7501bbcd71ce993c4c58d8b8c1b699f45606882b1566b0",
+    "cols": 10,
+    "rows": 9,
+    "gridSource": "manifest",
+    "mask": "_breeder",
+    "alphaMode": "full"
+  },
+  {
+    "name": "ultravore",
+    "source": "images/ultravore.gif",
+    "sha256": "e9ab434b757df1da74439277aa754fee5f92221efdcabff3ff6a4a4e18fd2136",
+    "cols": 10,
+    "rows": 4,
+    "gridSource": "manifest",
+    "mask": "_ultravore",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_stinky",
+    "source": "images/scl_stinky.gif",
+    "sha256": "037ead2c268d023a0a0cc1db510aa1c7c12aab28ea79da4f7a83581bc33119c6",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_stinky",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_niko",
+    "source": "images/scl_niko.gif",
+    "sha256": "c3b034dcadecded5e7d34fefd4e890a1c8916653a168b96e744e6ec70c408aba",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_niko",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_itchy",
+    "source": "images/scl_itchy.gif",
+    "sha256": "045c96fc76bdfd38c63a64209e02ed9f70f78a0728ae99989f4fabcc3d038ac1",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_itchy",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_prego",
+    "source": "images/scl_prego.gif",
+    "sha256": "7a05e1e18aa4fcf0dd8012cc7a3326d246eb6f1f31d9f4411e826e62273dfa6c",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_prego",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_zorf",
+    "source": "images/scl_zorf.gif",
+    "sha256": "7eb8a5f77d96896ffdd30e3ee4c606a296f770d59e1e53dd831de795e753d481",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_zorf",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_clyde",
+    "source": "images/scl_clyde.gif",
+    "sha256": "7d069ad20a02d2a9a65e9b492e4c90590131c0a360e73503d3fbcebd255a4b22",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_clyde",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_vert",
+    "source": "images/scl_vert.gif",
+    "sha256": "eb9367dc7f1e8a81f8ba2cf08d558962769127921b513b2dd43815c8686576c8",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_vert",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_rufus",
+    "source": "images/scl_rufus.gif",
+    "sha256": "f7573b8c524c75a941e82cbf46576bd76228568133ecd4d203c087718aa27134",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_rufus",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_meryl",
+    "source": "images/scl_meryl.gif",
+    "sha256": "e93395d2ae10d282e7fd2331818cc993f94920fad9a4645d3c997f19c627779c",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_meryl",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_wadsworth",
+    "source": "images/scl_wadsworth.gif",
+    "sha256": "a0e762f71fab035d5c809dc60307198e97dc5e5671162bab5f14b86fb4b30eec",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_wadsworth",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_seymour",
+    "source": "images/scl_seymour.gif",
+    "sha256": "5331e97080e320888a39995ab47fda37ae9080e15adb58bbb608ab669b84c7ea",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_seymour",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_shrapnel",
+    "source": "images/scl_shrapnel.gif",
+    "sha256": "84dac5090feb016d75148ebc1b6ea785b165684e0e51e37c50b10693367337d0",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_shrapnel",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_gumbo",
+    "source": "images/scl_gumbo.gif",
+    "sha256": "a782a08ee019637f6a3366532eedd37a7f85d2e5df161a33e5e6882f7ae7656a",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_gumbo",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_blip",
+    "source": "images/scl_blip.gif",
+    "sha256": "825b4b522810964c11e10ae02508b21aaa8b00eec493fa8381f563e4aafecb2c",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_blip",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_rhubarb",
+    "source": "images/scl_rhubarb.gif",
+    "sha256": "e7348375025f33a90a420db3212ed7a75b67be9afc78591958f964afe48b3391",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_rhubarb",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_nimbus",
+    "source": "images/scl_nimbus.gif",
+    "sha256": "cd9026591f882653598dad019b1c3cf9f4470b5a3e62f57f980cb338886dcd26",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_nimbus",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_amp",
+    "source": "images/scl_amp.gif",
+    "sha256": "453e16fc4612a1a73f29eff3c7ca49fc216ad62564e2258b8f00286a0068a0af",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_amp",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_gash",
+    "source": "images/scl_gash.gif",
+    "sha256": "319ddb8be3d8dff9785bf5842293bf73ae37af9beb105addb2033d07d29e3287",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_gash",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_angie",
+    "source": "images/scl_angie.gif",
+    "sha256": "9dccb85987c1007bc230825db71ffc1c71041c8728ce631c4a8877b15ab1c947",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_angie",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_presto",
+    "source": "images/scl_presto.gif",
+    "sha256": "411ce78414ea56d8e5ed76838b9c9656cbebff64741149f5957eeff0dad75422",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_presto",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_brink",
+    "source": "images/scl_brink.gif",
+    "sha256": "a518ab7ac45fb41fe9afdaaf034dc6c3cd0dbfe9933dd0741ed6267a6c1331a0",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_brink",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_nostradamus",
+    "source": "images/scl_nostradamus.gif",
+    "sha256": "eeb9a11ebb7a8f750935a23dcd0ae01ee0ad1c009a9cf46eba6f73cfd8124d6e",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_nostradamus",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_stanley",
+    "source": "images/scl_stanley.gif",
+    "sha256": "e71cd03d33b470b5c99db92659ade187510da8f52ce0f1ea275f4adc6ebdf1d2",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_stanley",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_walter",
+    "source": "images/scl_walter.gif",
+    "sha256": "1b5c02ac238b99400b30de31a56a180985bf60505b8d0b66bb3e4bc33df35821",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_walter",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_oscar",
+    "source": "images/scl_oscar.gif",
+    "sha256": "0bf6cf12a6d3275d67d2e5d2bf777f3562eaeaa0cf7c4055e8bed73bce477938",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_oscar",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_grubber",
+    "source": "images/scl_grubber.gif",
+    "sha256": "89589f88d4320067e3398af6e8ffe64df6fc92386f70bf9c9d9be2378a408119",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_grubber",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_starcatcher",
+    "source": "images/scl_starcatcher.gif",
+    "sha256": "9e4674c8ae1919ccf5b6c4c4d0f0585633718d2d48dbd5f466b3a8ded4f8370f",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_starcatcher",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_gekko",
+    "source": "images/scl_gekko.gif",
+    "sha256": "cc87658b745ecca8219ab774e195e8b871b2c15647f0ee158b922fb5a8d4f25a",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_gekko",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_breeder",
+    "source": "images/scl_breeder.gif",
+    "sha256": "900e177161bf03376a3a7b0482cbf991be267abb5b415a2ffaa93779a3c6087f",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_breeder",
+    "alphaMode": "full"
+  },
+  {
+    "name": "scl_ultra",
+    "source": "images/scl_ultra.gif",
+    "sha256": "ae845650245cc34bc7ce6d97104213beaf589f76b00a0511195e40de812fe98c",
+    "cols": 10,
+    "rows": 1,
+    "gridSource": "manifest",
+    "mask": "_scl_ultra",
+    "alphaMode": "full"
+  },
+  {
+    "name": "talkshow",
+    "source": "images/talkshow.jpg",
+    "sha256": "eb31a089fc41481d216e7954efd8758e5e4c832dde833ba097338e14a58a5c8f",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": null,
+    "alphaMode": "none"
+  },
+  {
+    "name": "nebula1",
+    "source": "images/nebula1.jpg",
+    "sha256": "182270eb0a3d1a668ecdd11c6106f55dc87aef753e4e66424090115f51eab4a8",
+    "cols": 1,
+    "rows": 1,
+    "gridSource": "whole-image default",
+    "mask": null,
+    "alphaMode": "none"
+  }
+]
