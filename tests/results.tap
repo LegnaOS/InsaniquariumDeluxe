@@ -1,0 +1,100 @@
+TAP version 13
+# Subtest: default configuration is valid
+ok 1 - default configuration is valid
+  ---
+  duration_ms: 0.939041
+  type: 'test'
+  ...
+# Subtest: invalid reference rejected
+ok 2 - invalid reference rejected
+  ---
+  duration_ms: 0.888583
+  type: 'test'
+  ...
+# Subtest: invalid numeric values rejected
+ok 3 - invalid numeric values rejected
+  ---
+  duration_ms: 0.091959
+  type: 'test'
+  ...
+# Subtest: duplicate IDs rejected
+ok 4 - duplicate IDs rejected
+  ---
+  duration_ms: 0.082541
+  type: 'test'
+  ...
+# Subtest: shop purchase costs coins and adds fish
+ok 5 - shop purchase costs coins and adds fish
+  ---
+  duration_ms: 0.192583
+  type: 'test'
+  ...
+# Subtest: poor player cannot buy
+ok 6 - poor player cannot buy
+  ---
+  duration_ms: 0.068459
+  type: 'test'
+  ...
+# Subtest: feeding costs money and is eaten
+ok 7 - feeding costs money and is eaten
+  ---
+  duration_ms: 0.348416
+  type: 'test'
+  ...
+# Subtest: coins generated and collected
+ok 8 - coins generated and collected
+  ---
+  duration_ms: 0.116791
+  type: 'test'
+  ...
+# Subtest: waves spawn configured monsters and weapons kill them
+ok 9 - waves spawn configured monsters and weapons kill them
+  ---
+  duration_ms: 0.334833
+  type: 'test'
+  ...
+# Subtest: starvation causes loss
+ok 10 - starvation causes loss
+  ---
+  duration_ms: 0.489792
+  type: 'test'
+  ...
+# Subtest: egg pieces win the level
+ok 11 - egg pieces win the level
+  ---
+  duration_ms: 0.145833
+  type: 'test'
+  ...
+# Subtest: restock is paid, replenishes, and resets timer
+ok 12 - restock is paid, replenishes, and resets timer
+  ---
+  duration_ms: 0.07975
+  type: 'test'
+  ...
+# Subtest: save restore preserves gameplay
+ok 13 - save restore preserves gameplay
+  ---
+  duration_ms: 0.137833
+  type: 'test'
+  ...
+# Subtest: custom level and monster feed real runtime
+ok 14 - custom level and monster feed real runtime
+  ---
+  duration_ms: 0.364875
+  type: 'test'
+  ...
+# Subtest: auto restock runs on simulation time
+ok 15 - auto restock runs on simulation time
+  ---
+  duration_ms: 0.129
+  type: 'test'
+  ...
+1..15
+# tests 15
+# suites 0
+# pass 15
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 76.59825

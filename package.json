@@ -1,0 +1,16 @@
+{
+  "name": "coral-workshop",
+  "version": "0.1.0",
+  "description": "Offline bilingual macOS aquarium remake and configuration workshop",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "node --test tests/engine.test.cjs",
+    "build": "zsh scripts/build.sh"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "private": true
+}
